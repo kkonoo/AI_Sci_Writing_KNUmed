@@ -20,33 +20,33 @@ include-after-body: ../../assets/ai-lab.html
 
 # 1. 원칙 {#principles}
 
-![학기 전체 흐름. 각 Part에서 만든 것이 기말 원고로 모인다.](../../assets/img/w15/semester_roadmap.svg){fig-alt="세 개의 화살표 모양 칸: Part 1 기초 W1–W4, Part 2 원고 쓰기 W5–W12, Part 3 다듬기와 투고 W13–W15. 각 칸 아래에 그 Part에서 만드는 것과 동료 리뷰 주차가 적혀 있다."}
+![한 학기 전체 흐름. 각 Part를 모으면 논문 한 편 완성!](../../assets/img/w15/semester_roadmap.svg){fig-alt="세 개의 화살표 모양 칸: Part 1 기초 W1–W4, Part 2 원고 쓰기 W5–W12, Part 3 다듬기와 투고 W13–W15. 각 칸 아래에 그 Part에서 만드는 것과 동료 리뷰 주차가 적혀 있다."}
 
-## 1) 독자는 Title, Abstract, 그림 순서로 읽는다
+## 1) 독자는 Title, Abstract, Figure 순서로 읽는다
 
+- 최근 읽은 논문을 생각해보자. 어떤 순서로 읽었나?
 - 독자 대부분은 논문을 처음부터 끝까지 읽지 않음. Title을 보고 읽을지 정하고, Abstract로 내용을 짐작하고, 그림을 훑은 뒤 필요한 부분만 Results나 Methods에서 찾아 읽음.
 - 그래서 Title, Abstract, 그림만 보고도 논문의 핵심 주장을 알 수 있어야 함.
-- 강의 중 2분 활동: 최근 읽은 논문 한 편을 어떤 순서로 읽었는지 적게 하고 몇 명에게 물어봄.
 
-## 2) 이 수업은 그림부터 쓰고 Title을 맨 마지막에 쓴다
+## 2) Figure → Title과 abstract
 
-![독자는 Title과 Abstract부터 읽지만, 이 수업은 그림부터 쓰고 Abstract와 Title을 맨 마지막에 쓴다.](../../assets/img/w01/reading_writing_order.svg){fig-alt="두 줄의 순서도. 위 줄은 독자가 읽는 순서로 Title, Abstract, 그림, 필요한 부분의 Results와 Methods다. 아래 줄은 이 수업에서 쓰는 순서로 그림(W5), Methods와 Legend(W6), Results(W7), Introduction(W10), Discussion(W11), Abstract와 Title(W12)이다."}
+(../../assets/img/w01/reading_writing_order.svg){fig-alt="두 줄의 순서도. 위 줄은 독자가 읽는 순서로 Title, Abstract, 그림, 필요한 부분의 Results와 Methods다. 아래 줄은 이 수업에서 쓰는 순서로 그림(W5), Methods와 Legend(W6), Results(W7), Introduction(W10), Discussion(W11), Abstract와 Title(W12)이다."}
 
-| 쓰는 순서 | 원고 부분 | 주차 | 앞 단계에서 받아 오는 것 |
+| 쓰는 순서 | 원고 부분 | 주차 | 이전 주차와 연결 |
 |---|---|---|---|
-| 1 | 그림 (Figure 스토리보드) | [W5](w05_figure_storyboard.qmd) | 데이터, 그림마다 결론 문장 |
+| 1 | Figure (+구성) | [W5](w05_figure_storyboard.qmd) | 데이터, 그림마다 결론 문장 |
 | 2 | Methods, Figure legend | [W6](w06_methods_legends.qmd) | 그림에 들어간 실험과 분석 |
-| 3 | Results | [W7](w07_results.qmd) | Figure 순서 카드 (단락 순서) |
+| 3 | Results | [W7](w07_results.qmd) | Figure (+story) |
 | 4 | Introduction | [W10](w10_introduction.qmd) | Results가 답한 질문, [W8](w08_literature.qmd) 참고문헌 표 |
 | 5 | Discussion | [W11](w11_discussion.qmd) | Results, [W8](w08_literature.qmd) 참고문헌 표 |
 | 6 | Abstract, Title | [W12](w12_abstract_title.qmd) | 원고 전체 |
 
 - 쓰는 순서는 읽는 순서와 거의 반대임. 뒤에 쓰는 부분일수록 앞 부분을 해석하거나 요약하기 때문. Abstract와 Title은 원고 전체를 요약하므로 맨 마지막에 씀.
-- Introduction을 먼저 쓰면 결과가 답하지 못하는 질문을 열기 쉬움. 그림을 먼저 정하면 Introduction은 Results가 실제로 답한 질문으로 끝나게 됨.
+- Introduction을 먼저 쓰면 Results가 뒷받침하지 못하는 물음을 남겨둘 수도 있음.
 
-## 3) 그림 하나는 결론 하나를 보여 준다
+## 3) 그림 하나 = 메시지 하나
 
-- 그림마다 결론을 한 문장(결론 문장)으로 쓸 수 있어야 함. 쓸 수 없다면 그 그림이 두 가지를 보여 주거나, 아직 결론이 없는 것임.
+- 그림마다 결론을 한 문장으로 쓸 수 있어야 함. 쓸 수 없다면 그 그림이 두 가지를 보여 주거나, 아직 결론이 없는 것임.
 - 결론 문장은 무엇을 했는지가 아니라 무엇을 알았는지를 씀. 자세한 방법은 [W5](w05_figure_storyboard.qmd)에서 다룸.
 - 예문은 가상의 예시임. 마우스 일측 요관 폐쇄(unilateral ureteral obstruction, UUO) 모델에 가상의 약물 compound X를 투여한 연구.
 
@@ -70,11 +70,9 @@ The MF2 myofibroblast subtype made up a larger share of fibroblasts in biopsies 
 
 ## 4) 논문 한 편은 질문 하나에 답한다
 
-- 논문은 질문 하나에 데이터로 답하는 글임. 그리고 그 답이 무엇을 뜻하는지 말함. Zeiger (2000)는 이 흐름을 논문의 줄기(story line)라고 부름.
-- 절마다 이 줄기에서 맡은 일이 있음. Introduction은 질문과 그 질문이 왜 중요한지를 씀. Methods와 Results는 한 일과 찾은 것을 씀. Discussion은 답의 뜻과 한계를 씀. Title과 Abstract는 줄기 전체를 줄인 것임.
-- 다른 책도 같은 줄기를 다른 이름으로 부름. Schimel (2012)은 Opening(무엇에 관한 이야기인가), Challenge(무엇을 모르는가), Action(무엇을 했고 무엇이 나왔는가), Resolution(그래서 질문의 답은 무엇이고 무슨 뜻인가)의 네 부분으로 나눔. Mensh & Kording (2017)은 맥락(context), 내용(content), 결론(conclusion)의 세 부분으로 나눔. 이름은 달라도 순서는 같음.
-- 논문 한 편에는 핵심 기여 하나를 담음. Mensh & Kording (2017)은 독자가 한 해 뒤에도 동료에게 그 기여를 설명할 수 있으면 성공한 논문으로 봄. 기여를 여럿 내세우면 하나하나가 덜 설득력 있고 덜 기억됨.
-- 그래서 원고를 쓰기 전에 줄기를 다섯 문장으로 써 봄.
+- 논문은 질문 하나에 데이터로 답을 하는 글임. 그리고 그 답이 무엇을 뜻하는지 말해야 함. Zeiger (2000)는 이 흐름을 "story line"라고 부름.
+- 각 section마다 역할이 있음. Introduction은 질문과 그 질문이 왜 중요한지를 씀. Methods와 Results는 한 일과 찾은 것을 씀. Discussion은 답의 뜻과 한계를 씀. Title과 Abstract는 story 전체를 요약한 것임.
+- 그래서 원고를 쓰기 전에 전체 스토리를 다섯 문장으로 써 보기.
   1. 질문: 이 연구는 무엇을 알고 싶었는가.
   2. 왜 중요한가: 그 답을 모르면 무엇을 할 수 없는가.
   3. 한 일: 그 질문에 답하려고 무엇을 했는가.
@@ -90,7 +88,7 @@ The MF2 myofibroblast subtype made up a larger share of fibroblasts in biopsies 
 - 2번처럼 배경에 관한 주장은 근거 문헌이 필요함. 근거는 [W8](w08_literature.qmd)에서 찾고 [W10](w10_introduction.qmd)에서 확인함.
 - 이 다섯 문장은 [W3](w03_paragraphs.qmd)에서 한 문단으로 다시 씀.
 
-## 5) 논문 종류에 따라 질문의 모양이 다르다
+## 5) 논문 종류에 따라 다른 질문을 해야한다.
 
 - 가설 검증 논문(hypothesis-testing paper): "X가 Y를 바꾸는가"처럼 예나 아니오로 답하는 질문을 씀. 위 compound X 연구가 이 종류임.
 - 기술 논문(descriptive paper): "Y는 무엇으로 이루어져 있는가", "Y는 어떻게 다른가"처럼 대상을 기술하는 질문을 씀. 세포 지도(atlas)를 만들거나 단일세포 데이터에서 세포 유형을 찾는 연구가 여기에 속함. 예 (dry lab, 가상의 예시): Which fibroblast subtypes are more common in human kidneys with fibrosis?
@@ -98,22 +96,22 @@ The MF2 myofibroblast subtype made up a larger share of fibroblasts in biopsies 
 - 종류에 따라 Introduction 마지막 문단, Abstract, Title에 쓸 내용이 달라짐. Zeiger (2000)도 세 종류의 Introduction, Abstract, Title을 따로 다룸. 이번 주에 자기 원고가 어느 종류인지 정해 둠.
 - 서지 정보는 [참고자료](../resources.qmd#books)에 있음.
 
-## 6) 트랙은 데이터와 동의로 정한다
+## 6) 상황에 따라 본인 트랙을 정하자.
 
 - 두 트랙의 차이는 [강의 소개의 두 트랙 표](../index.qmd#tracks)를 따름.
 
-![네 조건이 모두 해당하면 트랙 A, 하나라도 해당하지 않으면 트랙 B를 고른다.](../../assets/img/w01/choose_track.svg){fig-alt="왼쪽에 네 조건이 있다. 그림 3~4개 분량의 결과, 지도교수 동의, 동료 리뷰에서 공개 가능, 과제나 특허 출원 전 아이디어가 아님. 모두 해당하면 트랙 A 내 원고, 하나라도 아니면 트랙 B 공개 논문 다시 쓰기로 이어진다."}
+![네 조건이 모두 해당하면 트랙 A, 하나라도 해당하지 않으면 트랙 B.](../../assets/img/w01/choose_track.svg){fig-alt="왼쪽에 네 조건이 있다. 그림 3~4개 분량의 결과, 지도교수 동의, 동료 리뷰에서 공개 가능, 과제나 특허 출원 전 아이디어가 아님. 모두 해당하면 트랙 A 내 원고, 하나라도 아니면 트랙 B 공개 논문 다시 쓰기로 이어진다."}
 
-- 트랙 A는 아래가 모두 해당할 때 고름.
+- 아래 모든 항목이 해당한다면 트랙 A.
   - 그림 3~4개 분량의 결과가 이미 있음. 또는 [W5](w05_figure_storyboard.qmd)까지 그림 순서를 정할 수 있음.
   - 지도교수가 이 원고를 수업에서 쓰는 데 동의함.
   - 같은 반 학생이 동료 리뷰([W9](w09_midterm_review.qmd), [W13](w13_polishing.qmd))에서 원고를 읽어도 됨.
-  - 결과가 과제나 특허 출원 전의 아이디어가 아님. 이런 내용은 AI 신호등의 넣지 않기 칸이라 AI 실습을 거의 할 수 없음.
-- 트랙 B는 아래 가운데 하나라도 해당하면 고름.
+  - 결과가 과제나 특허 출원 전의 아이디어가 아님. 이런 내용은 AI 실습을 거의 할 수 없음.
+- 아래 중 하나라도 해당하면 트랙 B.
   - 아직 데이터가 없거나, 그림 3~4개 분량이 되지 않음.
   - 지도교수 동의를 받기 어렵거나, 결과를 동료에게 보여 줄 수 없음.
-- 애매하면 이번 주 안에 지도교수와 담당교수에게 물음.
-- 동료의 원고는 남의 원고임. 같은 반 학생의 Figure 순서 카드, 초안, 참고문헌 표는 AI에 넣지 않음([AI 사용 규칙](../ai_rules.qmd#traffic-light)의 넣지 않기 칸). 자세한 내용은 [W4](w04_ai_basics.qmd)에서 다룸.
+- 애매하면 이번 주 안에 지도교수와 담당교수에게 묻기.
+- 옆 친구의 원고는 unpublished. 같은 반 학생의 Figure, 초안, 참고문헌 표 등은 AI에 넣지 않음([AI 사용 규칙](../ai_rules.qmd#traffic-light)의 넣지 않기 칸). 자세한 내용은 [W4](w04_ai_basics.qmd)에서 다룸.
 
 ## 7) 트랙 B 논문은 다섯 가지 기준으로 고른다
 
@@ -151,7 +149,7 @@ I am a graduate student in biomedical science. I am writing my first research ar
 Answer in plain English in under 200 words.
 ```
 
-2단계, 트랙 A (15분): 가상의 예시로 연습함. 자기 결과는 아직 넣지 않음. 지도교수 동의와 도구 설정은 [W4](w04_ai_basics.qmd)에서 확인함. AI가 낸 순서와 결론 문장을 받은 뒤, 결론 문장이 그림이 보여 주는 것보다 세게 말하는 곳에 표시함. 그다음 자기 그림 목록은 AI 없이 직접 씀.
+2단계, 트랙 A (15분): 가상의 예시로 연습함. 자기 결과는 아직 넣지 않음. 지도교수 동의와 도구 설정은 [W4](w04_ai_basics.qmd)에서 확인함. AI가 만든 순서와 결론 문장을 보고, 결론 문장이 그림이 보여 주는 것보다 과장하는 부분을 표시. 그다음 자기 그림 구성은 AI 없이 직접 해보기.
 
 ```text
 Below are four figures from a hypothetical mouse study, in random order.
@@ -177,25 +175,25 @@ Do not summarize the articles or describe their results.
 
 3단계 (2분): [AI 사용 기록](../ai_rules.qmd#ai-log)에 한 줄 남김.
 
-AI 신호등: 1단계와 트랙 A의 2단계는 자유롭게 칸이다(개념 설명, 가상의 예시). 트랙 B가 받은 논문 목록은 참고문헌이므로 꼭 검증 칸이다.
+AI 신호등: 1단계와 트랙 A의 2단계는 "자유롭게"(개념 설명, 가상의 예시). 트랙 B가 받은 논문 목록은 참고문헌이므로 "꼭 검증".
 
 ::: {.callout-tip}
 ## 프롬프트 요령
 
 - 원하는 형식과 길이를 정해 줌(under 200 words, title and DOI only).
-- 하지 말아야 할 일을 적음(Do not invent numbers, Do not summarize). 트랙 B에서는 이 한 줄이 결과를 미리 읽는 일을 막음.
+- 하지 말아야 할 일을 적음(Do not invent numbers, Do not summarize). 트랙 B에서는 이걸 꼭 써야 스포방지.
 :::
 
 ::: {#ai-lab}
-AI 실습 창: 위 프롬프트 블록의 실습 창에 넣기 버튼을 누르거나 프롬프트를 직접 써서 보냄. 프롬프트의 빈자리는 보내기 전에 내 내용으로 채움. 수업 코드는 따로 공지함. 한 페이지 안에서는 대화가 이어짐. 처음부터 다시 하려면 새 대화를 누름. 이 창에 넣은 글은 수업용 API 키로 외부 AI 서비스에 전달됨. API로 보낸 입력은 기본 설정에서 모델 학습에 쓰이지 않음. 넣어도 되는 내용은 위의 AI 신호등 안내를 따름. 이 창의 AI는 웹 검색을 하지 않음. 그래서 트랙 B가 받은 논문 목록에는 없는 논문이 섞일 수 있음. DOI를 하나씩 열어 확인함. AI 사용 기록의 도구 칸에는 AI 실습 창과 답 아래에 나오는 모델 이름을 적음.
+AI 실습 창: 위 프롬프트 블록의 실습 창에 넣기 버튼을 누르거나 프롬프트를 직접 써서 보냄. 한 페이지 안에서는 대화가 이어짐. 처음부터 다시 하려면 새 대화 클릭. 질문은 모델 학습에 쓰이지 않음. 넣어도 되는 내용은 위의 AI 신호등 안내를 따름. AI 사용 기록: AI 실습 창과 답 아래에 나오는 모델 이름 적기.
 :::
 
 # 3. 검증하고 다듬기 {#verify-and-revise}
 
 AI가 자주 틀리는 지점
 
-- 쓰는 순서: Introduction부터 쓰라거나 IMRaD 순서대로 쓰라고 답하는 경우가 많음. 틀린 사실이 아니라 다른 선택임. 이 수업은 그림부터 쓰되, 두 쪽의 이유를 비교해 봄.
-- 결론 문장: 그림이 보여 주는 것보다 세게 씀. 예를 들어 섬유화가 생기기 전부터 약을 준 실험이라면 "reverses fibrosis"는 설계와 맞지 않음. reverse는 이미 생긴 섬유화가 줄었다는 뜻이기 때문. 마우스 결과를 "in patients"로 넓히기도 함.
+- 쓰는 순서: Introduction부터 쓰라거나 순서대로 쓰라고 답하는 경우가 많음. 틀린 사실이 아니라 다른 선택임. 이 수업은 그림부터 쓰되, 두 쪽의 이유를 비교해 봄.
+- 결론 문장: 그림/결과 데이터보다 과장함. 예를 들어 섬유화가 생기기 전부터 약을 준 실험이라면 "reverses fibrosis"는 설계와 맞지 않음. reverse는 이미 생긴 섬유화가 줄었다는 뜻이기 때문. 마우스 결과를 "in patients"로 넓히기도 함.
 - 결론 문장에 주지 않은 수치나 배경지식을 섞음. 프롬프트에서 막아도 생김.
 - 논문 추천: 없는 논문, 다른 논문을 가리키는 DOI, 오픈 액세스가 아닌 논문, 심사 기록이 없는 논문이 섞임.
 
@@ -203,7 +201,7 @@ AI가 자주 틀리는 지점
 
 - [ ] 트랙 B 후보 논문의 DOI를 직접 열고, 제목, 저자, 저널, 연도가 맞는지 봄. (원문 확인)
 - [ ] 저널 페이지에서 오픈 액세스 표시와 Peer Review File 링크를 직접 찾음. (원문 확인)
-- [ ] AI가 쓴 결론 문장을 그림 설명 옆에 두고, 그림이 보여 주는 것보다 세게 말하지 않는지 봄. (나란히 읽기)
+- [ ] AI가 쓴 결론 문장을 그림 설명 옆에 두고, 그림이 보여 주는 것과 주장 정도가 맞는지 확인. (나란히 읽기)
 - [ ] 트랙 선택을 지도교수, 담당교수와 확인함. (교차 확인)
 - [ ] 트랙 B는 AI가 낸 다섯 편 가운데 몇 편이 조건을 모두 만족했는지 세어 둠. [W4](w04_ai_basics.qmd) 검증 실습의 재료로 씀.
 
@@ -212,11 +210,11 @@ AI가 자주 틀리는 지점
 A: 그림 목록 / B: 논문 고르기, 공통: 다섯 문장 요약
 
 - 공통
-  - 맨 위에 고른 트랙과 그 이유를 2~3줄로 씀.
+  - 자신이 고른 트랙과 그 이유를 2~3줄로 씀.
   - 다섯 문장 요약: 원칙의 다섯 문장(질문, 왜 중요한가, 한 일, 찾은 것, 의미)을 영어로 씀. 그 아래에 논문 종류(가설 검증, 기술, 방법)를 한 줄로 적음. 트랙 A는 자기 연구로 씀. 트랙 B는 고른 논문의 그림과 Methods만 보고 쓰고, 그림에서 짐작한 문장 끝에 (짐작)이라고 적음.
   - 다섯 문장 요약의 평가 기준: 다섯 문장이 모두 있는가. 찾은 것과 의미가 그림이 보여 주는 것보다 세지 않은가.
-  - 영어 문법이 자신 없으면 이번 주에 부록 [논문 영어 기초](../english_basics.qmd#self-check)의 점검 문제를 풀어 봄. 내지 않음.
-  - 제출은 학교 LMS. 마감은 따로 공지함.
+  - 영어 문법이 자신 없으면 이번 주에 부록 [논문 영어 기초](../english_basics.qmd#self-check)의 점검 문제를 풀어 봄. 이건 따로 제출할 필요는 없음.
+  - 제출은 학교 LMS.
   - AI를 썼으면 [AI 사용 기록](../ai_rules.qmd#ai-log)을 함께 냄.
 - 트랙 A: 그림 목록
   - 분량: A4 1쪽 이내.
@@ -231,4 +229,4 @@ A: 그림 목록 / B: 논문 고르기, 공통: 다섯 문장 요약
 
 # 메모 {#notes}
 
-논문이 읽히는 순서와 쓰는 순서, 트랙 정하기, 논문의 줄기 다섯 문장과 논문 종류 (Zeiger: story line)
+논문이 읽히는 순서와 쓰는 순서, 트랙 정하기, 논문의 story 다섯 문장과 논문 종류 (Zeiger: story line)
