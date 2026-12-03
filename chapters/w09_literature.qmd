@@ -1,5 +1,5 @@
 ---
-title: "W8. Finding and citing literature"
+title: "W9. Finding and citing literature"
 subtitle: "Part 2 · Writing the manuscript"
 date: last-modified
 include-after-body: ../assets/ai-lab.html
@@ -11,6 +11,7 @@ include-after-body: ../assets/ai-lab.html
 - Find literature in this order: reviews, recent primary papers, then citation chasing. Keep a search log as you go.
 - Check whether a reference that AI gives really exists, whether its citation details are correct, and whether the paper contains the claim it is cited for.
 - Make a reference table that pairs each claim you will cite with a paper, and use it for the Introduction and Discussion.
+- Compare two or three candidate journals by scope, recent papers, article types, costs and policies.
 :::
 
 # 1. Principles {#principles}
@@ -71,6 +72,24 @@ Compound X lowered Smad3 phosphorylation in cultured hepatic stellate cells [7].
 - Look on purpose for opposing and negative results. For example, add no association, did not reduce or failed to replicate to your search terms.
 - Each time you search, record the date, database, search terms, filters, number of results and number of papers you chose. You will use this log again when you update your searches in [W10](w10_introduction.qmd) and [W11](w11_discussion.qmd), and when you answer reviewers' questions in [W14](w14_submission_response.qmd).
 
+## 6) Choose a journal by the people who will read your manuscript {#journal}
+
+- Rule: first check whether the people who would read and cite this manuscript read that journal. Do not choose by a single metric.
+- Look for candidates in two places. One is the journals that appear often in this week's reference table. The other is the journals that published papers with a similar question or method in the past two or three years, which you can find in PubMed. Record this search in your search log as well.
+- Fill in the table below for each of two or three candidates. In each cell, give the link or DOI of the page that supports it.
+
+| Item | What to check |
+|---|---|
+| Scope (Aims & Scope) | Copy the sentence that matches your manuscript word for word |
+| Recent similar papers | DOIs of at least two papers from the past two or three years |
+| Article types | The type that fits your manuscript, and its limits on words and figures |
+| Access and costs | Whether the journal is open access, and a link to the page on article processing charges (APCs) |
+| Policies | AI policy, data sharing, reporting guidelines, whether preprints are allowed, whether peer review records are published |
+| Is the journal trustworthy? | The [Think. Check. Submit.](https://thinkchecksubmit.org/) checklist, and the indexing information in the [NLM Catalog](https://www.ncbi.nlm.nih.gov/nlmcatalog/) |
+
+- You may ask AI for candidates. When you do, put in only public information, such as your research field and methods. Do not write the scope, costs or policies that AI gives you into the table until you have checked them on the journal's pages. AI may mix in information from the time it was trained or from another journal.
+- Use the rules of your first-choice journal for the Abstract and title in [W12](w12_abstract_title.qmd). Also check the figure specifications you set in [W5](w05_figure_storyboard.qmd) against this journal. Just before submission, in [W14](w14_submission_response.qmd), you settle on one journal and read its rules again.
+
 # 2. Try it with AI {#try-with-ai}
 
 Ask AI for references, and verify them one at a time (30 min).
@@ -117,7 +136,7 @@ AI lab: press the "Put in the AI lab" button under a prompt block above, or writ
 
 Steps to check one reference:
 
-![The five steps to check a reference. Step 4, checking the claim, is the one most often skipped.](../assets/img/w08/verify_reference.en.svg){fig-alt="Five steps, numbered 1 to 5, in a row: DOI, database, citation details, claim and status."}
+![The five steps to check a reference. Step 4, checking the claim, is the one most often skipped.](../assets/img/w09/verify_reference.en.svg){fig-alt="Five steps, numbered 1 to 5, in a row: DOI, database, citation details, claim and status."}
 
 1. DOI: open `https://doi.org/` followed by the DOI. If it does not open, record this. If it opens but shows a different paper, record a mismatch.
 2. Database: search for the title in [PubMed](https://pubmed.ncbi.nlm.nih.gov/) and compare the PMID. For papers in fields that PubMed does not cover, use [Crossref Search](https://search.crossref.org/).
@@ -150,12 +169,14 @@ The three checks this week:
 
 Build your reference list in a reference manager (for example, Zotero or EndNote) by importing each paper with its DOI or PMID. Do not paste in the citation details that AI gave you.
 
+Check each cell of the journal candidate table on the journal's own pages as well. Costs and policies change often, so write down the date you checked.
+
 # Assignment {#assignment}
 
 Reference table and verification log
 
 - Length: about 15 references (including 2–3 reviews), a verification log for at least 5 references suggested by AI (including those from the class exercise), and a search log.
-- Format: submit the three tables below as one file (Excel or Word).
+- Format: submit the four tables below as one file (Excel or Word).
 - Table 1. Reference table
 
 | Column | What to write |
@@ -172,15 +193,17 @@ Reference table and verification log
 
 - Table 2. Verification log of references suggested by AI: date, tool, the citation details AI gave, DOI result, PubMed result, citation details check, claim check, and category (one of the five in the table in section 3).
 - Table 3. Search log: date, database, search terms, filters, number of results, and number of papers chosen.
-- Track A: search for the claims you will use in the Introduction and Discussion of your manuscript.
-- Track B: search on the topic of the paper you chose, but do not read its Introduction and Discussion. Do not use the paper you chose as the starting point (anchor paper) of your search.
+- Table 4. Journal candidate table: compare two or three candidates by the items in principle 6. In each cell, give a link or DOI and the date you checked. At the bottom, name your first choice and give your reasons in two or three lines.
+- Track A: search for the claims you will use in the Introduction and Discussion of your manuscript. Discuss the journal candidates with your supervisor.
+- Track B: search on the topic of the paper you chose, but do not read its Introduction and Discussion. Do not use the paper you chose as the starting point (anchor paper) of your search. Your target journal is the journal that published the original paper. In Table 4, put that journal and one or two journals that would fit if you sent this manuscript somewhere else. Do not list the paper you chose under recent similar papers.
 - Track B students look at the reference list of the paper they chose only after they submit the [W11](w11_discussion.qmd) Discussion draft. Describe how much it overlaps with your table in the [W15](w15_final.qmd) comparison memo.
 - Grading criteria:
   1. You checked for every reference that it exists and that its citation details and claim are correct, and you noted where the claim is supported.
   2. The table includes reviews, recent primary papers, papers found by citation chasing and opposing results, and preprints are marked.
   3. The search log is specific enough for someone else to repeat the searches.
+  4. Each cell of the journal candidate table has a supporting link, and the reasons for the first choice rest on the readers and the scope.
 - Submission: through the university LMS. Deadlines are announced separately. If you used AI, submit your AI use log with the assignment.
 
 # Notes {#notes}
 
-Search principles, and catching references that AI made up (literature-scout)
+Search principles, catching references that AI made up, and comparing candidate journals (literature-scout)

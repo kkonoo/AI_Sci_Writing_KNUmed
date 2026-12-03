@@ -9,8 +9,9 @@ include-after-body: ../../assets/ai-lab.html
 ## 이번 주 목표
 
 - 이번 주가 끝나면 Discussion 첫 문단에서 Introduction이 던진 질문에 답할 수 있다.
-- 주요 결과를 [W8](w08_literature.qmd) 참고문헌 표의 기존 연구와 비교하고, 결과가 다르면 그 이유를 쓸 수 있다.
+- 주요 결과를 [W9](w09_literature.qmd) 참고문헌 표의 기존 연구와 비교하고, 결과가 다르면 그 이유를 쓸 수 있다.
 - 근거의 세기에 맞게 동사와 완곡 표현(hedging)을 고를 수 있다.
+- 주요 결과를 달리 설명할 수 있는지 찾고, 내 데이터로 배제했는지 근거를 들어 쓸 수 있다.
 - 어느 연구에나 붙는 일반론이 아니라 이 연구의 설계에서 생기는 한계와 다음 단계를 쓸 수 있다.
 :::
 
@@ -18,7 +19,7 @@ include-after-body: ../../assets/ai-lab.html
 
 Discussion이 하는 일은 세 가지다. 결과가 Introduction의 빈틈을 어떻게 메웠는지 말하고, 해석의 한계를 밝히고, 이 결과가 분야에 무엇을 더하는지 쓴다(Mensh & Kording 2017, 규칙 8). [W1](w01_orientation.qmd)의 다섯 문장으로는 의미에 해당한다. Schimel (2012)의 이름으로는 Resolution이다.
 
-예문은 가상의 예시 연구를 쓴다. 마우스 일측 요관 폐쇄(unilateral ureteral obstruction, UUO) 모델에서 가상의 약물 compound X가 섬유화를 줄였다는 연구다. 군은 sham, UUO + vehicle, UUO + compound X(10 mg/kg)이고, 8주령 수컷 C57BL/6J 마우스를 군당 n = 6으로 썼다. 신장은 7일째에 얻었다. [W6](w06_methods_legends.qmd) Methods 예문대로 compound X는 수술 당일(day 0)부터 6일째까지 매일 주었다. 수치는 지어낸 것이다. 예문의 문헌 번호는 [W8](w08_literature.qmd) 참고문헌 표의 번호가 들어갈 자리다.
+예문은 가상의 예시 연구를 쓴다. 마우스 일측 요관 폐쇄(unilateral ureteral obstruction, UUO) 모델에서 가상의 약물 compound X가 섬유화를 줄였다는 연구다. 군은 sham, UUO + vehicle, UUO + compound X(10 mg/kg)이고, 8주령 수컷 C57BL/6J 마우스를 군당 n = 6으로 썼다. 신장은 7일째에 얻었다. [W6](w06_methods_legends.qmd) Methods 예문대로 compound X는 수술 당일(day 0)부터 6일째까지 매일 주었다. 수치는 지어낸 것이다. 예문의 문헌 번호는 [W9](w09_literature.qmd) 참고문헌 표의 번호가 들어갈 자리다.
 
 ## 1) 첫 문단은 Introduction의 질문에 대한 답이다
 
@@ -40,7 +41,7 @@ Compound X reduced kidney fibrosis after UUO in mice. The fibrotic area fell fro
 ## 2) 기존 연구와 비교한다: 누구와 같고, 누구와 다르고, 왜 다른가
 
 - 둘째 문단부터는 문단마다 이 연구의 강점이나 약점 하나로 시작한다. 그다음 관련 문헌에 비추어 그 점을 평가한다(Mensh & Kording 2017, 규칙 8). [W3](w03_paragraphs.qmd)의 문단 원칙대로 첫 문장이 그 문단의 주제다.
-- 비교할 문헌은 [W8](w08_literature.qmd) 표에서 가져온다. 다르면 가장 그럴듯한 이유를 쓴다. 흔한 이유는 모델, 용량, 투여 시점, 관찰 기간, 코호트, 측정 기술이다.
+- 비교할 문헌은 [W9](w09_literature.qmd) 표에서 가져온다. 다르면 가장 그럴듯한 이유를 쓴다. 흔한 이유는 모델, 용량, 투여 시점, 관찰 기간, 코호트, 측정 기술이다.
 - 데이터가 보여 준 것과 추론한 것을 다른 문장에 쓴다.
 
 ```{.text .before}
@@ -65,7 +66,23 @@ Mice lacking Smad3 also develop less fibrosis after UUO [7], and our results wit
 - 지나치게 약하게 쓴 문장: *Compound X might potentially have a possible effect on fibrosis.* 직접 측정했고 P = 0.0004인 결과다. hedge를 세 개 겹쳐서 무엇을 찾았는지가 흐려졌다. 표의 첫 줄처럼 쓴다.
 - dry lab 예시(가상): 근섬유아세포(myofibroblast) 아형 MF2의 비율이 섬유화 환자 8명에서 24%, 대조군 6명에서 7%였다(P = 0.008). 이것은 직접 관찰이다. 그 아형이 섬유화를 "drives"한다는 것은 시험하지 않은 인과다. "may contribute to"로 쓰고, 단면 자료라는 점을 한계에 적는다.
 
-## 4) 한계는 이 연구에 해당하는 것만, 결론에 미치는 영향과 함께 쓴다
+## 4) 결과를 달리 설명할 수 있는지 따져 보고, 배제한 근거를 쓴다
+
+- 주요 결과마다 다른 설명이 있는지 찾는다. 흔한 것은 처리의 전신 효과, 교란 요인(confounder), 측정의 치우침(bias), 원인과 결과가 거꾸로인 경우다.
+- 다른 설명마다 셋 중 하나로 정한다. 내 데이터로 배제했으면 그 데이터를 그림 번호와 함께 쓴다. 배제하지 못했으면 가능성으로 열어 두고, 원칙 5의 한계로도 쓴다. 이 설계와 관계없는 설명은 쓰지 않는다.
+
+```{.text .before}
+Compound X reduced fibrosis by directly inhibiting fibroblast activation.
+```
+
+```{.text .after}
+Compound X could have reduced fibrosis indirectly by making the mice ill. However, body weight did not differ between the UUO + compound X and UUO + vehicle groups (Fig. 1b). Compound X could also have reduced fibrosis by limiting the tubular injury that precedes it, rather than by acting on fibroblasts. We did not measure early tubular injury, so this explanation remains open.
+```
+
+- Before는 다른 설명을 따지지 않고 시험하지 않은 기전 하나를 주장한다. After는 체중 자료로 첫째 설명을 배제한다. 배제하지 못한 둘째 설명은 열어 둔다.
+- AI에게 다른 설명 후보를 받으면 넓게 찾는 데 도움이 된다. 하지만 배제 근거는 AI의 말이 아니라 내 그림과 수치에서 찾는다.
+
+## 5) 한계는 이 연구에 해당하는 것만, 결론에 미치는 영향과 함께 쓴다
 
 - 한계마다 세 가지를 쓴다. 무엇이 한계인지, 결론의 어느 부분이 약해지는지, 어떻게 줄였거나 줄일 수 있는지.
 
@@ -79,7 +96,7 @@ We started compound X on the day of surgery. Our data therefore show that it lim
 
 - dry lab에서 자주 해당하는 한계: 환자 8명과 대조군 6명이라는 작은 표본, 여러 기관의 공개 데이터를 합쳐서 생기는 배치 효과, 한 시점의 단면 자료라서 순서를 말할 수 없음, 표지 유전자 선택에 따라 달라지는 세포 주석, 공간 전사체 검증에 쓴 표본 수.
 
-## 5) 다음 단계는 한계에서 나오고, 마지막 문장은 Introduction과 맞춘다
+## 6) 다음 단계는 한계에서 나오고, 마지막 문장은 Introduction과 맞춘다
 
 - "Further studies are needed"만 쓰지 않는다. 어떤 실험이 어떤 질문에 답하는지 쓴다.
 
@@ -95,22 +112,25 @@ Starting compound X after fibrosis is established, for example 3 days after UUO,
 
 # 2. AI로 해 보기 {#try-with-ai}
 
-AI로 문단 계획표와 한계 후보를 받고, 직접 쓴 첫 문단의 hedging을 점검한다(25분).
+AI로 문단 계획표, 다른 설명 후보, 한계 후보를 받고, 직접 쓴 첫 문단의 hedging을 점검한다(30분).
 
 1. AI 없이(5분): Introduction 마지막 문단의 질문과 [W7](w07_results.qmd)의 결론 문장(그림마다, 수치 포함)을 나란히 놓는다.
-2. (10분) 첫 프롬프트로 문단 계획표와 한계 후보를 받는다. 한계 후보마다 해당함, 해당하지 않음, 모름을 표시한다.
+2. (15분) 첫 프롬프트로 문단 계획표, 다른 설명 후보, 한계 후보를 받는다. 다른 설명마다 배제 근거를 내 그림에서 직접 찾고, 배제함, 배제 못 함, 해당 없음을 표시한다. 한계 후보마다 해당함, 해당하지 않음, 모름을 표시한다.
 3. AI 없이(5분): 첫 문단을 직접 쓴다.
 4. (5분) 두 번째 프롬프트로 첫 문단의 hedging을 점검한다. 고칠지는 내가 정한다.
 
 ```text
-영어 의생명 연구 논문의 Discussion 문단 계획을 세우려고 한다. 문장은 쓰지 말고 표 두 개로만 답해 줘.
+영어 의생명 연구 논문의 Discussion 문단 계획을 세우려고 한다. 문장은 쓰지 말고 표 세 개로만 답해 줘.
 
 표 1의 열: 문단 | 요점 한 문장 | 근거가 되는 그림 | 비교할 문헌(아래 번호만)
 - 첫 문단은 Introduction 질문에 대한 답이다.
 - 결과는 그림 순서가 아니라 중요한 순서로 놓는다.
 - 비교할 문헌은 아래 참고문헌 표에 있는 번호만 쓴다. 맞는 문헌이 없으면 "없음"이라고 적는다.
 
-표 2의 열: 이 연구의 한계 | 결론의 어느 부분이 약해지는가 | 줄이는 방법이나 다음 실험
+표 2의 열: 주요 결과 | 달리 설명할 수 있는 것 | 그 설명이 맞다면 보일 데이터 | 아래 결론 문장으로 배제되는가(그림 번호, 또는 "배제 못 함")
+- 배제 근거는 아래 결론 문장에 있는 것만 쓴다. 근거가 없으면 "배제 못 함"이라고 적는다.
+
+표 3의 열: 이 연구의 한계 | 결론의 어느 부분이 약해지는가 | 줄이는 방법이나 다음 실험
 - 아래 설계에서 실제로 생기는 한계만 적는다.
 - "sample size was small"처럼 어느 연구에나 붙는 한계를 적으려면, 이 설계에서 왜 문제인지 함께 적는다.
 
@@ -130,7 +150,7 @@ AI로 문단 계획표와 한계 후보를 받고, 직접 쓴 첫 문단의 hedg
 ```
 
 - 트랙 A: 설계 정보와 결론 문장은 자기 원고 내용이라 조건부 칸이다. 다음 단계에 쓸 새 실험 아이디어가 과제나 특허 전 아이디어라면 넣지 않기 칸이다. 그 칸은 비워 두고 직접 쓴다.
-- 트랙 B: 자유롭게 칸이다. 실제 논문의 Discussion을 읽지 않은 채로 쓴다. 비교할 문헌은 [W8](w08_literature.qmd) 표에서만 가져오고, 고른 논문을 문헌 검색의 출발점으로 쓰지 않는다. 프롬프트에 고른 논문의 제목, 저자, DOI를 넣지 않고, 웹 검색 기능은 끈다. 그림과 Methods만 보고 한계를 찾는 것이 이번 주 연습이다. 실제 저자가 쓴 한계와는 [W15](w15_final.qmd) 비교 메모에서 비교한다.
+- 트랙 B: 자유롭게 칸이다. 실제 논문의 Discussion을 읽지 않은 채로 쓴다. 비교할 문헌은 [W9](w09_literature.qmd) 표에서만 가져오고, 고른 논문을 문헌 검색의 출발점으로 쓰지 않는다. 프롬프트에 고른 논문의 제목, 저자, DOI를 넣지 않고, 웹 검색 기능은 끈다. 그림과 Methods만 보고 한계를 찾는 것이 이번 주 연습이다. 실제 저자가 쓴 한계와는 [W15](w15_final.qmd) 비교 메모에서 비교한다.
 - 비교할 문헌과 인용 연결은 두 트랙 모두 꼭 검증 칸이다.
 
 ::: {#ai-lab}
@@ -146,6 +166,7 @@ AI가 Discussion에서 자주 틀리는 지점이다.
 - 인용이 주장을 뒷받침하지 않는다. 번호 여러 개를 한꺼번에 달거나, 반대 결과를 낸 문헌을 "consistent with"에 붙인다. 번호마다 원문 확인한다.
 - Results에 없는 새 결과나 수치를 넣는다. 결론 문장과 대조한다.
 - hedge를 겹친다. 예: "may possibly suggest". 하나만 남긴다.
+- 다른 설명을 근거 없이 배제했다고 쓴다. 배제 근거로 든 그림과 수치가 내 결론 문장에 실제로 있는지 대조한다.
 
 ::: {.callout-warning}
 ## AI가 낸 한계 목록을 그대로 옮기지 않는다
@@ -158,6 +179,7 @@ AI가 Discussion에서 자주 틀리는 지점이다.
 - [ ] 첫 문단이 Introduction의 질문에 답한다.
 - [ ] 비교 문헌마다 원문에서 그 결과를 찾았고, 같은지 다른지가 맞다.
 - [ ] 문장마다 동사의 세기가 근거의 종류와 맞는다.
+- [ ] 주요 결과의 다른 설명마다 배제한 근거(그림 번호)가 있거나, 배제하지 못했다고 썼다.
 - [ ] 한계마다 결론에 미치는 영향이 적혀 있다.
 - [ ] 다음 단계가 한계와 이어진다.
 - [ ] 마지막 문장이 Introduction 마지막 문단과 같은 질문에 답한다.
@@ -170,16 +192,17 @@ AI가 Discussion에서 자주 틀리는 지점이다.
 Discussion 초안
 
 - 분량: 4~6문단, 500~800단어 안팎.
-- 형식: 영어 원고에 줄 번호를 넣는다. 인용은 [W8](w08_literature.qmd) 참고문헌 표의 번호로 단다. 문단 계획표와 한계 표(한계, 결론에 미치는 영향, 줄이는 방법)를 함께 낸다.
+- 형식: 영어 원고에 줄 번호를 넣는다. 인용은 [W9](w09_literature.qmd) 참고문헌 표의 번호로 단다. 문단 계획표, 다른 설명 표(다른 설명, 배제했는가, 근거 그림), 한계 표(한계, 결론에 미치는 영향, 줄이는 방법)를 함께 낸다.
 - 트랙 A: 투여 시점, 성별, 측정 지표처럼 내 설계에만 있는 한계를 하나 이상 쓴다.
 - 트랙 B: 실제 논문의 Discussion을 읽지 않고 썼다는 것을 한 줄로 적는다.
 - 평가 기준:
   - 첫 문단이 Introduction의 질문에 답하고, 마지막 문장이 Introduction과 맞는다.
   - hedging이 근거의 세기와 맞는다.
+  - 주요 결과의 다른 설명을 따졌고, 배제했다고 쓴 것에는 데이터 근거가 있다.
   - 한계가 이 설계에 해당하고, 결론에 미치는 영향이 적혀 있다.
 - AI를 썼으면 AI 사용 기록을 함께 낸다. 제출은 학교 LMS다.
 - 마감은 따로 공지한다.
 
 # 메모 {#notes}
 
-서론의 질문에 답하기, hedging, 한계 쓰기 (discussion-builder)
+서론의 질문에 답하기, hedging, 다른 설명 따지기, 한계 쓰기 (discussion-builder)

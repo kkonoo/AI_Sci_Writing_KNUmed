@@ -10,7 +10,7 @@ include-after-body: ../assets/ai-lab.html
 
 By the end of this week, you will be able to:
 
-- Compare two or three candidate journals by scope, recent papers, article types, costs and policies.
+- Choose one target journal from your [W9](w09_literature.qmd) journal candidate table, and check the information in the table again just before submission.
 - Find the rules in the Guide for Authors that apply to your manuscript, and turn them into a submission checklist.
 - Write a cover letter in a set structure.
 - Find and delete exaggeration, empty praise of the journal and made-up facts in a cover letter written by AI.
@@ -28,20 +28,11 @@ This week covers two jobs together: sending the manuscript to a journal, and ans
 
 The journals on this page are only examples of author guideline pages. They are not recommendations for where to submit. The examples come from the fictional example study (the UUO fibrosis model with compound X).
 
-### 1) Choose a journal by the people who will read your manuscript
+### 1) Settle on one target journal from your W9 candidate table
 
-- Rule: first check whether the people who would read and cite this manuscript read that journal. Do not choose by a single metric.
-- Look for candidates in two places. One is the journals that appear often in your reference table from [W8](w08_literature.qmd). The other is the journals that published papers with a similar question or method in the past two or three years, which you can find in PubMed. Record this search in the W8 search log form as well.
-- Fill in the table below for each candidate. In each cell, give the link or DOI of the page that supports it.
-
-| Item | What to check |
-|---|---|
-| Scope (Aims & Scope) | Copy the sentence that matches your manuscript word for word |
-| Recent similar papers | DOIs of at least two papers from the past two or three years |
-| Article types | The type that fits your manuscript, and its limits on words and figures |
-| Access and costs | Whether the journal is open access, and a link to the page on article processing charges (APCs) |
-| Policies | AI policy, data sharing, reporting guidelines, whether preprints are allowed, whether peer review records are published |
-| Is the journal trustworthy? | The [Think. Check. Submit.](https://thinkchecksubmit.org/) checklist, and the indexing information in the [NLM Catalog](https://www.ncbi.nlm.nih.gov/nlmcatalog/) |
+- Rule: check the first choice in your [W9](w09_literature.qmd#journal) journal candidate table with your supervisor, and settle on one journal. Choose the journal by the people who will read and cite this manuscript, not by a metric.
+- Just before submission, check the cells of the table again. Costs, AI policies and the limits for each article type can change. Write down the date you checked again.
+- If the claim or the article type of your manuscript changed after W9, check whether the scope (Aims & Scope) still fits. If it does not, look at the next journal in your candidate table.
 
 ### 2) Read the author guidelines on the journal's own pages
 
@@ -61,6 +52,10 @@ The journals on this page are only examples of author guideline pages. They are 
 - Data availability statement: state where the raw data are deposited (for example, a GEO accession). In dry lab work, give the accessions of the public data you reanalyzed and the location of your code.
 - AI use disclosure: as the [AI use rules](../ai_rules.qmd#in-the-paper) say, state your AI use in the Methods or the Acknowledgments, following the target journal's rules. Check what you confirmed in [W6](w06_methods_legends.qmd) again against the target journal's rules. Some journals also ask you to state it in the cover letter. Example: the [ICMJE recommendations](https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html).
 - Conflicts of interest, funding and author contributions: use the journal's forms. Examples: the [ICMJE disclosure form](https://www.icmje.org/disclosure-of-interest/), and [CRediT](https://credit.niso.org/) for classifying author contributions.
+- Publication ethics: check authorship, reuse of text and duplicate publication.
+  - Authorship: every author must meet all [four ICMJE criteria](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html). These are (1) a substantial contribution to the design, data acquisition, analysis or interpretation, (2) drafting the manuscript or revising it critically for important content, (3) approving the final version, and (4) agreeing to be accountable for the whole work. List people who meet only some of the criteria in the Acknowledgments. AI cannot be an author.
+  - Reuse of text: do not copy sentences from other papers. This includes papers you wrote before. If your Methods must match an earlier paper, cite that paper and check how much reuse the journal allows. Journals check submitted manuscripts with similarity-checking tools (for example, iThenticate).
+  - Duplicate publication: do not submit the same manuscript to two journals at once. Do not publish results that are already published as if they were new ([ICMJE, Overlapping Publications](https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html)). Check the journal's policy on how it treats preprints and conference abstracts.
 - Cover letter, and suggested and excluded reviewers (when the journal asks for them).
 
 ### 4) Put in the cover letter only the facts that the editor needs to decide whether to send it for review
@@ -186,7 +181,7 @@ Rules
 
 - Author guidelines and the Aims & Scope are public text, so they fall in the "Free to use" row for both tracks.
 - Track A: the sentences and numbers from your own manuscript that go into the fact memo fall in the "Conditional (track A)" row. Get your supervisor's agreement, and use only tools set so that your input is not used for training. Do not put in raw data or figure files.
-- Track B: a track B manuscript falls in the "Free to use" row. Use the journal that published the original paper as your target journal. For the journal comparison, practice by asking where this manuscript would fit if you sent it somewhere else.
+- Track B: a track B manuscript falls in the "Free to use" row. Use the journal that published the original paper as your target journal.
 - The checklist and the cover letter that AI writes fall in the "Always verify" row for both tracks.
 
 ## Practice 2. Responding to reviewers {#practice-response}
@@ -265,7 +260,7 @@ These are the places where AI often goes wrong in responses to reviewers. Check 
 - [ ] Promises you did not make: if the draft says we will or will be addressed in future studies, delete it, or state truthfully that you did not do it.
 - [ ] Changed numbers: the numbers of samples and cells and the P values are the same as in the authors' response or the revised manuscript. (check the source)
 - [ ] Made-up locations: the page, line and figure numbers exist, and the content that the response describes is at that place. (check the source)
-- [ ] New references: you found each reference newly cited in the response yourself, as in [W8](w08_literature.qmd). You checked it through its DOI or PubMed and recorded it in your search log. Do not use references that AI suggested as they are. (check the source)
+- [ ] New references: you found each reference newly cited in the response yourself, as in [W9](w09_literature.qmd). You checked it through its DOI or PubMed and recorded it in your search log. Do not use references that AI suggested as they are. (check the source)
 - [ ] Missed requests: when you split the comment into its requests, none of them is left unanswered.
 - [ ] Strength of claims: there are no phrases stronger than what you did, such as fully addressed or clearly demonstrates. (read side by side)
 - [ ] Tone: the thanks is one sentence, and no sentence blames the reviewer.
@@ -279,7 +274,7 @@ A cover letter and one response letter
 - Length: the cover letter is at most one page (250–400 words in English). An English response to one reviewer comment (150–300 words) and a comparison memo written in Korean (half a page).
 - Format
   - Cover letter: a letter that names the target journal and the manuscript title. Follow the structure above.
-  - Target journal table: one target journal. Use the table format in the principles above, with a link or DOI in each cell.
+  - Target journal table: the one journal you chose from your [W9](w09_literature.qmd#journal) candidate table, with a link or DOI and the date you checked again in each cell.
   - Submission checklist: one target journal. For each item, give the supporting text from the guidelines page and the current state of your manuscript (meets it, or needs fixing).
   - Response: quote the comment → thanks → what you did → where it changed.
   - Comparison memo: where your response differs from the real authors' response, and what you would take from the authors' response and what you would fix.
@@ -301,4 +296,4 @@ A cover letter and one response letter
 
 # Notes {#notes}
 
-Choosing a journal, the Guide for Authors, and the submission checklist. Practicing responses with a published Peer Review File: thanks → what you did → where the change is
+Settling on a target journal, the Guide for Authors, the submission checklist, and publication ethics (authorship, reuse of text, duplicate publication). Practicing responses with a published Peer Review File: thanks → what you did → where the change is

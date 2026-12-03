@@ -173,8 +173,8 @@ Abstract, Title 3안
   2. 줄이기 전 판, 줄인 판, 뺀 내용 목록(뺀 이유 한 줄씩)
   3. Title 세 안과 각 단어 수, 고른 안과 그 이유 2~3줄
   4. 투고 예정 저널의 Abstract와 Title 규정, 그리고 확인한 페이지 URL
-- Abstract의 수치는 [W9](w09_midterm_review.qmd) 반영본의 Results와 맞춘다.
-- 트랙 A: 투고할 저널을 지도교수와 정하고, 그 저널의 규정을 따른다.
+- Abstract의 수치는 [W8](w08_midterm_review.qmd) 반영본의 Results와 맞춘다.
+- 트랙 A: [W9](w09_literature.qmd#journal) 저널 후보 표의 1순위를 지도교수와 정하고, 그 저널의 규정을 따른다.
 - 트랙 B: 실제 논문이 실린 저널의 규정을 따른다. 실제 논문의 Abstract를 읽지 않고 썼다는 것을 한 줄로 적는다. 이 과제를 낸 뒤부터 실제 논문 전체를 읽어도 된다. 이때 낸 원고 전체를 따로 보관한다. 이 판이 [W15](w15_final.qmd) 비교 메모의 기준이 된다.
 - 평가 기준:
   - 다섯 부분이 있고, 수치와 n이 Results와 같다.

@@ -26,7 +26,7 @@ include-after-body: ../../assets/ai-lab.html
 ![언어 모델은 다음에 올 말을 확률로 고른다. 확률은 예시 값이다.](../../assets/img/basics/next_word.svg){fig-alt="지금까지의 글 'Compound X reduced the fibrotic area in' 뒤에 올 후보 네 개와 확률 막대가 있다. UUO kidneys, mice, the obstructed kidney, patients 순이고, patients는 그럴듯하지만 이 연구에는 틀린 말로 표시되어 있다."}
 
 - 대규모 언어 모델(LLM)은 많은 글을 학습해서, 앞의 글 다음에 올 말을 이어 씀. 답할 때 사실을 찾아보지 않음.
-- 그래서 틀린 내용도 자연스러운 문장으로 나옴. 없는 참고문헌이 대표적임([W8](w08_literature.qmd)).
+- 그래서 틀린 내용도 자연스러운 문장으로 나옴. 없는 참고문헌이 대표적임([W9](w09_literature.qmd)).
 - 학습한 자료에는 마지막 시점(지식 시점)이 있음. 그 뒤의 논문과 규정은 모름.
 - 웹 검색 기능을 켜면 검색 결과를 읽고 답함. 하지만 결과를 잘못 요약하기도 하므로 출처는 직접 엶.
 - 한 대화 안에서만 앞 내용을 기억함. 대화가 너무 길면 앞부분을 놓침. 새 주제는 새 대화에서 시작함.
@@ -84,7 +84,7 @@ include-after-body: ../../assets/ai-lab.html
 | 같은 반 학생의 Figure 순서 카드, 초안, 참고문헌 표 | 넣지 않기 | 남의 원고 |
 | 아직 발표하지 않은 가설, 연구실이 준비 중인 과제 아이디어 | 넣지 않기 | 과제·특허 전 아이디어 |
 
-- 같은 반 학생의 작업물은 학술지에서 심사하는 원고와 같게 다룸. 카드, 초안, 참고문헌 표 모두 해당함. 동료 리뷰([W9](w09_midterm_review.qmd), [W13](w13_polishing.qmd))에서 받은 원고는 AI에 넣지 않고 직접 읽고 씀.
+- 같은 반 학생의 작업물은 학술지에서 심사하는 원고와 같게 다룸. 카드, 초안, 참고문헌 표 모두 해당함. 동료 리뷰([W8](w08_midterm_review.qmd), [W13](w13_polishing.qmd))에서 받은 원고는 AI에 넣지 않고 직접 읽고 씀.
 - 내 원고에 대해 받은 리뷰 의견은 다름. 리뷰어 이름을 지우고 학습 제외 설정을 한 도구에서는 넣을 수 있음([받은 리뷰](../ai_rules.qmd#received-reviews)).
 - 입력이 학습에 쓰이지 않게 하는 설정은 도구마다 위치와 이름이 다름. [기초 용어](../glossary.qmd#training-settings)에 정리했음.
 

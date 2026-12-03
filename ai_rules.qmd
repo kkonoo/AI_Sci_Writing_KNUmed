@@ -32,7 +32,7 @@ After you submit the [W12](chapters/w12_abstract_title.qmd) assignment, you may 
 
 ## Putting received reviews into AI {#received-reviews}
 
-You may put review comments that you received on your own manuscript into AI if you meet all of the conditions below. This covers comments from peer review in class ([W9](chapters/w09_midterm_review.qmd), [W13](chapters/w13_polishing.qmd)) and comments from journal reviewers.
+You may put review comments that you received on your own manuscript into AI if you meet all of the conditions below. This covers comments from peer review in class ([W8](chapters/w08_midterm_review.qmd), [W13](chapters/w13_polishing.qmd)) and comments from journal reviewers.
 
 - Remove anything that shows who wrote the review, such as the reviewer's name.
 - Use only tools set so that your input is not used for training.

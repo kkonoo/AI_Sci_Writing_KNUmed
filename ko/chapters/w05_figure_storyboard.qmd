@@ -130,6 +130,7 @@ IQR, interquartile range; eGFR, estimated glomerular filtration rate.
 ## 5) 저널 그림 규격을 처음부터 맞춘다
 
 - 다 그린 그림을 나중에 줄이면 글자와 선이 읽히지 않는다. 처음부터 최종 크기로 그린다.
+- 투고할 저널을 아직 정하지 않았으면 내 분야 논문이 자주 실리는 저널 하나로 임시로 맞춘다. 저널 후보는 [W9](w09_literature.qmd#journal)에서 비교한다.
 - 두 저널의 규격 예시다 (2026-11-10에 각 저널 페이지에서 확인).
 
 | 항목 | Nature | PLOS ONE |

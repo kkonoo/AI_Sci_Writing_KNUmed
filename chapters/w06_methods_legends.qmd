@@ -25,7 +25,7 @@ include-after-body: ../assets/ai-lab.html
 - The test question: could a graduate student in another lab in the same field do the same experiment from this Methods section alone?
 - What wet-lab Methods often leave out: the strain, sex, age and supplier of the animals. The manufacturer, catalog number and dose of each reagent, and the route and timing of administration. How quantification was done (which areas, how many images, whether it was blinded). Software names and versions.
 - What dry-lab Methods often leave out: the data source and accession numbers, the criteria used to filter cells, package names and versions, the main parameters, and where the code is published.
-- Cite standard methods, and describe only what you changed. Do not stop at "as described previously". Check that a cited methods paper really exists, using the steps in [W8](w08_literature.qmd).
+- Cite standard methods, and describe only what you changed. Do not stop at "as described previously". Check that a cited methods paper really exists, using the steps in [W9](w09_literature.qmd).
 - Each study design has its own reporting guideline.
   - Animal studies: [ARRIVE 2.0](https://arriveguidelines.org/arrive-guidelines). Its minimum set, the Essential 10, covers study design, sample size, inclusion and exclusion criteria, randomization, blinding, outcome measures, statistical methods, experimental animals, experimental procedures and results (Percie du Sert et al. 2020, [doi:10.1371/journal.pbio.3000410](https://doi.org/10.1371/journal.pbio.3000410)).
   - For other designs (observational studies, clinical trials, diagnostic studies and so on), find the matching guideline at the [EQUATOR Network](https://www.equator-network.org/).

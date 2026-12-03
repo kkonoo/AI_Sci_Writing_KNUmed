@@ -10,7 +10,7 @@ include-after-body: ../../assets/ai-lab.html
 
 이번 주가 끝나면 다음을 할 수 있다.
 
-- 대상 저널 후보 2~3곳을 범위, 최근 논문, 논문 유형, 비용, 정책으로 비교할 수 있다.
+- [W9](w09_literature.qmd) 저널 후보 표에서 대상 저널 하나를 정하고, 투고 직전에 표의 정보를 다시 확인할 수 있다.
 - 투고 규정(Guide for Authors)에서 내 원고에 해당하는 규정을 찾아 투고 체크리스트로 만들 수 있다.
 - 정해진 구조로 Cover letter를 쓸 수 있다.
 - AI가 쓴 Cover letter에서 과장, 저널에 대한 빈 칭찬, 지어낸 사실을 찾아 지울 수 있다.
@@ -28,20 +28,11 @@ include-after-body: ../../assets/ai-lab.html
 
 이 페이지에 나오는 저널은 규정 페이지의 예시일 뿐이다. 투고할 저널로 권하는 것이 아니다. 예문은 가상의 예시 연구(UUO 섬유화 모델과 compound X)에서 가져왔다.
 
-### 1) 저널은 내 원고를 읽을 독자로 고른다
+### 1) 대상 저널은 W9 후보 표에서 하나로 정한다
 
-- 규칙: 이 원고를 읽고 인용할 사람이 그 저널을 읽는지부터 본다. 지표 하나만 보고 고르지 않는다.
-- 후보는 두 곳에서 찾는다. 하나는 [W8](w08_literature.qmd) 참고문헌 표에서 자주 나온 저널이다. 다른 하나는 PubMed에서 최근 2~3년 사이 비슷한 질문이나 방법의 논문이 실린 저널이다. 이 검색도 W8의 검색 기록 양식에 남긴다.
-- 후보마다 아래 표를 채운다. 칸마다 근거 페이지의 링크나 DOI를 적는다.
-
-| 항목 | 확인할 것 |
-|---|---|
-| 범위(Aims & Scope) | 내 원고와 맞는 문장을 원문 그대로 옮긴다 |
-| 최근 비슷한 논문 | 최근 2~3년 논문 2편 이상의 DOI |
-| 논문 유형(article types) | 내 원고에 맞는 유형과 단어 수, 그림 수 제한 |
-| 공개 방식과 비용 | 오픈 액세스 여부, 게재료(APC) 페이지 링크 |
-| 정책 | AI 정책, 데이터 공개, 보고 지침, preprint 허용, 심사 기록 공개 여부 |
-| 신뢰할 수 있는 저널인가 | [Think. Check. Submit.](https://thinkchecksubmit.org/) 점검표, [NLM Catalog](https://www.ncbi.nlm.nih.gov/nlmcatalog/)의 색인 정보 |
+- 규칙: [W9](w09_literature.qmd#journal) 저널 후보 표의 1순위를 지도교수와 확인하고 하나로 정한다. 저널은 지표가 아니라 이 원고를 읽고 인용할 독자로 고른다.
+- 투고 직전에 표의 칸을 다시 확인한다. 게재료, AI 정책, 논문 유형의 제한은 바뀔 수 있다. 다시 확인한 날짜를 적는다.
+- W9 뒤에 원고의 주장이나 논문 유형이 바뀌었으면 범위(Aims & Scope)가 아직 맞는지 본다. 맞지 않으면 후보 표의 다음 저널을 본다.
 
 ### 2) 투고 규정은 원문을 읽는다
 
@@ -61,6 +52,10 @@ include-after-body: ../../assets/ai-lab.html
 - Data availability statement: 원 데이터를 어디에 두었는지 쓴다(예: GEO accession). dry lab은 다시 분석한 공개 데이터의 accession과 코드 위치를 쓴다.
 - AI 사용 공개: [AI 사용 규칙](../ai_rules.qmd#in-the-paper)대로 대상 저널 규정에 맞춰 Methods나 Acknowledgments에 밝힌다. [W6](w06_methods_legends.qmd)에서 확인한 내용을 대상 저널 규정으로 다시 확인한다. Cover letter에도 쓰라는 곳이 있다. 예: [ICMJE 권고](https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html).
 - 이해 상충(conflicts of interest), 연구비, 저자 기여: 저널 양식을 쓴다. 예: [ICMJE disclosure form](https://www.icmje.org/disclosure-of-interest/), 저자 기여 분류 [CRediT](https://credit.niso.org/).
+- 출판 윤리: 저자 자격, 문장 재사용, 중복 게재를 확인한다.
+  - 저자 자격: 저자는 [ICMJE의 네 기준](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html)을 모두 만족해야 한다. (1) 설계, 데이터 얻기, 분석, 해석 가운데 하나에 크게 기여함, (2) 원고를 쓰거나 중요한 내용을 비판적으로 고침, (3) 최종본을 승인함, (4) 연구 전체에 책임지기로 동의함이다. 일부만 만족하는 사람은 Acknowledgments에 쓴다. AI는 저자가 될 수 없다.
+  - 문장 재사용: 다른 논문의 문장을 옮기지 않는다. 내가 전에 쓴 논문도 마찬가지다. Methods를 이전 논문과 같게 써야 하면 그 논문을 인용하고, 저널이 어디까지 허용하는지 확인한다. 저널은 투고 원고를 유사도 검사 도구(예: iThenticate)로 확인한다.
+  - 중복 게재: 같은 원고를 두 저널에 동시에 내지 않는다. 이미 실린 결과를 새 결과처럼 다시 내지 않는다([ICMJE, Overlapping Publications](https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html)). preprint와 학회 초록을 어떻게 보는지는 저널 정책에서 확인한다.
 - Cover letter, 추천 리뷰어와 제외 리뷰어(저널이 요구할 때).
 
 ### 4) Cover letter에는 편집자가 심사를 보낼지 정하는 데 필요한 사실만 쓴다
@@ -186,7 +181,7 @@ We did not state this clearly in the original manuscript. We measured the fibrot
 
 - 투고 규정과 Aims & Scope는 공개된 글이므로 두 트랙 모두 자유롭게 칸이다.
 - 트랙 A: 사실 메모에 들어가는 본인 원고의 문장과 수치는 조건부 (트랙 A) 칸이다. 지도교수 동의, 학습에 쓰이지 않는 설정, 원 데이터와 그림 파일 넣지 않기를 지킨다.
-- 트랙 B: 트랙 B 원고이므로 자유롭게 칸이다. 대상 저널은 원래 논문이 실린 저널로 한다. 저널 비교는 이 원고를 다른 곳에 낸다면 어디가 맞을지로 연습한다.
+- 트랙 B: 트랙 B 원고이므로 자유롭게 칸이다. 대상 저널은 원래 논문이 실린 저널로 한다.
 - AI가 만든 체크리스트와 Cover letter는 두 트랙 모두 꼭 검증 칸이다.
 
 ## 실습 2. 리뷰어 답변 {#practice-response}
@@ -265,7 +260,7 @@ AI에 저널 이름만 주고 규정을 묻는 것. AI는 학습한 시점의 �
 - [ ] 하지 않은 약속: we will, will be addressed in future studies가 있으면 지우거나, 하지 않았다고 사실대로 쓴다.
 - [ ] 바뀐 수치: 샘플 수, 세포 수, P 값이 저자 답변이나 수정본과 같다. (원문 확인)
 - [ ] 지어낸 위치: 쪽, 줄, Figure 번호가 실제로 있고, 그 자리에 말한 내용이 있다. (원문 확인)
-- [ ] 새 참고문헌: 답변에 새로 인용한 문헌은 [W8](w08_literature.qmd)처럼 직접 찾아 DOI나 PubMed로 확인하고 검색 기록에 남겼다. AI가 제안한 문헌을 그대로 쓰지 않는다. (원문 확인)
+- [ ] 새 참고문헌: 답변에 새로 인용한 문헌은 [W9](w09_literature.qmd)처럼 직접 찾아 DOI나 PubMed로 확인하고 검색 기록에 남겼다. AI가 제안한 문헌을 그대로 쓰지 않는다. (원문 확인)
 - [ ] 빠진 요구: 의견 안의 요구를 하나씩 나눴을 때 답하지 않은 것이 없다.
 - [ ] 주장 강도: fully addressed, clearly demonstrates처럼 한 일보다 센 표현이 없다. (나란히 읽기)
 - [ ] 어조: 감사가 한 문장이고, 리뷰어를 탓하는 문장이 없다.
@@ -279,7 +274,7 @@ Cover letter와 답변서 1건
 - 분량: Cover letter 1쪽 이내(영어 250~400단어). 리뷰어 의견 1건에 대한 영어 답변(150~300단어)과 한국어 비교 메모(반 쪽).
 - 형식
   - Cover letter: 대상 저널 이름과 원고 제목을 넣은 편지. 위 구조를 따른다.
-  - 대상 저널 표: 대상 저널 한 곳. 위 원칙의 표 형식이고 칸마다 링크나 DOI가 있다.
+  - 대상 저널 표: [W9](w09_literature.qmd#journal) 후보 표에서 고른 한 곳. 칸마다 링크나 DOI와 다시 확인한 날짜가 있다.
   - 투고 체크리스트: 대상 저널 한 곳. 항목마다 규정 페이지의 근거와 내 원고의 현재 상태(맞음, 고칠 것)를 적는다.
   - 답변: 의견 인용 → 감사 → 한 일 → 바뀐 위치.
   - 비교 메모: 내 답변과 실제 저자 답변이 어디서 다른지, 저자 답변에서 가져올 점과 고칠 점.
@@ -301,4 +296,4 @@ Cover letter와 답변서 1건
 
 # 메모 {#notes}
 
-저널 고르기, Guide for Authors, 투고 체크리스트. 공개된 Peer Review File로 답변 연습: 감사 → 한 일 → 바뀐 위치
+대상 저널 정하기, Guide for Authors, 투고 체크리스트, 출판 윤리(저자 자격, 문장 재사용, 중복 게재). 공개된 Peer Review File로 답변 연습: 감사 → 한 일 → 바뀐 위치

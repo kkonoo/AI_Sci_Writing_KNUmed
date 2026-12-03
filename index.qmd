@@ -31,8 +31,8 @@ When you use AI, follow the [AI use rules](ai_rules.qmd).
 1. Know what each part of a paper does, and write a manuscript in this order: figures → Methods → Results → Introduction → Discussion → Abstract → Title.
 2. Find and fix English sentences that are hard to read (noun stacks, long modifiers, translationese, phrases common in AI text).
 3. Write the story line of a paper in five sentences, and expand it into one paragraph with a clear topic sentence.
-4. Tell apart the jobs you can give to AI from the jobs you must not, and check the sentences, references and numbers that AI produces against the original sources.
-5. Write a cover letter and a response to reviewers in a set structure.
+4. Tell apart the jobs you can give to AI from the jobs you must not, and check the sentences, references and numbers that AI produces against the original sources. Record your AI use, and disclose it in the manuscript as your university and journal require.
+5. Choose a target journal with reasons, and write a cover letter and a response to reviewers in a set structure. Follow publication ethics on authorship, reuse of text and duplicate publication.
 
 ## Two tracks {#tracks}
 
@@ -68,8 +68,8 @@ For track B, a good choice is a paper in a high-impact journal whose review reco
 | 5 | [Figure storyboard](chapters/w05_figure_storyboard.qmd) | Figure order cards |
 | 6 | [Methods and figure legends](chapters/w06_methods_legends.qmd) | Draft Methods and legends |
 | 7 | [Results](chapters/w07_results.qmd) | Draft Results |
-| 8 | [Finding and citing literature](chapters/w08_literature.qmd) | Reference table and verification log |
-| 9 | [Midterm check](chapters/w09_midterm_review.qmd) | Version revised after peer review |
+| 8 | [Midterm check](chapters/w08_midterm_review.qmd) | Version revised after peer review |
+| 9 | [Finding and citing literature](chapters/w09_literature.qmd) | Reference table, verification log, journal candidate table |
 | 10 | [Introduction](chapters/w10_introduction.qmd) | Draft Introduction |
 | 11 | [Discussion](chapters/w11_discussion.qmd) | Draft Discussion |
 | 12 | [Abstract and title](chapters/w12_abstract_title.qmd) | Abstract, and three title options |
@@ -89,7 +89,7 @@ For track B, a good choice is a paper in a high-impact journal whose review reco
 | Weekly assignments | 25% |
 | Final manuscript | 30% |
 | AI use log | 15% |
-| Peer review (week 9 10%, week 13 10%) | 20% |
+| Peer review (week 8 10%, week 13 10%) | 20% |
 | Attendance and participation | 10% |
 
 We do not grade whether you used AI. We grade what you gave to AI and how you checked the result.

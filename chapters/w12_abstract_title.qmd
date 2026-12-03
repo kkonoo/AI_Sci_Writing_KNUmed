@@ -173,8 +173,8 @@ Abstract, and three title options
   2. The version before shortening, the shortened version, and the list of what you dropped (with a one-line reason for each)
   3. The three title options with their word counts, the option you chose, and 2–3 lines on why
   4. Your target journal's guidelines for the Abstract and title, and the URL of the page where you checked them
-- Make the numbers in the Abstract match the Results of your [W9](w09_midterm_review.qmd) revised version.
-- Track A: choose the target journal with your supervisor, and follow its guidelines.
+- Make the numbers in the Abstract match the Results of your [W8](w08_midterm_review.qmd) revised version.
+- Track A: settle on the first choice in your [W9](w09_literature.qmd#journal) journal candidate table with your supervisor, and follow its guidelines.
 - Track B: follow the guidelines of the journal that published the original paper. State in one line that you wrote without reading the Abstract of the original paper. After you submit this assignment, you may read the whole original paper. At that point, keep a separate copy of the whole manuscript you have submitted. This version is the baseline for the [W15](w15_final.qmd) comparison memo.
 - Grading criteria:
   - The five parts are there, and the numbers and n match the Results.

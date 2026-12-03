@@ -26,7 +26,7 @@ This week has two parts. The first part covers how AI tools work. The second par
 ![A language model picks the next words by probability. The probabilities are illustrative.](../assets/img/basics/next_word.en.svg){fig-alt="After the text 'Compound X reduced the fibrotic area in', four candidates with probability bars: UUO kidneys, mice, the obstructed kidney, patients. Patients is marked as plausible but wrong for this study."}
 
 - A large language model (LLM) learns from a large amount of text. It then continues a text with the words that are likely to come next. It does not look up facts when it answers.
-- So wrong content also comes out in natural sentences. References that do not exist are the typical example ([W8](w08_literature.qmd)).
+- So wrong content also comes out in natural sentences. References that do not exist are the typical example ([W9](w09_literature.qmd)).
 - The training material ends at a certain date, the knowledge cutoff. The model does not know papers or policies that came after that date.
 - If you turn on web search, the model reads the search results before it answers. But it can summarize the results wrongly, so open the sources yourself.
 - The model remembers earlier content only within one conversation. If a conversation gets too long, it loses track of the early parts. Start each new topic in a new conversation.
@@ -84,7 +84,7 @@ The rules are on the [AI use rules](../ai_rules.qmd) page. Below, you apply thos
 | A classmate's figure order cards, draft or reference table | Do not put in | Someone else's manuscript |
 | An unpublished hypothesis, or a grant idea that the lab is preparing | Do not put in | An idea not yet filed in a grant or patent |
 
-- Treat a classmate's work like a manuscript under review at a journal. This covers figure order cards, drafts and reference tables. Do not put a manuscript you receive in peer review ([W9](w09_midterm_review.qmd), [W13](w13_polishing.qmd)) into AI. Read it and write your review yourself.
+- Treat a classmate's work like a manuscript under review at a journal. This covers figure order cards, drafts and reference tables. Do not put a manuscript you receive in peer review ([W8](w08_midterm_review.qmd), [W13](w13_polishing.qmd)) into AI. Read it and write your review yourself.
 - Review comments that you received on your own manuscript are different. You may put them into a tool that uses the setting that keeps your input out of training, after you remove the reviewer's name ([received reviews](../ai_rules.qmd#received-reviews)).
 - The setting that keeps your input out of training has a different name and location in each tool. The [Glossary](../glossary.qmd#training-settings) lists them.
 

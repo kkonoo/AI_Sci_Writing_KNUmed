@@ -29,8 +29,8 @@ https://kkonoo.github.io/AI_Sci_Writing_KNUmed/
 | 5 | Figure 스토리보드 | | |
 | 6 | Methods와 Figure legend | | |
 | 7 | Results | | |
-| 8 | 문헌 찾기와 인용 | | |
-| 9 | 중간 점검 | | |
+| 8 | 중간 점검 | | |
+| 9 | 문헌 찾기와 인용 | | |
 | 10 | Introduction | | |
 | 11 | Discussion | | |
 | 12 | Abstract와 Title | | |

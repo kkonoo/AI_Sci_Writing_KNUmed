@@ -130,6 +130,7 @@ IQR, interquartile range; eGFR, estimated glomerular filtration rate.
 ## 5) Match the journal's figure specifications from the start
 
 - If you shrink a finished figure later, its text and lines become hard to read. Draw each figure at its final size from the start.
+- If you have not chosen a target journal yet, use a journal that often publishes papers in your field for now. You compare candidate journals in [W9](w09_literature.qmd#journal).
 - The specifications of two journals serve as examples here (checked on each journal's pages on 2026-11-10).
 
 | Item | Nature | PLOS ONE |

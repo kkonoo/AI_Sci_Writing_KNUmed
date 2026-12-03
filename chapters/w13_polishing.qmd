@@ -107,7 +107,7 @@ The examples come from the fictional example study that we have used since [W5](
 
 ## 6) When you read a peer's manuscript, report how you read it instead of rewriting it
 
-- This week is the second peer review week, after [W9](w09_midterm_review.qmd).
+- This week is the second peer review week, after [W8](w08_midterm_review.qmd).
 - Under the AI use rules, a peer's manuscript, figure order cards and reference table are someone else's manuscript. Do not put them into AI. Read them yourself.
 - The reader does not rewrite sentences for the author. Instead, the reader gives back the four things below.
   - Write down the central contribution of the whole manuscript as you read it, in one sentence. The author compares this with their five-sentence summary from [W1](w01_orientation.qmd). If you read it differently, the focus of the manuscript is blurred.
@@ -188,7 +188,7 @@ Revised full manuscript
   - There is less translationese and fewer [W2](w02_readable_sentences.qmd) patterns, and the meaning and numbers did not change during revision.
   - The whole manuscript follows the term list.
   - For each peer comment, the table says whether and where you addressed it, or why you did not.
-- The review you wrote for your peer is graded as part of the peer review score (the W13 share of 10%, out of 20% of the total grade). The criteria are the same as in [W9](w09_midterm_review.qmd#assignment). We check that each comment has a location and a reason, and that major and minor problems are kept apart. The instructor does the grading.
+- The review you wrote for your peer is graded as part of the peer review score (the W13 share of 10%, out of 20% of the total grade). The criteria are the same as in [W8](w08_midterm_review.qmd#assignment). We check that each comment has a location and a reason, and that major and minor problems are kept apart. The instructor does the grading.
 - Submission: through the university LMS. Deadlines are announced separately.
 - If you used AI, submit your AI use log as well.
 

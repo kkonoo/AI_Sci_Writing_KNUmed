@@ -9,8 +9,9 @@ include-after-body: ../assets/ai-lab.html
 ## This week's goals
 
 - By the end of this week, you can answer the question raised in the Introduction in the first paragraph of the Discussion.
-- You can compare your main results with earlier studies from your [W8](w08_literature.qmd) reference table. When your results differ, you can explain why.
+- You can compare your main results with earlier studies from your [W9](w09_literature.qmd) reference table. When your results differ, you can explain why.
 - You can choose verbs and hedging that match the strength of the evidence.
+- You can look for other explanations of your main results, and say with evidence whether your data rule them out.
 - You can write limitations and next steps that come from the design of this study, not general statements that fit any study.
 :::
 
@@ -18,7 +19,7 @@ include-after-body: ../assets/ai-lab.html
 
 The Discussion has three jobs. It says how the results filled the gap set out in the Introduction, it states the limits of the interpretation, and it says what the results add to the field (Mensh & Kording 2017, rule 8). In the five sentences of [W1](w01_orientation.qmd), it covers what it means. In Schimel's (2012) terms, it is the Resolution.
 
-The examples come from a fictional example study. In this study, the fictional drug compound X reduced fibrosis in the mouse unilateral ureteral obstruction (UUO) model. The groups are sham, UUO + vehicle and UUO + compound X (10 mg/kg), with n = 6 male C57BL/6J mice per group, 8 weeks old. Kidneys were collected on day 7. As in the Methods example in [W6](w06_methods_legends.qmd), compound X was given daily from the day of surgery (day 0) to day 6. The numbers are made up. The reference numbers in the examples are placeholders for numbers from your [W8](w08_literature.qmd) reference table.
+The examples come from a fictional example study. In this study, the fictional drug compound X reduced fibrosis in the mouse unilateral ureteral obstruction (UUO) model. The groups are sham, UUO + vehicle and UUO + compound X (10 mg/kg), with n = 6 male C57BL/6J mice per group, 8 weeks old. Kidneys were collected on day 7. As in the Methods example in [W6](w06_methods_legends.qmd), compound X was given daily from the day of surgery (day 0) to day 6. The numbers are made up. The reference numbers in the examples are placeholders for numbers from your [W9](w09_literature.qmd) reference table.
 
 ## 1) The first paragraph answers the question of the Introduction
 
@@ -40,7 +41,7 @@ Compound X reduced kidney fibrosis after UUO in mice. The fibrotic area fell fro
 ## 2) Compare with earlier studies: which agree, which differ, and why
 
 - From the second paragraph on, start each paragraph with one strength or weakness of this study. Then evaluate that point against the relevant literature (Mensh & Kording 2017, rule 8). As in the paragraph principles of [W3](w03_paragraphs.qmd), the first sentence is the topic of the paragraph.
-- Take the papers to compare with from your [W8](w08_literature.qmd) table. If your results differ, give the most likely reason. Common reasons are the model, dose, timing of treatment, observation period, cohort and measurement technique.
+- Take the papers to compare with from your [W9](w09_literature.qmd) table. If your results differ, give the most likely reason. Common reasons are the model, dose, timing of treatment, observation period, cohort and measurement technique.
 - Write what the data showed and what you inferred in separate sentences.
 
 ```{.text .before}
@@ -65,7 +66,23 @@ Mice lacking Smad3 also develop less fibrosis after UUO [7], and our results wit
 - Understated sentence: *Compound X might potentially have a possible effect on fibrosis.* This result was measured directly, with P = 0.0004. With three hedges stacked together, it is no longer clear what was found. Write it like the first row of the table.
 - Dry lab example (fictional): the proportion of the myofibroblast subtype MF2 was 24% in 8 patients with fibrosis and 7% in 6 controls (P = 0.008). This is a direct observation. The claim that the subtype "drives" fibrosis is a causal link that was not tested. Write "may contribute to", and state in the limitations that the data are cross-sectional.
 
-## 4) Write only the limitations that apply to this study, with their effect on the conclusion
+## 4) Check whether the results have other explanations, and give the evidence for ruling them out
+
+- For each main result, look for other explanations. Common ones are a systemic effect of the treatment, a confounder, bias in measurement, and cause and effect in the reverse order.
+- Put each explanation into one of three groups. If your data rule it out, give those data with the figure number. If you cannot rule it out, leave it open as a possibility, and also write it as a limitation (principle 5). Do not write explanations that do not apply to this design.
+
+```{.text .before}
+Compound X reduced fibrosis by directly inhibiting fibroblast activation.
+```
+
+```{.text .after}
+Compound X could have reduced fibrosis indirectly by making the mice ill. However, body weight did not differ between the UUO + compound X and UUO + vehicle groups (Fig. 1b). Compound X could also have reduced fibrosis by limiting the tubular injury that precedes it, rather than by acting on fibroblasts. We did not measure early tubular injury, so this explanation remains open.
+```
+
+- The Before claims one mechanism that was not tested, without weighing other explanations. The After rules out the first explanation with the body weight data. It leaves the second explanation open, because the data do not rule it out.
+- Candidate explanations from AI help you search widely. But find the evidence for ruling them out in your own figures and numbers, not in what AI says.
+
+## 5) Write only the limitations that apply to this study, with their effect on the conclusion
 
 - For each limitation, write three things: what the limitation is, which part of the conclusion it weakens, and how you reduced it or how it could be reduced.
 
@@ -79,7 +96,7 @@ We started compound X on the day of surgery. Our data therefore show that it lim
 
 - Limitations that often apply in dry lab work include a small sample of 8 patients and 6 controls, and batch effects from combining public data from several institutions. Others are cross-sectional data from one time point, which cannot show the order of events, and cell annotation that changes with the choice of marker genes. The number of samples used for validation with spatial transcriptomics can also be a limitation.
 
-## 5) Next steps come from the limitations, and the last sentence matches the Introduction
+## 6) Next steps come from the limitations, and the last sentence matches the Introduction
 
 - Do not write only "Further studies are needed". Say which experiment answers which question.
 
@@ -95,22 +112,25 @@ Starting compound X after fibrosis is established, for example 3 days after UUO,
 
 # 2. Try it with AI {#try-with-ai}
 
-Get a paragraph plan and candidate limitations from AI. Then check the hedging of a first paragraph that you write yourself (25 min).
+Get a paragraph plan, candidate other explanations and candidate limitations from AI. Then check the hedging of a first paragraph that you write yourself (30 min).
 
 1. Without AI (5 min): put the question from the last paragraph of your Introduction next to your conclusion sentences from [W7](w07_results.qmd) (one for each figure, with numbers).
-2. (10 min) Get a paragraph plan and candidate limitations with the first prompt. Mark each candidate limitation as applies, does not apply or not sure.
+2. (15 min) Get a paragraph plan, candidate other explanations and candidate limitations with the first prompt. For each other explanation, look for the evidence that rules it out in your own figures, and mark it as ruled out, not ruled out or does not apply. Mark each candidate limitation as applies, does not apply or not sure.
 3. Without AI (5 min): write the first paragraph yourself.
 4. (5 min) Check the hedging of the first paragraph with the second prompt. You decide whether to change anything.
 
 ```text
-I am planning the paragraphs of the Discussion of a biomedical research paper in English. Do not write any sentences. Answer only with two tables.
+I am planning the paragraphs of the Discussion of a biomedical research paper in English. Do not write any sentences. Answer only with three tables.
 
 Table 1 columns: paragraph | main point in one sentence | figure that supports it | papers to compare with (numbers below only)
 - The first paragraph answers the question of the Introduction.
 - Order the results by importance, not by figure order.
 - For papers to compare with, use only numbers from the reference table below. If no paper fits, write "none".
 
-Table 2 columns: limitation of this study | which part of the conclusion it weakens | how to reduce it, or the next experiment
+Table 2 columns: main result | other explanation | what the data would show if that explanation were true | ruled out by the conclusion sentences below? (figure number, or "not ruled out")
+- Use as evidence for ruling out only what is in the conclusion sentences below. If there is no evidence, write "not ruled out".
+
+Table 3 columns: limitation of this study | which part of the conclusion it weakens | how to reduce it, or the next experiment
 - List only limitations that actually arise from the design below.
 - If you list a limitation that fits any study, such as "sample size was small", also say why it is a problem in this design.
 
@@ -130,7 +150,7 @@ Accept as evidence only what is in the conclusion sentences below.
 ```
 
 - Track A: the design details and conclusion sentences come from your own manuscript, so they are in the "Conditional (track A)" row. A new experiment idea for the next steps may be an idea not yet filed in a grant or patent. If so, it is in the "Do not put in" row. Leave that cell empty and write it yourself.
-- Track B: you are in the "Free to use" row. Write without reading the Discussion of the original paper. Take the papers to compare with only from your [W8](w08_literature.qmd) table, and do not use the paper you chose as the starting point of a literature search. Do not put the title, authors or DOI of the paper you chose into a prompt, and turn web search off. This week's exercise is to find limitations from the figures and Methods alone. You compare them with the limitations that the real authors wrote in the [W15](w15_final.qmd) comparison memo.
+- Track B: you are in the "Free to use" row. Write without reading the Discussion of the original paper. Take the papers to compare with only from your [W9](w09_literature.qmd) table, and do not use the paper you chose as the starting point of a literature search. Do not put the title, authors or DOI of the paper you chose into a prompt, and turn web search off. This week's exercise is to find limitations from the figures and Methods alone. You compare them with the limitations that the real authors wrote in the [W15](w15_final.qmd) comparison memo.
 - For both tracks, the papers to compare with and the links between citations and claims are in the "Always verify" row.
 
 ::: {#ai-lab}
@@ -146,6 +166,7 @@ These are the places where AI often goes wrong in a Discussion.
 - The citations do not support the claims. AI cites several numbers at once, or cites papers with opposite results after "consistent with". Check the source for each number.
 - It adds new results or numbers that are not in the Results. Compare with the conclusion sentences.
 - It stacks hedges. Example: "may possibly suggest". Keep only one.
+- It says that other explanations were ruled out without evidence. Check that the figures and numbers it gives as evidence are really in your conclusion sentences.
 
 ::: {.callout-warning}
 ## Do not copy the list of limitations that AI gives you
@@ -158,6 +179,7 @@ Checklist:
 - [ ] The first paragraph answers the question of the Introduction.
 - [ ] For each paper I compare with, I found the result in the source, and I said correctly whether it agrees or differs.
 - [ ] In each sentence, the strength of the verb matches the kind of evidence.
+- [ ] For each other explanation of a main result, I give the evidence that rules it out (figure number), or I say that it was not ruled out.
 - [ ] Each limitation states its effect on the conclusion.
 - [ ] The next steps follow from the limitations.
 - [ ] The last sentence answers the same question as the last paragraph of the Introduction.
@@ -170,16 +192,17 @@ This week, check the source for citations, cross-check limitations and interpret
 Draft Discussion
 
 - Length: 4–6 paragraphs, about 500–800 words.
-- Format: an English manuscript with line numbers. Cite with the numbers from your [W8](w08_literature.qmd) reference table. Submit the paragraph plan and the limitations table (limitation, effect on the conclusion, how to reduce it) with it.
+- Format: an English manuscript with line numbers. Cite with the numbers from your [W9](w09_literature.qmd) reference table. Submit the paragraph plan, the table of other explanations (explanation, ruled out or not, supporting figure) and the limitations table (limitation, effect on the conclusion, how to reduce it) with it.
 - Track A: write at least one limitation that only your design has, such as the timing of treatment, sex or the measures you used.
 - Track B: state in one line that you wrote without reading the Discussion of the original paper.
 - Grading criteria:
   - The first paragraph answers the question of the Introduction, and the last sentence matches the Introduction.
   - Hedging matches the strength of the evidence.
+  - Other explanations of the main results were weighed, and each one marked as ruled out has evidence in the data.
   - The limitations apply to this design, and their effect on the conclusion is stated.
 - If you used AI, submit your AI use log with the draft. Submit through the university LMS.
 - Deadlines are announced separately.
 
 # Notes {#notes}
 
-Answering the question raised in the Introduction, hedging, and writing limitations (discussion-builder)
+Answering the question raised in the Introduction, hedging, weighing other explanations, and writing limitations (discussion-builder)

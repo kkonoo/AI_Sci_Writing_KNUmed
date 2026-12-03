@@ -25,7 +25,7 @@ include-after-body: ../../assets/ai-lab.html
 - 기준 질문: 같은 분야의 다른 연구실 대학원생이 이 Methods만 보고 같은 실험을 할 수 있는가.
 - wet lab에서 빠지기 쉬운 것: 동물의 계통, 성별, 나이, 구입처. 시약의 제조사, 카탈로그 번호, 용량, 투여 경로와 시점. 정량 방법(어느 영역을 몇 장 찍었는지, 눈가림을 했는지). 소프트웨어 이름과 버전.
 - dry lab에서 빠지기 쉬운 것: 데이터 출처와 accession 번호, 세포를 거른 기준, 패키지 이름과 버전, 주요 파라미터, 코드를 공개한 위치.
-- 표준 방법은 인용하고, 바꾼 점만 적는다. "as described previously"로 끝내지 않는다. 인용한 방법 논문이 실제로 있는지는 [W8](w08_literature.qmd)의 방법으로 확인한다.
+- 표준 방법은 인용하고, 바꾼 점만 적는다. "as described previously"로 끝내지 않는다. 인용한 방법 논문이 실제로 있는지는 [W9](w09_literature.qmd)의 방법으로 확인한다.
 - 연구 설계마다 보고 지침(reporting guideline)이 있다.
   - 동물실험: [ARRIVE 2.0](https://arriveguidelines.org/arrive-guidelines). 최소 항목인 Essential 10은 연구 설계, 표본 크기, 포함·제외 기준, 무작위 배정, 눈가림, 결과 측정, 통계 방법, 실험동물, 실험 절차, 결과다 (Percie du Sert et al. 2020, [doi:10.1371/journal.pbio.3000410](https://doi.org/10.1371/journal.pbio.3000410)).
   - 다른 설계(관찰 연구, 임상시험, 진단 연구 등)는 [EQUATOR Network](https://www.equator-network.org/)에서 맞는 지침을 찾는다.
