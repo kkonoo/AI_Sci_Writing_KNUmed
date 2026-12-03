@@ -200,7 +200,7 @@ Results 초안
 - 분량: [W5](w05_figure_storyboard.qmd) 카드 수만큼 단락을 쓴다 (3~4단락). 단락마다 대략 100~200 단어. 소제목을 넣어도 된다.
 - 형식: 영어 원고, 파일 하나(Word 또는 PDF). 단락마다 앞에 해당 카드 번호를 적는다.
 - 트랙 A: 내 결과로 쓴다. 아직 끝나지 않은 분석은 [pending]으로 자리를 표시하고, 수치를 미리 지어 넣지 않는다.
-- 트랙 B: 논문의 그림, 내 [W5](w05_figure_storyboard.qmd) legend, 논문의 Methods만 보고 쓴다. 원 논문의 Results는 읽지 않는다. 실제 논문과의 비교는 [W15](w15_final.qmd)에 낸다.
+- 트랙 B: 논문의 그림, 내 [W6](w06_methods.qmd) legend 완성본, 논문의 Methods만 보고 쓴다. 원 논문의 Results는 읽지 않는다. 실제 논문과의 비교는 [W15](w15_final.qmd)에 낸다.
 - 평가 기준:
   1. 단락이 카드 순서를 따르고, 목적, 한 일, 결과, 해석 순서로 쓰였다.
   2. 수치, n, 통계가 정확하고 legend와 일치한다. significantly는 검정한 비교에만 썼다.

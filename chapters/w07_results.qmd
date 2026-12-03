@@ -200,7 +200,7 @@ Draft Results
 - Length: one paragraph for each [W5](w05_figure_storyboard.qmd) card (3–4 paragraphs), about 100–200 words each. You may add subheadings.
 - Format: an English manuscript, as one file (Word or PDF). Put the number of the matching card before each paragraph.
 - Track A: write from your own results. For analyses that are not finished, mark the place with [pending]. Do not make up numbers in advance.
-- Track B: write only from the paper's figures, your [W5](w05_figure_storyboard.qmd) legends and the paper's Methods. Do not read the Results of the original paper. You submit the comparison with the real paper in [W15](w15_final.qmd).
+- Track B: write only from the paper's figures, your completed [W6](w06_methods.qmd) legends and the paper's Methods. Do not read the Results of the original paper. You submit the comparison with the real paper in [W15](w15_final.qmd).
 - Grading criteria:
   1. The paragraphs follow the order of the cards, and each one runs purpose, what was done, result, interpretation.
   2. The values, n and statistics are correct and match the legends. The word significantly appears only with tested comparisons.

@@ -54,8 +54,8 @@ AI를 쓸 때는 [AI 사용 규칙](ai_rules.qmd)을 따른다.
 
 | 주 | 주제 | 과제 |
 |---|---|---|
-| 5 | [Figure 스토리보드와 legend](chapters/w05_figure_storyboard.qmd) | Figure 순서 카드, legend 초안 |
-| 6 | [Methods](chapters/w06_methods.qmd) | Methods 초안, legend 수정본 |
+| 5 | [Figure 스토리보드와 legend](chapters/w05_figure_storyboard.qmd) | Figure 순서 카드, legend 뼈대 |
+| 6 | [Methods](chapters/w06_methods.qmd) | Methods 초안, legend 완성본 |
 | 7 | [Results](chapters/w07_results.qmd) | Results 초안 |
 | 8 | [중간 점검](chapters/w08_midterm_review.qmd) | 리뷰 반영본 |
 | 9 | [문헌 찾기와 인용](chapters/w09_literature.qmd) | 참고문헌 표, 검증 기록, 저널 후보 표 |

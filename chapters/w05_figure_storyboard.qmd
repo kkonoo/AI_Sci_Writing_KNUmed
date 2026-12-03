@@ -13,12 +13,12 @@ include-after-body: ../assets/ai-lab.html
 - Choose the graph type that fits the comparison the reader must see.
 - Decide what to show in figures and what to show in tables.
 - Find the figure specifications and image rules of your target journal, and apply them to your figures.
-- Write a figure legend in this order: title sentence, panel descriptions, then n and statistics.
+- Outline a figure legend in this order: title sentence, panel descriptions, then n and statistics.
 :::
 
 # 1. Principles {#principles}
 
-- Part 2 starts from the figures. This week you set the figure order and write a legend for each figure. The Methods in [W6](w06_methods.qmd) and the Results in [W7](w07_results.qmd) follow this order.
+- Part 2 starts from the figures. This week you set the figure order and outline a legend for each figure. The Methods in [W6](w06_methods.qmd) and the Results in [W7](w07_results.qmd) follow this order.
 - The examples come from the course's shared fictional example study. The numbers are made up.
   - Wet lab: mice with unilateral ureteral obstruction (UUO) were given compound X, a fictional drug. The study has four figures, with n = 6 per group.
   - Dry lab: public single-cell RNA sequencing data from human kidney biopsies were reanalyzed. The analysis found a myofibroblast subtype (fictional name MF2) that is more common in patients with fibrosis.
@@ -163,11 +163,12 @@ IQR, interquartile range; eGFR, estimated glomerular filtration rate.
 
 - A figure legend lets readers understand the figure without the text. Mensh & Kording (2017) recommend that the figure title give the conclusion of the analysis and that the legend explain how the analysis was done (rule 7).
 - A legend is your figure order card from the assignment, written out in sentences. The conclusion sentence, panels and key statistics items of the card become the title, the panel descriptions, and the n and statistics of the legend.
+- This week you only outline the legend. Decide what goes into each of the three parts. You fill in the details of n and statistics in [W6](w06_methods.qmd) as you write the Methods.
 - Title sentence: write in one sentence what the whole figure shows. Start from your conclusion sentence from principle 1. Some journals put the conclusion in the title, and others describe only the content. Follow the papers of your target journal.
 - Panel descriptions: for each panel, state what was measured, under which conditions and how. A reader should understand the figure without reading the main text. Do not repeat the procedures from the Methods.
-- n and statistics: state what one dot is, n and its unit, the type of error bar and the test. For images, give the length of the scale bar. What n counts and how to choose error bars are covered in principles 3 and 4 of [W6](w06_methods.qmd). In W6 you check this sentence again as you write the Methods.
+- n and statistics: state what one dot is, n and its unit, the type of error bar and the test. For images, give the length of the scale bar. This week, copy only the key statistics item of the card (n and its unit, the test). Add the type of error bar, the exact P values and the scale bar length after you learn principles 3 and 4 of W6.
 - Do not interpret in the legend. Interpretation belongs in the Results and the Discussion.
-- Below is the figure that the legend describes (fictional example). In a real manuscript, representative images go in the place of panel a.
+- Below is the figure that the legend describes (fictional example). In a real manuscript, representative images go in the place of panel a. The After shows the legend with the details filled in, as it looks at the end of W6.
 
 ![Fictional Figure 2. Panel a holds the places for representative images, and panel b shows the fibrotic area of each mouse.](../assets/img/w05/figure2_mock.svg){fig-alt="Panel a has three image placeholders, for sham, UUO + vehicle and UUO + compound X, each with a scale bar. Panel b shows the fibrotic area of the three groups as a point for each mouse with mean ± SD, and marks P < 0.0001 for sham versus vehicle and P = 0.0004 for vehicle versus compound X."}
 
@@ -252,10 +253,10 @@ The three checks this week:
 
 # Assignment {#assignment}
 
-Figure order cards and draft legends
+Figure order cards and legend outlines
 
 - Length: one card for each figure. Track A writes 3–4 cards. Track B writes as many cards as there are figures in the main text of the paper. At the top, write the claim of the whole manuscript as one sentence in English.
-- Format: fill in the items below on each card. Write the conclusion sentence in English. The other items may be in Korean. After the cards, add one English legend for each figure (principle 7). Submit one file (Word or PDF).
+- Format: fill in the items below on each card. Write the conclusion sentence in English. The other items may be in Korean. After the cards, add one English legend outline for each figure (principle 7). Submit one file (Word or PDF).
 
 | Item | What to write | Example (fictional example, Figure 2) |
 |---|---|---|
@@ -268,12 +269,12 @@ Figure order cards and draft legends
 
 - Track A: work from your own figures. For analyses that are not finished yet, write "planned" in the key statistics item and in the legend. Do not make up numbers in advance.
 - If you have content to show in a table (patient characteristics, a list of reagents and so on), write one more card for each table. In the panels item, write what goes in the rows and the columns.
-- Track B: work only from the figures and Methods of the paper you chose. Do not read the Results. Find the names of the tests in the statistical analysis section of the Methods. Write the legends from the figures alone, before you read the legends of the original paper. Read the original legends after you have submitted your own, and compare them.
+- Track B: work only from the figures and Methods of the paper you chose. Do not read the Results. Find the names of the tests in the statistical analysis section of the Methods. Outline the legends from the figures alone, without reading the legends of the original paper. Read the original legends after you have submitted your completed legends in [W6](w06_methods.qmd), and compare them.
 - Grading criteria:
   1. Each conclusion sentence is a claim and does not go beyond what the figure's data show.
   2. The figure order forms an argument, and the question items show why.
   3. The graph types and key statistics (n and its unit, the test) fit the comparison to be shown.
-  4. Each legend runs as title, panel descriptions, then n and statistics. It contains no interpretation and agrees with the key statistics of the card.
+  4. Each legend outline runs as title, panel descriptions, then n and statistics, and contains no interpretation. Details such as the type of error bar and the exact P values are graded in W6.
 - The cards and legends become the frame for the [W6](w06_methods.qmd) Methods and for the order of the [W7](w07_results.qmd) Results paragraphs. When your figures change, revise the cards and legends and keep using them.
 - Submission: through the university LMS. Deadlines are announced separately. If you used AI, submit your AI use log with the assignment.
 

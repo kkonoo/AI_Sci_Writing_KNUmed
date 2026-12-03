@@ -133,7 +133,7 @@ The MF2 myofibroblast subtype made up a larger share of fibroblasts in biopsies 
 - Turn off the web search feature of your AI tool until you submit the [W12](w12_abstract_title.qmd) assignment. If an answer comes with links to web sources, do not use that answer ([AI use rules](../ai_rules.qmd#track-b)).
 - Do not use the paper you chose as the starting point of your literature search ([W9](w09_literature.qmd)). Papers that cite it, or lists of related papers, may reveal its results.
 - You cannot avoid the Title. In [W12](w12_abstract_title.qmd) you write three title options and then compare them with the real Title.
-- Read the Figure legends of the original paper only after you submit your own legends in [W5](w05_figure_storyboard.qmd). The point is to write the legends yourself first.
+- Read the Figure legends of the original paper only after you submit your own completed legends in [W6](w06_methods.qmd). The point is to write the legends yourself first.
 - Look at the reference list of the original paper only after you submit your Discussion draft in [W11](w11_discussion.qmd).
 - Read the whole original paper only after you submit the [W12](w12_abstract_title.qmd) assignment (Abstract and Title). The version you submit in W12 is the baseline for the comparison memo in [W15](w15_final.qmd).
 :::

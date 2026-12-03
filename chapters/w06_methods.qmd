@@ -11,14 +11,14 @@ include-after-body: ../assets/ai-lab.html
 - Write Methods in enough detail that another lab can repeat the experiment.
 - Use tense and voice consistently in the Methods and figure legends.
 - State what n counts, and report the test, the error bars and exact P values.
-- Make the n and statistics in your [W5](w05_figure_storyboard.qmd) legends match the Methods.
+- Fill in the details of n and statistics in your [W5](w05_figure_storyboard.qmd) legend outlines, and make them match the Methods.
 :::
 
 # 1. Principles {#principles}
 
 - What this section does: the Methods let readers judge whether they can trust the results, and let other researchers repeat the experiments and analyses. According to Mensh & Kording (2017, rule 9), the Methods are the section read least of all. Even so, reviewers and researchers who want to repeat the work check the evidence here.
 - The examples come from the same fictional example study as in [W5](w05_figure_storyboard.qmd). Mice with unilateral ureteral obstruction (UUO) were given compound X, a fictional drug, with n = 6 per group. The numbers and conditions are made up.
-- Write the Methods from your [W5](w05_figure_storyboard.qmd) figure order cards. Read the n and statistics sentences of your W5 legends again with principles 3 and 4 of this week, and make them match the Methods.
+- Write the Methods from your [W5](w05_figure_storyboard.qmd) figure order cards. You complete your W5 legend outlines this week. Fill in the details of n and statistics following principles 3 and 4, and make them match the Methods.
 
 ## 1) Write enough for others to repeat the work (reproducibility)
 
@@ -175,11 +175,11 @@ The three checks this week:
 
 # Assignment {#assignment}
 
-Draft Methods and revised legends
+Draft Methods and completed legends
 
 - Track A: write all the Methods subsections that your 3–4 figures need, including a statistical analysis subsection and a sentence on ethics approval. About 800–1,500 words.
-- Track B: rewrite in your own words the subsections of the paper's Methods that cover two of its figures, and the statistical analysis section. Do not copy sentences. Submit with them the reproducibility list for the same part that you made in the AI exercise.
-- Both tracks: submit your [W5](w05_figure_storyboard.qmd) legends with the n and statistics sentences revised to match the Methods.
+- Track B: rewrite in your own words the subsections of the paper's Methods that cover two of its figures, and the statistical analysis section. Do not copy sentences. Submit with them the reproducibility list for the same part that you made in the AI exercise. Read the legends of the original paper after you have submitted your completed legends, and compare them.
+- Both tracks: submit your [W5](w05_figure_storyboard.qmd) legend outlines completed with the details of n and statistics (the unit of n, the type of error bar, the test, exact P values, scale bar lengths). The details must match the Methods.
 - Format: an English manuscript, as one file (Word or PDF).
 - Grading criteria:
   1. The text is detailed enough for another lab to repeat the work, and it includes the required items of the reporting guideline.
