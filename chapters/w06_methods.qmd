@@ -1,5 +1,5 @@
 ---
-title: "W6. Methods and figure legends"
+title: "W6. Methods"
 subtitle: "Part 2 · Writing the manuscript"
 date: last-modified
 include-after-body: ../assets/ai-lab.html
@@ -11,14 +11,14 @@ include-after-body: ../assets/ai-lab.html
 - Write Methods in enough detail that another lab can repeat the experiment.
 - Use tense and voice consistently in the Methods and figure legends.
 - State what n counts, and report the test, the error bars and exact P values.
-- Write a figure legend in this order: title sentence, panel descriptions, then n and statistics.
+- Make the n and statistics in your [W5](w05_figure_storyboard.qmd) legends match the Methods.
 :::
 
 # 1. Principles {#principles}
 
-- What this section does: the Methods let readers judge whether they can trust the results, and let other researchers repeat the experiments and analyses. According to Mensh & Kording (2017, rule 9), the Methods are the section read least of all. Even so, reviewers and researchers who want to repeat the work check the evidence here. A figure legend lets readers understand the figure without the text. Mensh & Kording (2017) recommend that the figure title give the conclusion of the analysis and that the legend explain how the analysis was done (rule 7). For the format of the title, follow your target journal (principle 5).
+- What this section does: the Methods let readers judge whether they can trust the results, and let other researchers repeat the experiments and analyses. According to Mensh & Kording (2017, rule 9), the Methods are the section read least of all. Even so, reviewers and researchers who want to repeat the work check the evidence here.
 - The examples come from the same fictional example study as in [W5](w05_figure_storyboard.qmd). Mice with unilateral ureteral obstruction (UUO) were given compound X, a fictional drug, with n = 6 per group. The numbers and conditions are made up.
-- Write the Methods and legends from your [W5](w05_figure_storyboard.qmd) figure order cards. The key statistics item of each card becomes the n and statistics sentence of the legend.
+- Write the Methods from your [W5](w05_figure_storyboard.qmd) figure order cards. Read the n and statistics sentences of your W5 legends again with principles 3 and 4 of this week, and make them match the Methods.
 
 ## 1) Write enough for others to repeat the work (reproducibility)
 
@@ -100,30 +100,6 @@ Data are presented as mean ± SEM. *P < 0.05.
 Data are mean ± SD; each dot is one mouse (n = 6 per group). P values are from one-way ANOVA with Tukey's multiple comparisons test.
 ```
 
-## 5) Write a figure legend as title, panel descriptions, then n and statistics
-
-- Title sentence: write in one sentence what the whole figure shows. Start from your [W5](w05_figure_storyboard.qmd) conclusion sentence. Some journals put the conclusion in the title, and others describe only the content. Follow the papers of your target journal.
-- Panel descriptions: for each panel, state what was measured, under which conditions and how. A reader should understand the figure without reading the main text. Do not repeat the procedures from the Methods.
-- n and statistics: state what one dot is, n and its unit, the type of error bar and the test. For images, give the length of the scale bar.
-- Do not interpret in the legend. Interpretation belongs in the Results and the Discussion.
-- Below is the figure that the legend describes (fictional example). In a real manuscript, representative images go in the place of panel a.
-
-![Fictional Figure 2. Panel a holds the places for representative images, and panel b shows the fibrotic area of each mouse.](../assets/img/w06/figure2_mock.svg){fig-alt="Panel a has three image placeholders, for sham, UUO + vehicle and UUO + compound X, each with a scale bar. Panel b shows the fibrotic area of the three groups as a point for each mouse with mean ± SD, and marks P < 0.0001 for sham versus vehicle and P = 0.0004 for vehicle versus compound X."}
-
-```{.text .before}
-Figure 2. Masson's trichrome staining. Compound X significantly decreased fibrosis,
-suggesting that it may be a promising therapy. *P < 0.05.
-```
-
-```{.text .after}
-Figure 2. Compound X reduces interstitial fibrosis after UUO.
-(a) Representative Masson's trichrome images of kidneys from sham, UUO + vehicle
-and UUO + compound X mice on day 7. Scale bars, 100 μm.
-(b) Fibrotic area as a percentage of cortical area. Each dot is one mouse (mean of
-three sections). Bars show mean ± SD; n = 6 mice per group. P values are from
-one-way ANOVA with Tukey's multiple comparisons test.
-```
-
 # 2. Try it with AI {#try-with-ai}
 
 Give AI a Methods paragraph, and have it find what a reader could not reproduce (25 min).
@@ -180,14 +156,12 @@ Where AI often goes wrong in this week's work:
 - It changes the unit of n. n = 6 mice becomes n = 6 independent experiments.
 - It merges exact P values into P < 0.05, or it makes up P values that do not exist.
 - It makes up catalog numbers, RRIDs and citations of methods papers.
-- It puts interpretation or significantly into legends.
 
 Checklist:
 
 - [ ] Every value in the Methods appears in the lab notebook, protocols or analysis records.
 - [ ] You covered all required items of the reporting guideline, or stated why an item does not apply.
 - [ ] Every figure legend gives n and its unit, the type of error bar and the test, and these match the Methods.
-- [ ] The n and test in each legend match the key statistics item of the [W5](w05_figure_storyboard.qmd) card.
 - [ ] The Methods are in the past tense, and the data descriptions in the legends are in the present tense.
 - [ ] In sentences that AI revised, no numbers, units or test names have changed.
 - [ ] Every cited methods paper really exists (checked by DOI and in PubMed).
@@ -201,15 +175,11 @@ The three checks this week:
 
 # Assignment {#assignment}
 
-Draft Methods and legends
+Draft Methods and revised legends
 
-- Track A:
-  - Methods: write all the subsections that your 3–4 figures need, including a statistical analysis subsection and a sentence on ethics approval. About 800–1,500 words.
-  - Legends: write one for each figure.
-- Track B:
-  - Legends: write one for each figure, from the figures alone, before you read the legends of the original paper.
-  - Methods: rewrite in your own words the subsections of the paper's Methods that cover two of its figures, and the statistical analysis section. Do not copy sentences. Submit with them the reproducibility list for the same part that you made in the AI exercise.
-  - Read the legends of the original paper after you have submitted your own, and compare them.
+- Track A: write all the Methods subsections that your 3–4 figures need, including a statistical analysis subsection and a sentence on ethics approval. About 800–1,500 words.
+- Track B: rewrite in your own words the subsections of the paper's Methods that cover two of its figures, and the statistical analysis section. Do not copy sentences. Submit with them the reproducibility list for the same part that you made in the AI exercise.
+- Both tracks: submit your [W5](w05_figure_storyboard.qmd) legends with the n and statistics sentences revised to match the Methods.
 - Format: an English manuscript, as one file (Word or PDF).
 - Grading criteria:
   1. The text is detailed enough for another lab to repeat the work, and it includes the required items of the reporting guideline.

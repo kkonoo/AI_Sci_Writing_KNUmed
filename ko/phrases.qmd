@@ -31,7 +31,7 @@ date: last-modified
 
 ## Methods {#methods}
 
-과거 시제가 기본이다. 태는 저널과 문장에 맞춘다. 자세한 기준은 [W6](chapters/w06_methods_legends.qmd)에 있다.
+과거 시제가 기본이다. 태는 저널과 문장에 맞춘다. 자세한 기준은 [W6](chapters/w06_methods.qmd)에 있다.
 
 | 하고 싶은 말 | 표현 |
 |---|---|
@@ -47,7 +47,7 @@ date: last-modified
 
 ## Figure legend {#legend}
 
-순서는 제목 → 패널 설명 → n과 통계다. 예시는 [W6](chapters/w06_methods_legends.qmd#principles)의 가상의 Figure 2다.
+순서는 제목 → 패널 설명 → n과 통계다. 예시는 [W5](chapters/w05_figure_storyboard.qmd#principles)의 가상의 Figure 2다.
 
 | 자리 | 표현 |
 |---|---|

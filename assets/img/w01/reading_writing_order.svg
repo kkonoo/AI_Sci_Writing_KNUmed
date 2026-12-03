@@ -44,17 +44,17 @@
 <circle cx="21.67" cy="66.00" r="4.80" fill="#ACAEB1"/>
 <text text-anchor="middle" letter-spacing="-0.015em"><tspan x="21.67" y="67.20" font-size="3.528" fill="#262B33" font-weight="700">1</tspan></text>
 </g>
-<g id="그림">
+<g id="그림-Legend">
 <rect x="4.00" y="73.00" width="35.33" height="21.00" rx="0.80" fill="#2F343B"/>
-<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="21.67" y="81.86" font-size="3.881" fill="#FFFFFF" font-weight="700">그림</tspan><tspan x="21.67" y="87.84" font-size="3.704" fill="#FFFFFF">W5</tspan></text>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="21.67" y="81.86" font-size="3.881" fill="#FFFFFF" font-weight="700">그림, Legend</tspan><tspan x="21.67" y="87.84" font-size="3.704" fill="#FFFFFF">W5</tspan></text>
 </g>
 <g id="2">
 <circle cx="61.00" cy="66.00" r="4.80" fill="#ACAEB1"/>
 <text text-anchor="middle" letter-spacing="-0.015em"><tspan x="61.00" y="67.20" font-size="3.528" fill="#262B33" font-weight="700">2</tspan></text>
 </g>
-<g id="Methods-Legend">
+<g id="Methods">
 <rect x="43.33" y="73.00" width="35.33" height="21.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
-<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="61.00" y="79.33" font-size="3.881" fill="#262B33" font-weight="700">Methods,</tspan><tspan x="61.00" y="84.38" font-size="3.881" fill="#262B33" font-weight="700">Legend</tspan><tspan x="61.00" y="90.36" font-size="3.704" fill="#6B7280">W6</tspan></text>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="61.00" y="81.86" font-size="3.881" fill="#262B33" font-weight="700">Methods</tspan><tspan x="61.00" y="87.84" font-size="3.704" fill="#6B7280">W6</tspan></text>
 </g>
 <g id="3">
 <circle cx="100.33" cy="66.00" r="4.80" fill="#ACAEB1"/>

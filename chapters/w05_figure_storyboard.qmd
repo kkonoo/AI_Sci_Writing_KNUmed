@@ -1,5 +1,5 @@
 ---
-title: "W5. Figure storyboard"
+title: "W5. Figure storyboard and legends"
 subtitle: "Part 2 · Writing the manuscript"
 date: last-modified
 include-after-body: ../assets/ai-lab.html
@@ -13,11 +13,12 @@ include-after-body: ../assets/ai-lab.html
 - Choose the graph type that fits the comparison the reader must see.
 - Decide what to show in figures and what to show in tables.
 - Find the figure specifications and image rules of your target journal, and apply them to your figures.
+- Write a figure legend in this order: title sentence, panel descriptions, then n and statistics.
 :::
 
 # 1. Principles {#principles}
 
-- Part 2 starts from the figures. The legends in [W6](w06_methods_legends.qmd) and the Results in [W7](w07_results.qmd) follow the figure order you set this week.
+- Part 2 starts from the figures. This week you set the figure order and write a legend for each figure. The Methods in [W6](w06_methods.qmd) and the Results in [W7](w07_results.qmd) follow this order.
 - The examples come from the course's shared fictional example study. The numbers are made up.
   - Wet lab: mice with unilateral ureteral obstruction (UUO) were given compound X, a fictional drug. The study has four figures, with n = 6 per group.
   - Dry lab: public single-cell RNA sequencing data from human kidney biopsies were reanalyzed. The analysis found a myofibroblast subtype (fictional name MF2) that is more common in patients with fibrosis.
@@ -154,9 +155,35 @@ IQR, interquartile range; eGFR, estimated glomerular filtration rate.
   - If you combine images taken at different times or from different locations, mark the boundaries and state this in the legend.
   - For life science papers, submit the uncropped original gel and blot images together with the final version.
 - PLOS ONE also asks authors to put a thin white or black line where gels are spliced and to state this in the legend. It also says not to crop too tightly around the bands ([PLOS ONE, Figures](https://journals.plos.org/plosone/s/figures)).
-- Keep the original files from before any processing (raw microscope files, blot scans). State the equipment and processing software in the Methods ([W6](w06_methods_legends.qmd)).
+- Keep the original files from before any processing (raw microscope files, blot scans). State the equipment and processing software in the Methods ([W6](w06_methods.qmd)).
 - Journals differ on whether generative AI images may be used in schematic overviews of the study design. Check the rules of the journal you will submit to.
 - AI may write the code (R, Python) that draws your graphs. Do not put data files into AI, and run the code on your own computer. You check yourself that the figure shows the data correctly. What to check, and an example entry for the AI use log, are in the [AI use rules](../ai_rules.qmd#plot-code).
+
+## 7) Write a figure legend as title, panel descriptions, then n and statistics
+
+- A figure legend lets readers understand the figure without the text. Mensh & Kording (2017) recommend that the figure title give the conclusion of the analysis and that the legend explain how the analysis was done (rule 7).
+- A legend is your figure order card from the assignment, written out in sentences. The conclusion sentence, panels and key statistics items of the card become the title, the panel descriptions, and the n and statistics of the legend.
+- Title sentence: write in one sentence what the whole figure shows. Start from your conclusion sentence from principle 1. Some journals put the conclusion in the title, and others describe only the content. Follow the papers of your target journal.
+- Panel descriptions: for each panel, state what was measured, under which conditions and how. A reader should understand the figure without reading the main text. Do not repeat the procedures from the Methods.
+- n and statistics: state what one dot is, n and its unit, the type of error bar and the test. For images, give the length of the scale bar. What n counts and how to choose error bars are covered in principles 3 and 4 of [W6](w06_methods.qmd). In W6 you check this sentence again as you write the Methods.
+- Do not interpret in the legend. Interpretation belongs in the Results and the Discussion.
+- Below is the figure that the legend describes (fictional example). In a real manuscript, representative images go in the place of panel a.
+
+![Fictional Figure 2. Panel a holds the places for representative images, and panel b shows the fibrotic area of each mouse.](../assets/img/w05/figure2_mock.svg){fig-alt="Panel a has three image placeholders, for sham, UUO + vehicle and UUO + compound X, each with a scale bar. Panel b shows the fibrotic area of the three groups as a point for each mouse with mean ± SD, and marks P < 0.0001 for sham versus vehicle and P = 0.0004 for vehicle versus compound X."}
+
+```{.text .before}
+Figure 2. Masson's trichrome staining. Compound X significantly decreased fibrosis,
+suggesting that it may be a promising therapy. *P < 0.05.
+```
+
+```{.text .after}
+Figure 2. Compound X reduces interstitial fibrosis after UUO.
+(a) Representative Masson's trichrome images of kidneys from sham, UUO + vehicle
+and UUO + compound X mice on day 7. Scale bars, 100 μm.
+(b) Fibrotic area as a percentage of cortical area. Each dot is one mouse (mean of
+three sections). Bars show mean ± SD; n = 6 mice per group. P values are from
+one-way ANOVA with Tukey's multiple comparisons test.
+```
 
 # 2. Try it with AI {#try-with-ai}
 
@@ -203,6 +230,7 @@ Where AI often goes wrong in this week's work:
 - It interprets the distances between clusters in a UMAP.
 - It gives journal specifications that are out of date or that belong to another journal.
 - It reorders the figures by technique (tissue, RNA, protein), regardless of the argument.
+- It puts interpretation or significantly into legends.
 
 Checklist:
 
@@ -213,6 +241,8 @@ Checklist:
 - [ ] The same group has the same color in every figure, and the colors can be told apart in a color vision deficiency simulation.
 - [ ] The figure width, font size, resolution and file format match the target journal's pages.
 - [ ] You keep the original files of the data figures and a record of the image processing.
+- [ ] Each legend runs as title, panel descriptions, then n and statistics, and contains no interpretation.
+- [ ] The n and test in each legend match the key statistics item of the card.
 
 The three checks this week:
 
@@ -222,10 +252,10 @@ The three checks this week:
 
 # Assignment {#assignment}
 
-Figure order cards
+Figure order cards and draft legends
 
 - Length: one card for each figure. Track A writes 3–4 cards. Track B writes as many cards as there are figures in the main text of the paper. At the top, write the claim of the whole manuscript as one sentence in English.
-- Format: fill in the items below on each card. Write the conclusion sentence in English. The other items may be in Korean. Submit one file (Word or PDF).
+- Format: fill in the items below on each card. Write the conclusion sentence in English. The other items may be in Korean. After the cards, add one English legend for each figure (principle 7). Submit one file (Word or PDF).
 
 | Item | What to write | Example (fictional example, Figure 2) |
 |---|---|---|
@@ -236,16 +266,17 @@ Figure order cards
 | Key statistics | The one comparison that supports the conclusion: the groups compared, n and its unit, and the test | UUO + vehicle versus UUO + compound X. n = 6 mice per group. One-way ANOVA followed by Tukey's multiple comparisons test |
 | Results paragraph | Which paragraph of the [W7](w07_results.qmd) Results it becomes, and a candidate subheading | Second paragraph. Compound X reduces fibrosis after UUO |
 
-- Track A: work from your own figures. For analyses that are not finished yet, write "planned" in the key statistics item. Do not make up numbers in advance.
+- Track A: work from your own figures. For analyses that are not finished yet, write "planned" in the key statistics item and in the legend. Do not make up numbers in advance.
 - If you have content to show in a table (patient characteristics, a list of reagents and so on), write one more card for each table. In the panels item, write what goes in the rows and the columns.
-- Track B: work only from the figures and Methods of the paper you chose. Do not read the Results. Find the names of the tests in the statistical analysis section of the Methods.
+- Track B: work only from the figures and Methods of the paper you chose. Do not read the Results. Find the names of the tests in the statistical analysis section of the Methods. Write the legends from the figures alone, before you read the legends of the original paper. Read the original legends after you have submitted your own, and compare them.
 - Grading criteria:
   1. Each conclusion sentence is a claim and does not go beyond what the figure's data show.
   2. The figure order forms an argument, and the question items show why.
   3. The graph types and key statistics (n and its unit, the test) fit the comparison to be shown.
-- These cards become the frame for the [W6](w06_methods_legends.qmd) legends and for the order of the [W7](w07_results.qmd) Results paragraphs. When your figures change, revise the cards and keep using them.
+  4. Each legend runs as title, panel descriptions, then n and statistics. It contains no interpretation and agrees with the key statistics of the card.
+- The cards and legends become the frame for the [W6](w06_methods.qmd) Methods and for the order of the [W7](w07_results.qmd) Results paragraphs. When your figures change, revise the cards and legends and keep using them.
 - Submission: through the university LMS. Deadlines are announced separately. If you used AI, submit your AI use log with the assignment.
 
 # Notes {#notes}
 
-One conclusion sentence per figure, choosing between figures and tables, and journal figure specifications (figure-chooser, Zeiger chapter 8)
+One conclusion sentence per figure, choosing between figures and tables, journal figure specifications, and figure legends (figure-chooser, Zeiger chapter 8)

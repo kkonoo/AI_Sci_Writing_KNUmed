@@ -31,7 +31,7 @@ The full structure is in [W10](chapters/w10_introduction.qmd).
 
 ## Methods {#methods}
 
-Past tense is the default. Match the voice to the journal and the sentence. The full standard is in [W6](chapters/w06_methods_legends.qmd).
+Past tense is the default. Match the voice to the journal and the sentence. The full standard is in [W6](chapters/w06_methods.qmd).
 
 | What you want to say | Phrases |
 |---|---|
@@ -47,7 +47,7 @@ Past tense is the default. Match the voice to the journal and the sentence. The 
 
 ## Figure legend {#legend}
 
-The order is title, panel descriptions, then n and statistics. The example is the fictional Figure 2 in [W6](chapters/w06_methods_legends.qmd#principles).
+The order is title, panel descriptions, then n and statistics. The example is the fictional Figure 2 in [W5](chapters/w05_figure_storyboard.qmd#principles).
 
 | Slot | Phrases |
 |---|---|

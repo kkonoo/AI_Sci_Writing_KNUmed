@@ -11,7 +11,7 @@ project:
     - chapters/w03_paragraphs.qmd
     - chapters/w04_ai_basics.qmd
     - chapters/w05_figure_storyboard.qmd
-    - chapters/w06_methods_legends.qmd
+    - chapters/w06_methods.qmd
     - chapters/w07_results.qmd
     - chapters/w08_midterm_review.qmd
     - chapters/w09_literature.qmd
@@ -32,7 +32,7 @@ project:
     - ko/chapters/w03_paragraphs.qmd
     - ko/chapters/w04_ai_basics.qmd
     - ko/chapters/w05_figure_storyboard.qmd
-    - ko/chapters/w06_methods_legends.qmd
+    - ko/chapters/w06_methods.qmd
     - ko/chapters/w07_results.qmd
     - ko/chapters/w08_midterm_review.qmd
     - ko/chapters/w09_literature.qmd
@@ -76,9 +76,9 @@ website:
           - text: "---"
           - text: "Part 2 · Writing the manuscript"
           - href: chapters/w05_figure_storyboard.qmd
-            text: "W5 · Figure storyboard"
-          - href: chapters/w06_methods_legends.qmd
-            text: "W6 · Methods and figure legends"
+            text: "W5 · Figure storyboard and legends"
+          - href: chapters/w06_methods.qmd
+            text: "W6 · Methods"
           - href: chapters/w07_results.qmd
             text: "W7 · Results"
           - href: chapters/w08_midterm_review.qmd
@@ -131,10 +131,10 @@ website:
               href: chapters/w04_ai_basics.qmd
         - section: "Part 2 · Writing the manuscript"
           contents:
-            - text: "W5. Figure storyboard"
+            - text: "W5. Figure storyboard and legends"
               href: chapters/w05_figure_storyboard.qmd
-            - text: "W6. Methods and figure legends"
-              href: chapters/w06_methods_legends.qmd
+            - text: "W6. Methods"
+              href: chapters/w06_methods.qmd
             - text: "W7. Results"
               href: chapters/w07_results.qmd
             - text: "W8. Midterm check"
@@ -186,10 +186,10 @@ website:
               href: ko/chapters/w04_ai_basics.qmd
         - section: "Part 2 · 원고 쓰기"
           contents:
-            - text: "W5. Figure 스토리보드"
+            - text: "W5. Figure 스토리보드와 legend"
               href: ko/chapters/w05_figure_storyboard.qmd
-            - text: "W6. Methods와 Figure legend"
-              href: ko/chapters/w06_methods_legends.qmd
+            - text: "W6. Methods"
+              href: ko/chapters/w06_methods.qmd
             - text: "W7. Results"
               href: ko/chapters/w07_results.qmd
             - text: "W8. 중간 점검"

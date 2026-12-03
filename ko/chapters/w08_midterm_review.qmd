@@ -16,7 +16,7 @@ include-after-body: ../../assets/ai-lab.html
 
 # 1. 원칙 {#principles}
 
-이번 주는 동료 리뷰(peer review) 주간이다. [W6](w06_methods_legends.qmd)의 Methods와 [W7](w07_results.qmd)의 Results를 서로 바꿔 읽는다. 예문은 가상의 예시 연구를 쓴다. 마우스 일측 요관 폐쇄(unilateral ureteral obstruction, UUO) 모델에 가상의 약물 compound X를 투여한 연구다. 수치는 지어낸 것이다.
+이번 주는 동료 리뷰(peer review) 주간이다. [W6](w06_methods.qmd)의 Methods와 [W7](w07_results.qmd)의 Results를 서로 바꿔 읽는다. 예문은 가상의 예시 연구를 쓴다. 마우스 일측 요관 폐쇄(unilateral ureteral obstruction, UUO) 모델에 가상의 약물 compound X를 투여한 연구다. 수치는 지어낸 것이다.
 
 ## 1) 리뷰어는 고쳐 쓰지 않고 문제를 짚는다
 

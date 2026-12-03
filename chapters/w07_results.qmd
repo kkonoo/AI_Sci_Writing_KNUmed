@@ -17,7 +17,7 @@ include-after-body: ../assets/ai-lab.html
 # 1. Principles {#principles}
 
 - What this section does: the Results show that the central claim is supported by data and logic. Each paragraph sets up one question, presents the data and answers the question in its last sentence. Later paragraphs build on the conclusions of earlier ones (Mensh & Kording 2017, rule 7). In the five sentences of [W1](w01_orientation.qmd), the Results cover what was done and what was found. In Schimel's (2012) terms, they are the Action.
-- The examples come from the same fictional example study as in [W5](w05_figure_storyboard.qmd) and [W6](w06_methods_legends.qmd). The numbers are made up.
+- The examples come from the same fictional example study as in [W5](w05_figure_storyboard.qmd) and [W6](w06_methods.qmd). The numbers are made up.
   - Wet lab: the mouse unilateral ureteral obstruction (UUO) model, compound X (a fictional drug), and n = 6 per group.
   - Dry lab: a reanalysis of single-cell RNA sequencing data from human kidney biopsies, and a myofibroblast subtype (fictional name MF2) that is more common in patients with fibrosis.
 
@@ -87,7 +87,7 @@ MF2 cells were significantly increased in fibrotic kidneys (P < 10^-50).
 The proportion of MF2 cells among fibroblasts was higher in biopsies with fibrosis than in controls (median 24% versus 7%; n = 8 and 6 patients; P = 0.008, Wilcoxon rank-sum test).
 ```
 
-- The Before of the last example treated tens of thousands of cells as independent samples. The unit of comparison is the patient ([W6](w06_methods_legends.qmd), principle 3).
+- The Before of the last example treated tens of thousands of cells as independent samples. The unit of comparison is the patient ([W6](w06_methods.qmd), principle 3).
 
 ## 5) Do not claim more causation than you showed
 
@@ -109,7 +109,7 @@ Compound X also lowered the ratio of phosphorylated to total Smad3 (Fig. 4b). Wh
 
 Have AI polish a paragraph you wrote, then read the two versions side by side to find what changed (30 min).
 
-1. (10 min) Without AI, write one paragraph from one [W5](w05_figure_storyboard.qmd) card and your [W6](w06_methods_legends.qmd) legend. Follow the order in principle 2.
+1. (10 min) Without AI, write one paragraph from one [W5](w05_figure_storyboard.qmd) card and its legend. Follow the order in principle 2.
 2. (5 min) Put the card and the paragraph into the prompt below.
 3. (10 min) Read your original paragraph and the AI version side by side. Compare the values, n, tests, significantly, causal verbs and any new interpretation, one item at a time.
 4. (5 min) Record the changes you accepted and the ones you discarded in your [AI use log](../ai_rules.qmd#ai-log).
@@ -180,7 +180,7 @@ Where AI often goes wrong in this week's work:
 Checklist:
 
 - [ ] Every value in the paragraph matches the card and the analysis output files, without rounding.
-- [ ] Every value has n and its unit, and n matches the [W6](w06_methods_legends.qmd) legend.
+- [ ] Every value has n and its unit, and n matches the legend.
 - [ ] Every comparison described with significantly has a test and a P value.
 - [ ] No comparison with P > 0.05 is written as reduced or increased.
 - [ ] Causal verbs appear only where there is a blocking or manipulation experiment.
@@ -200,7 +200,7 @@ Draft Results
 - Length: one paragraph for each [W5](w05_figure_storyboard.qmd) card (3–4 paragraphs), about 100–200 words each. You may add subheadings.
 - Format: an English manuscript, as one file (Word or PDF). Put the number of the matching card before each paragraph.
 - Track A: write from your own results. For analyses that are not finished, mark the place with [pending]. Do not make up numbers in advance.
-- Track B: write only from the paper's figures, your [W6](w06_methods_legends.qmd) legends and the paper's Methods. Do not read the Results of the original paper. You submit the comparison with the real paper in [W15](w15_final.qmd).
+- Track B: write only from the paper's figures, your [W5](w05_figure_storyboard.qmd) legends and the paper's Methods. Do not read the Results of the original paper. You submit the comparison with the real paper in [W15](w15_final.qmd).
 - Grading criteria:
   1. The paragraphs follow the order of the cards, and each one runs purpose, what was done, result, interpretation.
   2. The values, n and statistics are correct and match the legends. The word significantly appears only with tested comparisons.

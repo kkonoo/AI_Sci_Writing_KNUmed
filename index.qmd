@@ -65,8 +65,8 @@ For track B, a good choice is a paper in a high-impact journal whose review reco
 
 | Week | Topic | Assignment |
 |---|---|---|
-| 5 | [Figure storyboard](chapters/w05_figure_storyboard.qmd) | Figure order cards |
-| 6 | [Methods and figure legends](chapters/w06_methods_legends.qmd) | Draft Methods and legends |
+| 5 | [Figure storyboard and legends](chapters/w05_figure_storyboard.qmd) | Figure order cards, draft legends |
+| 6 | [Methods](chapters/w06_methods.qmd) | Draft Methods, revised legends |
 | 7 | [Results](chapters/w07_results.qmd) | Draft Results |
 | 8 | [Midterm check](chapters/w08_midterm_review.qmd) | Version revised after peer review |
 | 9 | [Finding and citing literature](chapters/w09_literature.qmd) | Reference table, verification log, journal candidate table |

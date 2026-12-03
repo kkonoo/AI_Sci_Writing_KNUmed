@@ -1,5 +1,5 @@
 ---
-title: "W6. Methods와 Figure legend"
+title: "W6. Methods"
 subtitle: "Part 2 · 원고 쓰기"
 date: last-modified
 include-after-body: ../../assets/ai-lab.html
@@ -11,14 +11,14 @@ include-after-body: ../../assets/ai-lab.html
 - 다른 연구실이 같은 실험을 반복할 수 있을 만큼 Methods를 쓸 수 있다.
 - Methods와 Figure legend에서 시제와 태를 일관되게 쓸 수 있다.
 - n이 무엇을 센 것인지 밝히고, 검정, 오차 막대, 정확한 P 값을 쓸 수 있다.
-- 제목 문장, 패널 설명, n과 통계 순서로 Figure legend를 쓸 수 있다.
+- [W5](w05_figure_storyboard.qmd)에서 쓴 legend의 n과 통계를 Methods와 맞출 수 있다.
 :::
 
 # 1. 원칙 {#principles}
 
-- 이 절이 하는 일: Methods는 독자가 결과를 믿을 수 있는지 판단하게 하고, 다른 연구자가 같은 실험과 분석을 다시 할 수 있게 한다. Mensh & Kording (2017, 규칙 9)에 따르면 Methods는 가장 적게 읽히는 절이다. 그래도 심사자와 재현하려는 연구자는 여기서 근거를 확인한다. Figure legend는 본문 없이도 그림을 읽을 수 있게 한다. Mensh & Kording (2017)은 그림 제목이 분석의 결론을 전하고 legend는 그 분석을 어떻게 했는지 설명하는 쪽을 권한다(규칙 7). 제목의 형식은 투고할 저널을 따른다(원칙 5).
+- 이 절이 하는 일: Methods는 독자가 결과를 믿을 수 있는지 판단하게 하고, 다른 연구자가 같은 실험과 분석을 다시 할 수 있게 한다. Mensh & Kording (2017, 규칙 9)에 따르면 Methods는 가장 적게 읽히는 절이다. 그래도 심사자와 재현하려는 연구자는 여기서 근거를 확인한다.
 - 예문은 [W5](w05_figure_storyboard.qmd)와 같은 가상의 예시 연구에서 가져온다. 마우스 일측 요관 폐쇄(UUO) 모델에 가상의 약물 compound X를 주었고, 군당 n = 6이다. 수치와 조건은 지어낸 것이다.
-- Methods와 legend는 [W5](w05_figure_storyboard.qmd) Figure 순서 카드를 따라 쓴다. 카드의 핵심 통계 칸이 legend의 n과 통계 문장이 된다.
+- Methods는 [W5](w05_figure_storyboard.qmd) Figure 순서 카드를 따라 쓴다. W5에서 쓴 legend의 n과 통계 문장은 이번 주 원칙 3, 4에 맞춰 다시 보고 Methods와 같게 고친다.
 
 ## 1) 반복할 수 있을 만큼 쓴다 (재현성)
 
@@ -100,30 +100,6 @@ Data are presented as mean ± SEM. *P < 0.05.
 Data are mean ± SD; each dot is one mouse (n = 6 per group). P values are from one-way ANOVA with Tukey's multiple comparisons test.
 ```
 
-## 5) Figure legend는 제목, 패널 설명, n과 통계 순서로 쓴다
-
-- 제목 문장: 그림 전체가 보여 주는 것을 한 문장으로 쓴다. [W5](w05_figure_storyboard.qmd) 결론 문장에서 시작한다. 결론을 제목에 쓰는 저널과 내용만 쓰는 저널이 있으니 투고할 저널의 논문을 보고 맞춘다.
-- 패널 설명: 패널마다 무엇을, 어떤 조건에서, 어떻게 측정했는지 쓴다. 본문을 읽지 않아도 그림을 이해할 수 있어야 한다. Methods의 절차는 다시 쓰지 않는다.
-- n과 통계: 점 하나가 무엇인지, n과 단위, 오차 막대 종류, 검정을 쓴다. 사진에는 척도 막대의 길이를 쓴다.
-- legend에는 해석을 쓰지 않는다. 해석은 Results와 Discussion에 쓴다.
-- 아래 legend가 설명하는 그림이다(가상의 예시). 실제 원고에서는 a 자리에 대표 사진이 들어간다.
-
-![가상의 Figure 2. a는 대표 사진 자리, b는 마우스별 섬유화 면적.](../../assets/img/w06/figure2_mock.svg){fig-alt="a 패널에는 sham, UUO + vehicle, UUO + compound X의 대표 사진 자리 세 칸과 척도 막대가 있다. b 패널에는 세 군의 섬유화 면적이 마우스별 점과 평균 ± SD로 있고, sham 대 vehicle P < 0.0001, vehicle 대 compound X P = 0.0004가 표시되어 있다."}
-
-```{.text .before}
-Figure 2. Masson's trichrome staining. Compound X significantly decreased fibrosis,
-suggesting that it may be a promising therapy. *P < 0.05.
-```
-
-```{.text .after}
-Figure 2. Compound X reduces interstitial fibrosis after UUO.
-(a) Representative Masson's trichrome images of kidneys from sham, UUO + vehicle
-and UUO + compound X mice on day 7. Scale bars, 100 μm.
-(b) Fibrotic area as a percentage of cortical area. Each dot is one mouse (mean of
-three sections). Bars show mean ± SD; n = 6 mice per group. P values are from
-one-way ANOVA with Tukey's multiple comparisons test.
-```
-
 # 2. AI로 해 보기 {#try-with-ai}
 
 AI에게 Methods 단락을 주고, 독자가 재현할 수 없는 것을 찾게 한다 (25분).
@@ -180,14 +156,12 @@ AI가 이번 주 작업에서 자주 틀리는 지점:
 - n의 단위를 바꾼다. n = 6 mice가 n = 6 independent experiments가 된다.
 - 정확한 P 값을 P < 0.05로 뭉치거나, 없는 P 값을 만든다.
 - 카탈로그 번호, RRID, 방법 논문 인용을 지어낸다.
-- legend에 해석이나 significantly를 넣는다.
 
 확인 목록:
 
 - [ ] Methods의 모든 값이 실험 노트, 프로토콜, 분석 기록에 있다.
 - [ ] 보고 지침의 필수 항목을 다 썼거나, 해당하지 않는 이유를 적었다.
 - [ ] 그림마다 legend에 n과 단위, 오차 막대 종류, 검정이 있고, Methods와 같다.
-- [ ] legend의 n과 검정이 [W5](w05_figure_storyboard.qmd) 카드의 핵심 통계 칸과 같다.
 - [ ] Methods는 과거 시제, legend의 데이터 설명은 현재 시제로 맞췄다.
 - [ ] AI가 고친 문장에서 수치, 단위, 검정 이름이 바뀌지 않았다.
 - [ ] 인용한 방법 논문이 실제로 있다 (DOI와 PubMed로 확인).
@@ -201,15 +175,11 @@ AI가 이번 주 작업에서 자주 틀리는 지점:
 
 # 과제 {#assignment}
 
-Methods, legend 초안
+Methods 초안과 legend 수정본
 
-- 트랙 A:
-  - Methods: 그림 3~4개에 필요한 하위 절을 모두 쓰고, 통계 분석 하위 절과 윤리 승인 문장을 넣는다. 대략 800~1,500 단어.
-  - legend: 그림마다 하나씩 쓴다.
-- 트랙 B:
-  - legend: 그림마다 하나씩, 원 논문의 legend를 읽기 전에 그림만 보고 쓴다.
-  - Methods: 논문의 Methods 중 그림 두 개에 해당하는 하위 절과 통계 분석 절을 내 말로 다시 쓴다. 문장을 옮겨 오지 않는다. 같은 부분에 대해 AI 실습에서 만든 재현성 목록을 함께 낸다.
-  - 원 논문의 legend는 내 legend를 낸 뒤에 읽고 비교한다.
+- 트랙 A: 그림 3~4개에 필요한 Methods 하위 절을 모두 쓰고, 통계 분석 하위 절과 윤리 승인 문장을 넣는다. 대략 800~1,500 단어.
+- 트랙 B: 논문의 Methods 중 그림 두 개에 해당하는 하위 절과 통계 분석 절을 내 말로 다시 쓴다. 문장을 옮겨 오지 않는다. 같은 부분에 대해 AI 실습에서 만든 재현성 목록을 함께 낸다.
+- 두 트랙 모두: [W5](w05_figure_storyboard.qmd) legend의 n과 통계 문장을 Methods에 맞춰 고친 수정본을 함께 낸다.
 - 형식: 영어 원고, 파일 하나(Word 또는 PDF).
 - 평가 기준:
   1. 다른 연구실이 반복할 수 있을 만큼 쓰였고, 보고 지침의 필수 항목이 들어 있다.

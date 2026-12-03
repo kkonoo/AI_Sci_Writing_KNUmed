@@ -26,8 +26,8 @@ https://kkonoo.github.io/AI_Sci_Writing_KNUmed/
 | 2 | 읽히는 영어 문장 | | |
 | 3 | 문단 | | |
 | 4 | AI 기본기 | | |
-| 5 | Figure 스토리보드 | | |
-| 6 | Methods와 Figure legend | | |
+| 5 | Figure 스토리보드와 legend | | |
+| 6 | Methods | | |
 | 7 | Results | | |
 | 8 | 중간 점검 | | |
 | 9 | 문헌 찾기와 인용 | | |

@@ -85,7 +85,7 @@ We treated mice with compound X. The treated mice showed less fibrosis.
 | 이미 확립된 사실 | 현재 | Fibrosis is the hallmark of progressive kidney disease [ref]. |
 | 다른 연구의 결과 | 과거 또는 현재완료 | A previous study showed that ...<br>Several studies have shown that ... |
 
-- 한 단락 안에서 이유 없이 시제를 바꾸지 않는다. Methods의 시제와 태는 [W6](chapters/w06_methods_legends.qmd)의 원칙 2에 있다.
+- 한 단락 안에서 이유 없이 시제를 바꾸지 않는다. Methods의 시제와 태는 [W6](chapters/w06_methods.qmd)의 원칙 2에 있다.
 
 ## 주어와 동사의 수 {#agreement}
 

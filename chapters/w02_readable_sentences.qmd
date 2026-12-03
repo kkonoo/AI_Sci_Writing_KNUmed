@@ -130,7 +130,7 @@ The dry-lab examples are also fictional (a study that reanalyzed public single-c
    the samples that the lab sequenced
    ```
 
-   - Fixed formats, such as the title of a Figure legend, are an exception ([W6](w06_methods_legends.qmd)).
+   - Fixed formats, such as the title of a Figure legend, are an exception ([W5](w05_figure_storyboard.qmd)).
 6. Nominalization
 
    ```{.text .before}

@@ -128,7 +128,7 @@ for (lang in c("ko", "en")) {
             "w05", "graph_composition", lang, h = 82)
 }
 
-# ---- W6: mock Figure 2 ---------------------------------------------------------------------
+# ---- W5: mock Figure 2 ---------------------------------------------------------------------
 tk <- TukeyHSD(aov(area ~ group, data = fib))$group
 p_sv <- tk["UUO + vehicle-sham", "p adj"]; p_vx <- tk["UUO + compound X-UUO + vehicle", "p adj"]
 panel_a <- ggplot() +
@@ -147,7 +147,7 @@ panel_b <- p_dot + scale_y_continuous(limits = c(0, 31), expand = c(0, 0)) +
   annotate("text", x = c(1.5, 2.5), y = yb + 1.4, label = c(fmtp(p_sv), fmtp(p_vx)), family = FAM, size = 3.2, colour = INK)
 fig2 <- (panel_a | panel_b) + plot_layout(widths = c(1.55, 1)) +
   plot_annotation(tag_levels = "a") & theme(plot.tag = element_text(face = "bold", size = 12, family = FAM, colour = INK))
-suppressWarnings(ggsave(out("w06", "figure2_mock", "ko"), fig2, width = 180, height = 72, units = "mm", device = svg, bg = "white"))
+suppressWarnings(ggsave(out("w05", "figure2_mock", "ko"), fig2, width = 180, height = 72, units = "mm", device = svg, bg = "white"))
 
 cat(sprintf("fibrotic area means: %s\n", paste(round(tapply(fib$area, fib$group, mean), 2), collapse = ", ")))
 cat(sprintf("fibrotic area SDs: %s\n", paste(round(tapply(fib$area, fib$group, sd), 2), collapse = ", ")))

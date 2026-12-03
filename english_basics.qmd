@@ -85,7 +85,7 @@ We treated mice with compound X. The treated mice showed less fibrosis.
 | Established facts | Present | Fibrosis is the hallmark of progressive kidney disease [ref]. |
 | Results of other studies | Past or present perfect | A previous study showed that ...<br>Several studies have shown that ... |
 
-- Do not change tense within a paragraph without a reason. Tense and voice in the Methods are covered in principle 2 of [W6](chapters/w06_methods_legends.qmd).
+- Do not change tense within a paragraph without a reason. Tense and voice in the Methods are covered in principle 2 of [W6](chapters/w06_methods.qmd).
 
 ## Subject-verb agreement {#agreement}
 

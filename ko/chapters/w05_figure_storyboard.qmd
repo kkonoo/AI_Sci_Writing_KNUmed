@@ -1,5 +1,5 @@
 ---
-title: "W5. Figure 스토리보드"
+title: "W5. Figure 스토리보드와 legend"
 subtitle: "Part 2 · 원고 쓰기"
 date: last-modified
 include-after-body: ../../assets/ai-lab.html
@@ -13,11 +13,12 @@ include-after-body: ../../assets/ai-lab.html
 - 독자가 봐야 할 비교에 맞춰 그래프 종류를 고를 수 있다.
 - 그림으로 보여 줄 것과 표로 보여 줄 것을 나눌 수 있다.
 - 투고할 저널의 그림 규격과 이미지 규정을 찾아 내 그림에 적용할 수 있다.
+- 제목 문장, 패널 설명, n과 통계 순서로 Figure legend를 쓸 수 있다.
 :::
 
 # 1. 원칙 {#principles}
 
-- Part 2는 그림에서 시작한다. 이번 주에 정한 그림 순서를 [W6](w06_methods_legends.qmd) legend와 [W7](w07_results.qmd) Results가 그대로 따른다.
+- Part 2는 그림에서 시작한다. 이번 주에는 그림 순서를 정하고 그림마다 legend를 쓴다. [W6](w06_methods.qmd) Methods와 [W7](w07_results.qmd) Results는 이 순서를 그대로 따른다.
 - 예문은 수업 공통의 가상의 예시 연구에서 가져온다. 수치는 지어낸 것이다.
   - wet lab: 마우스 일측 요관 폐쇄(unilateral ureteral obstruction, UUO) 모델에 가상의 약물 compound X를 투여했다. 그림 4개, 군당 n = 6.
   - dry lab: 공개된 사람 신장 생검 단일세포 RNA 시퀀싱(single-cell RNA sequencing) 데이터를 다시 분석해서, 섬유화 환자에서 늘어난 근섬유아세포 아형(가상의 이름 MF2)을 찾았다.
@@ -154,9 +155,35 @@ IQR, interquartile range; eGFR, estimated glomerular filtration rate.
   - 다른 시점이나 다른 위치에서 얻은 이미지를 붙이면 경계를 표시하고 legend에 적는다.
   - 생명과학 논문은 최종본과 함께 자르지 않은 원래 젤·블롯 이미지를 낸다.
 - PLOS ONE도 이어 붙인 젤에 가는 흰색이나 검은색 선을 넣고 legend에 적게 한다. 밴드 둘레를 너무 바짝 자르지 말라고도 적고 있다 ([PLOS ONE, Figures](https://journals.plos.org/plosone/s/figures)).
-- 처리하기 전 원본 파일(현미경 원본, 블롯 스캔)을 보관한다. 장비와 처리 소프트웨어는 [W6](w06_methods_legends.qmd) Methods에 적는다.
+- 처리하기 전 원본 파일(현미경 원본, 블롯 스캔)을 보관한다. 장비와 처리 소프트웨어는 [W6](w06_methods.qmd) Methods에 적는다.
 - 실험 설계 개요도에 생성 AI 이미지를 써도 되는지는 저널마다 다르다. 투고할 저널의 규정을 확인한다.
 - 그래프를 그리는 코드(R, Python)는 AI가 짜도 된다. 데이터 파일은 AI에 넣지 않고, 코드는 내 컴퓨터에서 돌린다. 그림이 데이터를 맞게 보여 주는지는 본인이 확인한다. 확인할 것과 AI 사용 기록에 적는 예는 [AI 사용 규칙](../ai_rules.qmd#plot-code)에 있다.
+
+## 7) Figure legend는 제목, 패널 설명, n과 통계 순서로 쓴다
+
+- Figure legend는 본문 없이도 그림을 읽을 수 있게 한다. Mensh & Kording (2017)은 그림 제목이 분석의 결론을 전하고 legend는 그 분석을 어떻게 했는지 설명하는 쪽을 권한다(규칙 7).
+- legend는 과제의 Figure 순서 카드를 문장으로 옮긴 것이다. 카드의 결론 문장, 패널, 핵심 통계 칸이 legend의 제목, 패널 설명, n과 통계가 된다.
+- 제목 문장: 그림 전체가 보여 주는 것을 한 문장으로 쓴다. 원칙 1의 결론 문장에서 시작한다. 결론을 제목에 쓰는 저널과 내용만 쓰는 저널이 있으니 투고할 저널의 논문을 보고 맞춘다.
+- 패널 설명: 패널마다 무엇을, 어떤 조건에서, 어떻게 측정했는지 쓴다. 본문을 읽지 않아도 그림을 이해할 수 있어야 한다. Methods의 절차는 다시 쓰지 않는다.
+- n과 통계: 점 하나가 무엇인지, n과 단위, 오차 막대 종류, 검정을 쓴다. 사진에는 척도 막대의 길이를 쓴다. n이 무엇을 세는지와 오차 막대를 고르는 기준은 [W6](w06_methods.qmd) 원칙 3, 4에서 다룬다. W6에서 Methods를 쓰면서 이 문장을 한 번 더 맞춘다.
+- legend에는 해석을 쓰지 않는다. 해석은 Results와 Discussion에 쓴다.
+- 아래 legend가 설명하는 그림이다(가상의 예시). 실제 원고에서는 a 자리에 대표 사진이 들어간다.
+
+![가상의 Figure 2. a는 대표 사진 자리, b는 마우스별 섬유화 면적.](../../assets/img/w05/figure2_mock.svg){fig-alt="a 패널에는 sham, UUO + vehicle, UUO + compound X의 대표 사진 자리 세 칸과 척도 막대가 있다. b 패널에는 세 군의 섬유화 면적이 마우스별 점과 평균 ± SD로 있고, sham 대 vehicle P < 0.0001, vehicle 대 compound X P = 0.0004가 표시되어 있다."}
+
+```{.text .before}
+Figure 2. Masson's trichrome staining. Compound X significantly decreased fibrosis,
+suggesting that it may be a promising therapy. *P < 0.05.
+```
+
+```{.text .after}
+Figure 2. Compound X reduces interstitial fibrosis after UUO.
+(a) Representative Masson's trichrome images of kidneys from sham, UUO + vehicle
+and UUO + compound X mice on day 7. Scale bars, 100 μm.
+(b) Fibrotic area as a percentage of cortical area. Each dot is one mouse (mean of
+three sections). Bars show mean ± SD; n = 6 mice per group. P values are from
+one-way ANOVA with Tukey's multiple comparisons test.
+```
 
 # 2. AI로 해 보기 {#try-with-ai}
 
@@ -203,6 +230,7 @@ AI가 이번 주 작업에서 자주 틀리는 지점:
 - UMAP에서 클러스터 사이 거리를 해석한다.
 - 저널 규격을 오래된 값이나 다른 저널의 값으로 말한다.
 - 논증과 관계없이 기법 종류(조직, RNA, 단백질)대로 순서를 바꾼다.
+- legend에 해석이나 significantly를 넣는다.
 
 확인 목록:
 
@@ -213,6 +241,8 @@ AI가 이번 주 작업에서 자주 틀리는 지점:
 - [ ] 같은 군은 모든 그림에서 같은 색이고, 색각 이상 시뮬레이션에서도 구분된다.
 - [ ] 그림 너비, 글자 크기, 해상도, 파일 형식이 투고할 저널 페이지와 맞다.
 - [ ] 데이터 그림의 원본 파일과 이미지 처리 기록이 있다.
+- [ ] 그림마다 legend가 제목, 패널 설명, n과 통계 순서로 되어 있고, 해석이 없다.
+- [ ] legend의 n과 검정이 카드의 핵심 통계 칸과 같다.
 
 이번 주에 쓰는 확인 3가지:
 
@@ -222,10 +252,10 @@ AI가 이번 주 작업에서 자주 틀리는 지점:
 
 # 과제 {#assignment}
 
-Figure 순서 카드
+Figure 순서 카드와 legend 초안
 
 - 분량: 그림마다 카드 한 장. 트랙 A는 3~4장, 트랙 B는 논문 본문 그림 수만큼 쓴다. 맨 앞에 원고 전체의 주장을 영어 한 문장으로 쓴다.
-- 형식: 카드마다 아래 항목을 채운다. 결론 문장은 영어로, 나머지는 한국어로 써도 된다. 파일 하나(Word 또는 PDF)로 낸다.
+- 형식: 카드마다 아래 항목을 채운다. 결론 문장은 영어로, 나머지는 한국어로 써도 된다. 카드 뒤에 그림마다 영어 legend를 하나씩 붙인다(원칙 7). 파일 하나(Word 또는 PDF)로 낸다.
 
 | 항목 | 쓰는 것 | 예 (가상의 예시, Figure 2) |
 |---|---|---|
@@ -236,16 +266,17 @@ Figure 순서 카드
 | 핵심 통계 | 결론을 받치는 비교 하나. 비교하는 군, n과 단위, 검정 | UUO + vehicle 대 UUO + compound X. n = 6 마리/군. one-way ANOVA 후 Tukey 다중 비교 |
 | Results 단락 | [W7](w07_results.qmd) Results의 몇 번째 단락이 되는지, 소제목 후보 | 두 번째 단락. Compound X reduces fibrosis after UUO |
 
-- 트랙 A: 내 그림으로 쓴다. 아직 끝나지 않은 분석은 핵심 통계 칸에 "예정"이라고 적고, 수치를 미리 지어 넣지 않는다.
+- 트랙 A: 내 그림으로 쓴다. 아직 끝나지 않은 분석은 핵심 통계 칸과 legend에 "예정"이라고 적고, 수치를 미리 지어 넣지 않는다.
 - 표로 보여 줄 내용(환자 특성, 시약 목록 등)이 있으면 표마다 카드를 한 장 더 쓴다. 패널 칸에는 행과 열에 무엇을 놓을지 적는다.
-- 트랙 B: 고른 논문의 그림과 Methods만 보고 쓴다. Results는 읽지 않는다. 검정 이름은 Methods의 통계 분석 절에서 찾는다.
+- 트랙 B: 고른 논문의 그림과 Methods만 보고 쓴다. Results는 읽지 않는다. 검정 이름은 Methods의 통계 분석 절에서 찾는다. legend는 원 논문의 legend를 읽기 전에 그림만 보고 쓴다. 원 논문의 legend는 내 legend를 낸 뒤에 읽고 비교한다.
 - 평가 기준:
   1. 결론 문장이 주장이고, 그림의 데이터가 보여 주는 범위를 넘지 않는다.
   2. 그림 순서가 논증이 되고, 질문 칸에 그 이유가 드러난다.
   3. 그래프 종류와 핵심 통계(n과 단위, 검정)가 보여 줄 비교에 맞다.
-- 이 카드는 [W6](w06_methods_legends.qmd) legend와 [W7](w07_results.qmd) Results 단락 순서의 뼈대가 된다. 그림이 바뀌면 카드를 고쳐서 계속 쓴다.
+  4. legend가 제목, 패널 설명, n과 통계 순서로 쓰였고, 해석 없이 카드의 핵심 통계와 같은 내용을 담는다.
+- 카드와 legend는 [W6](w06_methods.qmd) Methods와 [W7](w07_results.qmd) Results 단락 순서의 뼈대가 된다. 그림이 바뀌면 카드와 legend를 고쳐서 계속 쓴다.
 - 제출: 학교 LMS. 마감은 따로 공지한다. AI를 썼으면 AI 사용 기록을 함께 낸다.
 
 # 메모 {#notes}
 
-그림마다 결론 한 문장, 그림과 표 고르기, 저널 그림 규격 (figure-chooser, Zeiger 8장)
+그림마다 결론 한 문장, 그림과 표 고르기, 저널 그림 규격, Figure legend (figure-chooser, Zeiger 8장)

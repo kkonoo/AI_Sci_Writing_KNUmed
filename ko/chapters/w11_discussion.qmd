@@ -19,7 +19,7 @@ include-after-body: ../../assets/ai-lab.html
 
 Discussion이 하는 일은 세 가지다. 결과가 Introduction의 빈틈을 어떻게 메웠는지 말하고, 해석의 한계를 밝히고, 이 결과가 분야에 무엇을 더하는지 쓴다(Mensh & Kording 2017, 규칙 8). [W1](w01_orientation.qmd)의 다섯 문장으로는 의미에 해당한다. Schimel (2012)의 이름으로는 Resolution이다.
 
-예문은 가상의 예시 연구를 쓴다. 마우스 일측 요관 폐쇄(unilateral ureteral obstruction, UUO) 모델에서 가상의 약물 compound X가 섬유화를 줄였다는 연구다. 군은 sham, UUO + vehicle, UUO + compound X(10 mg/kg)이고, 8주령 수컷 C57BL/6J 마우스를 군당 n = 6으로 썼다. 신장은 7일째에 얻었다. [W6](w06_methods_legends.qmd) Methods 예문대로 compound X는 수술 당일(day 0)부터 6일째까지 매일 주었다. 수치는 지어낸 것이다. 예문의 문헌 번호는 [W9](w09_literature.qmd) 참고문헌 표의 번호가 들어갈 자리다.
+예문은 가상의 예시 연구를 쓴다. 마우스 일측 요관 폐쇄(unilateral ureteral obstruction, UUO) 모델에서 가상의 약물 compound X가 섬유화를 줄였다는 연구다. 군은 sham, UUO + vehicle, UUO + compound X(10 mg/kg)이고, 8주령 수컷 C57BL/6J 마우스를 군당 n = 6으로 썼다. 신장은 7일째에 얻었다. [W6](w06_methods.qmd) Methods 예문대로 compound X는 수술 당일(day 0)부터 6일째까지 매일 주었다. 수치는 지어낸 것이다. 예문의 문헌 번호는 [W9](w09_literature.qmd) 참고문헌 표의 번호가 들어갈 자리다.
 
 ## 1) 첫 문단은 Introduction의 질문에 대한 답이다
 

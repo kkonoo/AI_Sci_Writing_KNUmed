@@ -17,7 +17,7 @@ include-after-body: ../../assets/ai-lab.html
 # 1. 원칙 {#principles}
 
 - 이 절이 하는 일: Results는 핵심 주장이 데이터와 논리로 뒷받침된다는 것을 보인다. 단락마다 질문 하나를 세우고, 데이터를 보이고, 마지막 문장에서 답한다. 뒤 단락은 앞 단락의 결론 위에 쌓인다(Mensh & Kording 2017, 규칙 7). [W1](w01_orientation.qmd)의 다섯 문장으로는 한 일과 찾은 것이다. Schimel (2012)의 이름으로는 Action이다.
-- 예문은 [W5](w05_figure_storyboard.qmd), [W6](w06_methods_legends.qmd)와 같은 가상의 예시 연구에서 가져온다. 수치는 지어낸 것이다.
+- 예문은 [W5](w05_figure_storyboard.qmd), [W6](w06_methods.qmd)와 같은 가상의 예시 연구에서 가져온다. 수치는 지어낸 것이다.
   - wet lab: 마우스 일측 요관 폐쇄(UUO) 모델, 가상의 약물 compound X, 군당 n = 6.
   - dry lab: 사람 신장 생검 단일세포 RNA 시퀀싱 재분석, 섬유화 환자에서 늘어난 근섬유아세포 아형(가상의 이름 MF2).
 
@@ -87,7 +87,7 @@ MF2 cells were significantly increased in fibrotic kidneys (P < 10^-50).
 The proportion of MF2 cells among fibroblasts was higher in biopsies with fibrosis than in controls (median 24% versus 7%; n = 8 and 6 patients; P = 0.008, Wilcoxon rank-sum test).
 ```
 
-- 마지막 예문의 Before는 세포 수만 개를 독립 표본으로 계산했다. 비교의 단위는 환자다 ([W6](w06_methods_legends.qmd) 원칙 3).
+- 마지막 예문의 Before는 세포 수만 개를 독립 표본으로 계산했다. 비교의 단위는 환자다 ([W6](w06_methods.qmd) 원칙 3).
 
 ## 5) 인과를 넘겨 말하지 않는다
 
@@ -109,7 +109,7 @@ Compound X also lowered the ratio of phosphorylated to total Smad3 (Fig. 4b). Wh
 
 내가 쓴 단락을 AI에게 다듬게 하고, 나란히 읽어서 바뀐 것을 찾는다 (30분).
 
-1. (10분) AI 없이 [W5](w05_figure_storyboard.qmd) 카드 하나와 [W6](w06_methods_legends.qmd) legend로 단락 하나를 쓴다. 원칙 2의 순서를 따른다.
+1. (10분) AI 없이 [W5](w05_figure_storyboard.qmd) 카드 하나와 legend로 단락 하나를 쓴다. 원칙 2의 순서를 따른다.
 2. (5분) 아래 프롬프트에 카드와 단락을 넣는다.
 3. (10분) 원래 단락과 AI 판을 옆에 두고 읽는다. 수치, n, 검정, significantly, 인과 동사, 새로 생긴 해석을 하나씩 대조한다.
 4. (5분) 받아들인 수정과 버린 수정을 [AI 사용 기록](../ai_rules.qmd#ai-log)에 적는다.
@@ -180,7 +180,7 @@ AI가 이번 주 작업에서 자주 틀리는 지점:
 확인 목록:
 
 - [ ] 단락의 모든 수치가 카드와 분석 결과 파일의 값과 같고, 반올림하지 않았다.
-- [ ] 수치마다 n과 단위가 있고, [W6](w06_methods_legends.qmd) legend의 n과 같다.
+- [ ] 수치마다 n과 단위가 있고, legend의 n과 같다.
 - [ ] significantly가 붙은 비교마다 검정과 P 값이 있다.
 - [ ] P > 0.05인 비교를 reduced나 increased로 쓰지 않았다.
 - [ ] 인과 동사는 차단 실험이나 조작 실험이 있을 때만 썼다.
@@ -200,7 +200,7 @@ Results 초안
 - 분량: [W5](w05_figure_storyboard.qmd) 카드 수만큼 단락을 쓴다 (3~4단락). 단락마다 대략 100~200 단어. 소제목을 넣어도 된다.
 - 형식: 영어 원고, 파일 하나(Word 또는 PDF). 단락마다 앞에 해당 카드 번호를 적는다.
 - 트랙 A: 내 결과로 쓴다. 아직 끝나지 않은 분석은 [pending]으로 자리를 표시하고, 수치를 미리 지어 넣지 않는다.
-- 트랙 B: 논문의 그림, 내 [W6](w06_methods_legends.qmd) legend, 논문의 Methods만 보고 쓴다. 원 논문의 Results는 읽지 않는다. 실제 논문과의 비교는 [W15](w15_final.qmd)에 낸다.
+- 트랙 B: 논문의 그림, 내 [W5](w05_figure_storyboard.qmd) legend, 논문의 Methods만 보고 쓴다. 원 논문의 Results는 읽지 않는다. 실제 논문과의 비교는 [W15](w15_final.qmd)에 낸다.
 - 평가 기준:
   1. 단락이 카드 순서를 따르고, 목적, 한 일, 결과, 해석 순서로 쓰였다.
   2. 수치, n, 통계가 정확하고 legend와 일치한다. significantly는 검정한 비교에만 썼다.

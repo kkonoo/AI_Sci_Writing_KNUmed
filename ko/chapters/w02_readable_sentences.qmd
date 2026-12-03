@@ -131,7 +131,7 @@ Compound X reduced the fibrotic area in UUO kidneys. It also lowered the express
    the samples that the lab sequenced
    ```
 
-   - Figure legend 제목처럼 굳어진 형태는 예외([W6](w06_methods_legends.qmd)).
+   - Figure legend 제목처럼 굳어진 형태는 예외([W5](w05_figure_storyboard.qmd)).
 
 6. 명사화
 
