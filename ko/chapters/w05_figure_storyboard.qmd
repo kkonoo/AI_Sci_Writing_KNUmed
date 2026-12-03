@@ -1,5 +1,5 @@
 ---
-title: "W5. Figure 스토리보드와 legend"
+title: "W5. Figure 구성과 legend"
 subtitle: "Part 2 · 원고 쓰기"
 date: last-modified
 include-after-body: ../../assets/ai-lab.html

@@ -1,5 +1,5 @@
 ---
-title: "W14. 투고와 리뷰어 답변"
+title: "W14. 투고와 리비전"
 subtitle: "Part 3 · 다듬기와 투고"
 date: last-modified
 include-after-body: ../../assets/ai-lab.html

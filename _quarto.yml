@@ -178,21 +178,21 @@ website:
           contents:
             - text: "W1. 오리엔테이션"
               href: ko/chapters/w01_orientation.qmd
-            - text: "W2. 읽히는 영어 문장"
+            - text: "W2. 문장 (+영어 기초)"
               href: ko/chapters/w02_readable_sentences.qmd
-            - text: "W3. 문단"
+            - text: "W3. 문단 구성"
               href: ko/chapters/w03_paragraphs.qmd
-            - text: "W4. AI 기본기"
+            - text: "W4. AI 기초"
               href: ko/chapters/w04_ai_basics.qmd
         - section: "Part 2 · 원고 쓰기"
           contents:
-            - text: "W5. Figure 스토리보드와 legend"
+            - text: "W5. Figure 구성과 legend"
               href: ko/chapters/w05_figure_storyboard.qmd
             - text: "W6. Methods"
               href: ko/chapters/w06_methods.qmd
             - text: "W7. Results"
               href: ko/chapters/w07_results.qmd
-            - text: "W8. 중간 점검"
+            - text: "W8. 중간고사: 동료 리뷰"
               href: ko/chapters/w08_midterm_review.qmd
             - text: "W9. 문헌 찾기와 인용"
               href: ko/chapters/w09_literature.qmd
@@ -206,7 +206,7 @@ website:
           contents:
             - text: "W13. 다듬기"
               href: ko/chapters/w13_polishing.qmd
-            - text: "W14. 투고와 리뷰어 답변"
+            - text: "W14. 투고와 리비전"
               href: ko/chapters/w14_submission_response.qmd
             - text: "W15. 기말"
               href: ko/chapters/w15_final.qmd

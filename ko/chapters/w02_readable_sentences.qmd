@@ -1,5 +1,5 @@
 ---
-title: "W2. 읽히는 영어 문장"
+title: "W2. 문장 (+영어 기초)"
 subtitle: "Part 1 · 기초"
 date: last-modified
 include-after-body: ../../assets/ai-lab.html

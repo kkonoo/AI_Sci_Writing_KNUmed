@@ -1,5 +1,5 @@
 ---
-title: "W8. 중간 점검"
+title: "W8. 중간고사: 동료 리뷰"
 subtitle: "Part 2 · 원고 쓰기"
 date: last-modified
 include-after-body: ../../assets/ai-lab.html

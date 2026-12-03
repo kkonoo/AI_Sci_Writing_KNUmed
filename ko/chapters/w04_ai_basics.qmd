@@ -1,5 +1,5 @@
 ---
-title: "W4. AI 기본기"
+title: "W4. AI 기초"
 subtitle: "Part 1 · 기초"
 date: last-modified
 include-after-body: ../../assets/ai-lab.html
