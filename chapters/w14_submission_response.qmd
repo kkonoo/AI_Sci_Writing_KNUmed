@@ -1,5 +1,5 @@
 ---
-title: "W14. Submission and reviewer response"
+title: "W14. Submission and revision"
 subtitle: "Part 3 · Polishing and submission"
 date: last-modified
 include-after-body: ../assets/ai-lab.html

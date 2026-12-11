@@ -57,18 +57,18 @@ For track B, a good choice is a paper in a high-impact journal whose review reco
 | Week | Topic | Assignment |
 |---|---|---|
 | 1 | [Orientation](chapters/w01_orientation.qmd) | A: list of figures<br>B: choose a paper<br>Both tracks: five-sentence summary |
-| 2 | [Readable English sentences](chapters/w02_readable_sentences.qmd) | Find the patterns in a paragraph written by AI |
-| 3 | [Paragraphs](chapters/w03_paragraphs.qmd) | One-paragraph summary |
+| 2 | [Sentences (+ English basics)](chapters/w02_readable_sentences.qmd) | Find the patterns in a paragraph written by AI |
+| 3 | [Paragraph structure](chapters/w03_paragraphs.qmd) | One-paragraph summary |
 | 4 | [AI basics](chapters/w04_ai_basics.qmd) | Verify one AI answer and bring it to class |
 
 ### Part 2 · Writing the manuscript
 
 | Week | Topic | Assignment |
 |---|---|---|
-| 5 | [Figure storyboard and legends](chapters/w05_figure_storyboard.qmd) | Figure order cards, legend outlines |
+| 5 | [Figure structure and legends](chapters/w05_figure_storyboard.qmd) | Figure order cards, legend outlines |
 | 6 | [Methods](chapters/w06_methods.qmd) | Draft Methods, completed legends |
 | 7 | [Results](chapters/w07_results.qmd) | Draft Results |
-| 8 | [Midterm check](chapters/w08_midterm_review.qmd) | Version revised after peer review |
+| 8 | [Midterm: peer review](chapters/w08_midterm_review.qmd) | Version revised after peer review |
 | 9 | [Finding and citing literature](chapters/w09_literature.qmd) | Reference table, verification log, journal candidate table |
 | 10 | [Introduction](chapters/w10_introduction.qmd) | Draft Introduction |
 | 11 | [Discussion](chapters/w11_discussion.qmd) | Draft Discussion |
@@ -79,7 +79,7 @@ For track B, a good choice is a paper in a high-impact journal whose review reco
 | Week | Topic | Assignment |
 |---|---|---|
 | 13 | [Polishing](chapters/w13_polishing.qmd) | Revised full manuscript |
-| 14 | [Submission and reviewer response](chapters/w14_submission_response.qmd) | Cover letter, one response letter |
+| 14 | [Submission and revision](chapters/w14_submission_response.qmd) | Cover letter, one response letter |
 | 15 | [Final](chapters/w15_final.qmd) | Manuscript, AI use log, (B) comparison memo |
 
 ## Grading {#grading}

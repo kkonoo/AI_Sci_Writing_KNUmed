@@ -1,5 +1,5 @@
 ---
-title: "W2. Readable English sentences"
+title: "W2. Sentences (+ English basics)"
 subtitle: "Part 1 · Foundations"
 date: last-modified
 include-after-body: ../assets/ai-lab.html
@@ -22,10 +22,10 @@ If grammar itself, such as articles, tense or subject-verb agreement, is a probl
 
 ## 1) Writing short means putting fewer ideas in each sentence
 
-- Text written by AI takes more effort to read, even when its grammar is correct. This is because AI tends to pack a lot of information into each sentence.
-  - Reinhart et al. (2025, [PNAS](https://doi.org/10.1073/pnas.2422455122)): instruction-tuned models, which are adjusted to follow instructions, used present participial clauses 2–5 times as often as human writers. They used nominalizations 1.5–2 times as often.
-  - Clark, Martin & Mahowald (2026, [arXiv:2610.29162](https://arxiv.org/abs/2610.29162), a preprint not yet peer reviewed): all nine models they studied paired inanimate subjects with human action verbs more often than human writers did. All nine also used rare word combinations more often. Most of the models placed related words farther apart and stacked more nouns. The authors propose the hypothesis that this comes from training the models for tasks in which information density matters, such as math, code and reasoning.
-  - Futrell, Mahowald & Gibson (2015, [PNAS](https://doi.org/10.1073/pnas.1502134112)): in all 37 languages they studied, related words were closer together than in a random baseline. People use language in a way that keeps related words close.
+- Text written by AI is hard to read, even when its grammar is correct. This is because AI packs a lot of information into each sentence.
+  - Reinhart et al. (2025, [PNAS](https://doi.org/10.1073/pnas.2422455122)): AI models used present participial clauses 2–5 times as often as human writers. They used nominalizations 1.5–2 times as often.
+  - Clark, Martin & Mahowald (2026, [arXiv:2610.29162](https://arxiv.org/abs/2610.29162)): all nine models they studied paired inanimate subjects with human action verbs more often than human writers did. All nine also used rare word combinations more often. Most of the models placed related words farther apart and stacked more nouns. The authors propose the hypothesis that this comes from training the models for tasks in which information density matters, such as math, code and reasoning.
+  - Futrell, Mahowald & Gibson (2015, [PNAS](https://doi.org/10.1073/pnas.1502134112)): in all 37 languages they studied, people kept related words close together.
 - Rule: do not drop articles, prepositions, relative pronouns or verbs to make a sentence short. Split the sentence instead. If you need to cut length, cut content, not grammar.
 - The examples are fictional (the mouse UUO model and a fictional drug, compound X; the numbers are made up).
 
@@ -37,9 +37,9 @@ Compound X treatment-associated fibrotic area reduction was accompanied by decre
 Compound X reduced the fibrotic area in UUO kidneys. It also lowered the expression of Col1a1 and Acta2. These changes suggest that Smad3 signaling mediates the antifibrotic effect of compound X.
 ```
 
-![When the same content is split into three sentences, each sentence keeps one idea. This is a fictional example.](../assets/img/w02/split_sentence.en.svg){fig-alt="On the left is one English sentence that holds three ideas. On the right are three numbered English sentences that split the same content."}
+![When the same content is split into three sentences, each sentence carries one message.](../assets/img/w02/split_sentence.en.svg){fig-alt="On the left is one English sentence that holds three ideas. On the right are three numbered English sentences that split the same content."}
 
-## 2) Use ten patterns to find hard-to-read sentences
+## 2) Ten patterns that make sentences hard to read
 
 The table below is the checklist for this week's exercise and for [W13 Polishing](w13_polishing.qmd). Do not change the numbers.
 
@@ -56,9 +56,7 @@ The table below is the checklist for this week's exercise and for [W13 Polishing
 | 9 | English-style commas in Korean sentences | 또한, 본 연구는, ("In addition, this study,") | Remove the commas |
 | 10 | Formulaic phrases and visual decoration | plays a crucial role, underscore, bold text, em dashes | State a specific claim once |
 
-## 3) Learn each pattern through examples
-
-The dry-lab examples are also fictional (a study that reanalyzed public single-cell RNA sequencing data from human kidney biopsies).
+## 3) Examples for each pattern
 
 1. Noun stack
 
@@ -70,7 +68,8 @@ The dry-lab examples are also fictional (a study that reanalyzed public single-c
    We compared which marker genes each myofibroblast subtype expressed.
    ```
 
-   - Keep established technical terms (single-cell RNA sequencing, differential expression analysis) as they are. Do not coin new stacks.
+   - Keep technical terms (single-cell RNA sequencing, differential expression analysis) as they are.
+
 2. Related words far apart
 
    ```{.text .before}
@@ -100,6 +99,7 @@ The dry-lab examples are also fictional (a study that reanalyzed public single-c
    ```
 
    - Conventional expressions such as Figure 2 shows and These results suggest are fine in moderation. The problem is metaphorical verbs (swallow, fight, tell a story).
+
 4. Coined words and rare word combinations
 
    ```{.text .before}
@@ -110,8 +110,9 @@ The dry-lab examples are also fictional (a study that reanalyzed public single-c
    Compound X reduced the fibrotic area.
    ```
 
-   - In the same paragraph of the Before version, MF2 cells, the profibrotic cluster and these activated stromal cells all refer to the same cells. The After version calls them MF2 throughout.
+   - Before: in the same paragraph, MF2 cells, the profibrotic cluster and these activated stromal cells all refer to the same cells. After: the cells are called MF2 throughout.
    - If you really need a new term, define it once and keep using it. Example: We defined the fibrotic area as the percentage of the tissue area stained blue with Masson's trichrome.
+
 5. Dropped function words
 
    ```{.text .before}
@@ -130,7 +131,8 @@ The dry-lab examples are also fictional (a study that reanalyzed public single-c
    the samples that the lab sequenced
    ```
 
-   - Fixed formats, such as the title of a Figure legend, are an exception ([W5](w05_figure_storyboard.qmd)).
+   - Fixed forms, such as the title of a Figure legend, are an exception ([W5](w05_figure_storyboard.qmd)).
+
 6. Nominalization
 
    ```{.text .before}
@@ -159,7 +161,8 @@ The dry-lab examples are also fictional (a study that reanalyzed public single-c
    We integrated the datasets. This allowed us to annotate cell types across studies. In patients with fibrosis, MF2 made up a larger share of fibroblasts. MF2 contributes to fibrosis.
    ```
 
-   - When you split the sentence, you can see that the last sentence is a causal claim. A difference in proportions alone does not support it. An -ing tail is an easy place for an unsupported claim to hide.
+   - When you split the sentence, you can see that the last sentence is a causal claim. A difference in proportions alone does not support it. When a sentence runs on with one -ing clause after another, the reader cannot follow which finding causes which.
+
 8. Nouns turned into verbs
 
    ```{.text .before}
@@ -181,7 +184,8 @@ The dry-lab examples are also fictional (a study that reanalyzed public single-c
    ```
 
    - Both sentences mean "In addition, unlike earlier studies, this study reanalyzed public data." In English, a comma after However or Moreover is the rule. Comma habits do not carry over between the two languages.
-   - In this course, you meet this pattern in drafts that you write in Korean first, in explanations that AI writes in Korean, and in notes made before translation. One study reports that Korean text written by LLMs uses commas differently from text written by people (Park et al. 2025, [arXiv:2503.00032](https://arxiv.org/abs/2503.00032)).
+   - One study reports that Korean text written by LLMs uses commas differently from text written by people (Park et al. 2025, [arXiv:2503.00032](https://arxiv.org/abs/2503.00032)).
+
 10. Formulaic phrases and visual decoration
 
     ```{.text .before}
@@ -192,14 +196,14 @@ The dry-lab examples are also fictional (a study that reanalyzed public single-c
     In UUO kidneys, compound X reduced the fibrotic area from 18.2% to 9.6%.
     ```
 
-    - In place of a formulaic phrase, write the specific claim that the data show. In Table 1 of Reinhart et al. (2025), text written by GPT-4o used underscore 107 times as often as human text, and intricate 119 times as often.
+    - In place of a formulaic phrase that says nothing concrete, write a specific claim based on the results. In Table 1 of Reinhart et al. (2025), text written by GPT-4o used underscore 107 times as often as human text, and intricate 119 times as often.
     - Visual decoration means bold text on ordinary words, quotation marks for emphasis, em dashes, and bullet lists for content whose logic runs on from point to point.
 
 ## 4) Do not revise too much
 
-- Do not judge by a single measure, such as sentence length or a readability score. Wang, Bilal & Zaman (2026, [arXiv:2609.17301](https://arxiv.org/abs/2609.17301), a preprint not yet peer reviewed) analyzed more than 84,000 conversations with ChatGPT and Gemini. Taken one at a time, the length, readability and lexical diversity of the answers had no consistent relationship with how hard the answers were to understand. The difficulty depended on how these features combined.
+- Do not judge by a single measure, such as sentence length or a readability score. Wang, Bilal & Zaman (2026, [arXiv:2609.17301](https://arxiv.org/abs/2609.17301)) analyzed more than 84,000 conversations with ChatGPT and Gemini. Taken one at a time, the length, readability and lexical diversity of the answers had no consistent relationship with how hard the answers were to understand. The difficulty depended on how these features combined.
 - Do not cut every sentence to the same length. That reads awkwardly too.
-- Keep numbers, gene names, citations and the strength of claims as they are. Do not add new hedges such as may or might.
+- Keep numbers, gene names, citations and the strength of claims as they are.
 - Keep the academic register. Easier sentences do not call for a casual tone.
 - Do not revise sentences that already read well.
 

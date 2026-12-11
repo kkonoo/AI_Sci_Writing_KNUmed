@@ -1,5 +1,5 @@
 ---
-title: "W5. Figure storyboard and legends"
+title: "W5. Figure structure and legends"
 subtitle: "Part 2 · Writing the manuscript"
 date: last-modified
 include-after-body: ../assets/ai-lab.html

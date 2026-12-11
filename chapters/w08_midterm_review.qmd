@@ -1,5 +1,5 @@
 ---
-title: "W8. Midterm check"
+title: "W8. Midterm: peer review"
 subtitle: "Part 2 · Writing the manuscript"
 date: last-modified
 include-after-body: ../assets/ai-lab.html

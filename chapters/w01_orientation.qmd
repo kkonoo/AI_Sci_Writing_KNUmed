@@ -20,33 +20,33 @@ By the end of this week, you will be able to do the following.
 
 # 1. Principles {#principles}
 
-![The semester at a glance. What each part produces comes together in the final manuscript.](../assets/img/w15/semester_roadmap.en.svg){fig-alt="Three arrow-shaped blocks: Part 1 Foundations W1–W4, Part 2 Writing the manuscript W5–W12, Part 3 Polishing and submission W13–W15. Under each block are what that part produces and the peer review weeks."}
+![The whole semester at a glance. Put the three parts together, and you have one complete paper.](../assets/img/w15/semester_roadmap.en.svg){fig-alt="Three arrow-shaped blocks: Part 1 Foundations W1–W4, Part 2 Writing the manuscript W5–W12, Part 3 Polishing and submission W13–W15. Under each block are what that part produces and the peer review weeks."}
 
 ## 1) Readers read the Title, then the Abstract, then the figures
 
+- Think of a paper you read recently. In what order did you read it?
 - Most readers do not read a paper from beginning to end. They look at the Title to decide whether to read on, and they use the Abstract to guess what the paper is about. Then they skim the figures and look up only the parts they need in the Results or the Methods.
 - So the Title, the Abstract and the figures alone should tell a reader the main claim of the paper.
-- Two-minute activity in class: students write down the order in which they read a recent paper, and the instructor asks a few of them.
 
-## 2) In this course you write the figures first and the Title last
+## 2) From the figures to the Title and Abstract
 
-![Readers start with the Title and the Abstract, but in this course you write the figures first and the Abstract and Title last.](../assets/img/w01/reading_writing_order.en.svg){fig-alt="A flowchart in two rows. The top row is the order in which readers read: Title, Abstract, figures, then the parts of the Results and Methods they need. The bottom row is the order in which you write in this course: figures and legends (W5), Methods (W6), Results (W7), Introduction (W10), Discussion (W11), Abstract and Title (W12)."}
+![../assets/img/w01/reading_writing_order.en.svg){fig-alt="A flowchart in two rows. The top row is the order in which readers read: Title, Abstract, figures, then the parts of the Results and Methods they need. The bottom row is the order in which you write in this course: figures and legends (W5), Methods (W6), Results (W7), Introduction (W10), Discussion (W11), Abstract and Title (W12)."}
 
-| Writing order | Part of the manuscript | Week | What it takes from earlier steps |
+| Writing order | Part of the manuscript | Week | Link to earlier weeks |
 |---|---|---|---|
-| 1 | Figures, figure legends (figure storyboard) | [W5](w05_figure_storyboard.qmd) | Data, and a conclusion sentence for each figure |
+| 1 | Figures (+ structure), figure legends | [W5](w05_figure_storyboard.qmd) | Data, and a conclusion sentence for each figure |
 | 2 | Methods | [W6](w06_methods.qmd) | The experiments and analyses in the figures |
-| 3 | Results | [W7](w07_results.qmd) | Figure order cards (paragraph order) |
+| 3 | Results | [W7](w07_results.qmd) | Figures (+ story) |
 | 4 | Introduction | [W10](w10_introduction.qmd) | The questions that the Results answered, the reference table from [W9](w09_literature.qmd) |
 | 5 | Discussion | [W11](w11_discussion.qmd) | Results, the [W9](w09_literature.qmd) reference table |
 | 6 | Abstract, Title | [W12](w12_abstract_title.qmd) | The whole manuscript |
 
 - The writing order is almost the reverse of the reading order. Each part you write later interprets or summarizes the parts before it. The Abstract and the Title summarize the whole manuscript, so you write them last.
-- If you write the Introduction first, it is easy to raise a question that your results cannot answer. If you settle the figures first, the Introduction ends with the question that the Results actually answered.
+- If you write the Introduction first, you may leave open a question that the Results cannot support.
 
-## 3) Each figure shows one conclusion
+## 3) One figure, one message
 
-- You should be able to state the conclusion of each figure in one sentence, the conclusion sentence. If you cannot, the figure either shows two things or does not have a conclusion yet.
+- You should be able to state the conclusion of each figure in one sentence. If you cannot, the figure either shows two things or does not have a conclusion yet.
 - A conclusion sentence states what you found, not what you did. [W5](w05_figure_storyboard.qmd) covers how to write one.
 - The examples are fictional. They come from a study that gave a fictional drug, compound X, to mice with unilateral ureteral obstruction (UUO).
 
@@ -70,11 +70,9 @@ The MF2 myofibroblast subtype made up a larger share of fibroblasts in biopsies 
 
 ## 4) A paper answers one question
 
-- A paper answers one question with data. Then it says what the answer means. Zeiger (2000) calls this flow the story line of a paper.
-- Each section has a job in this story line. The Introduction states the question and why it matters. The Methods and the Results give what was done and what was found. The Discussion gives what the answer means and its limits. The Title and the Abstract condense the whole story line.
-- Other books give the same story line other names. Schimel (2012) divides it into four parts: Opening (what the story is about), Challenge (what is not known), Action (what was done and what came out of it) and Resolution (the answer to the question and what it means). Mensh & Kording (2017) divide it into three: context, content and conclusion. The names differ, but the order is the same.
-- Put one central contribution in one paper. Mensh & Kording (2017) count a paper as successful if readers can still describe its main contribution to a colleague a year later. A paper that pushes several contributions makes each of them less convincing and less memorable.
-- So before you write the manuscript, write the story line in five sentences.
+- A paper answers one question with data. Then it has to say what the answer means. Zeiger (2000) calls this flow the "story line".
+- Each section has its own job. The Introduction states the question and why it matters. The Methods and the Results give what was done and what was found. The Discussion gives what the answer means and its limits. The Title and the Abstract summarize the whole story.
+- So before you write the manuscript, try writing the whole story in five sentences.
   1. Question: what did this study want to know?
   2. Why it matters: what can we not do without the answer?
   3. What was done: what did you do to answer the question?
@@ -90,7 +88,7 @@ The MF2 myofibroblast subtype made up a larger share of fibroblasts in biopsies 
 - A claim about background, like sentence 2, needs references. You find them in [W9](w09_literature.qmd) and check them in [W10](w10_introduction.qmd).
 - In [W3](w03_paragraphs.qmd) you rewrite these five sentences as one paragraph.
 
-## 5) The shape of the question depends on the type of paper
+## 5) Different types of paper ask different questions
 
 - Hypothesis-testing paper: the question can be answered yes or no, such as "Does X change Y?" The compound X study above is this type.
 - Descriptive paper: the question asks to describe something, such as "What is Y made of?" or "How does Y differ?" Studies that build a cell atlas or find cell types in single-cell data belong here. Example (dry lab, fictional): Which fibroblast subtypes are more common in human kidneys with fibrosis?
@@ -98,22 +96,22 @@ The MF2 myofibroblast subtype made up a larger share of fibroblasts in biopsies 
 - The type of paper changes what goes into the last paragraph of the Introduction, the Abstract and the Title. Zeiger (2000) also treats the Introduction, Abstract and Title of the three types separately. Decide this week which type your manuscript is.
 - Full references are in [Resources](../resources.qmd#books).
 
-## 6) Choose the track by your data and your supervisor's agreement
+## 6) Choose the track that fits your situation
 
 - The differences between the two tracks are set out in the [two-track table of the course overview](../index.qmd#tracks).
 
-![If all four conditions apply, choose track A. If any one of them does not apply, choose track B.](../assets/img/w01/choose_track.en.svg){fig-alt="Four conditions on the left: results for 3–4 figures, the supervisor's agreement, classmates may read it in peer review, and not ideas yet to be filed in a grant or patent. If all apply, an arrow leads to track A, your own manuscript. If any one does not, an arrow leads to track B, rewriting a published paper."}
+![If all four conditions apply, track A. If any one does not apply, track B.](../assets/img/w01/choose_track.en.svg){fig-alt="Four conditions on the left: results for 3–4 figures, the supervisor's agreement, classmates may read it in peer review, and not ideas yet to be filed in a grant or patent. If all apply, an arrow leads to track A, your own manuscript. If any one does not, an arrow leads to track B, rewriting a published paper."}
 
-- Choose track A if all of the following apply.
+- If all of the following apply, choose track A.
   - You already have results for 3–4 figures, or you can settle the order of the figures by [W5](w05_figure_storyboard.qmd).
   - Your supervisor agrees that you may use this manuscript in the course.
   - Classmates may read the manuscript in peer review ([W8](w08_midterm_review.qmd), [W13](w13_polishing.qmd)).
-  - The results are not ideas yet to be filed in a grant or patent application. Such content falls in the "Do not put in" row of the AI traffic light, so you could do almost none of the AI exercises with it.
-- Choose track B if any of the following applies.
+  - The results are not ideas yet to be filed in a grant or patent application. With such content you could do almost none of the AI exercises.
+- If any one of the following applies, choose track B.
   - You do not have data yet, or you do not have enough for 3–4 figures.
   - It is hard to get your supervisor's agreement, or you cannot show your results to classmates.
 - If you are unsure, ask your supervisor and the instructor this week.
-- A classmate's manuscript belongs to someone else. Do not put a classmate's figure order cards, drafts or reference table into AI. They fall in the "Do not put in" row of the [AI use rules](../ai_rules.qmd#traffic-light). [W4](w04_ai_basics.qmd) covers this in more detail.
+- A classmate's manuscript is unpublished work. Do not put a classmate's figures, drafts, reference table or similar material into AI. They fall in the "Do not put in" row of the [AI use rules](../ai_rules.qmd#traffic-light). [W4](w04_ai_basics.qmd) covers this in more detail.
 
 ## 7) Choose a track B paper by five criteria
 
@@ -151,7 +149,7 @@ I am a graduate student in biomedical science. I am writing my first research ar
 Answer in plain English in under 200 words.
 ```
 
-Step 2, track A (15 minutes): Practice with a fictional example, and do not put in your own results yet. You check your supervisor's agreement and your tool settings in [W4](w04_ai_basics.qmd). When AI returns an order and conclusion sentences, mark each place where a conclusion sentence claims more than the figure shows. Then write the list of your own figures yourself, without AI.
+Step 2, track A (15 minutes): Practice with a fictional example, and do not put in your own results yet. You check your supervisor's agreement and your tool settings in [W4](w04_ai_basics.qmd). Look at the order and the conclusion sentences that AI produces, and mark each place where a conclusion sentence overstates what the figure shows. Then plan your own figures yourself, without AI.
 
 ```text
 Below are four figures from a hypothetical mouse study, in random order.
@@ -183,19 +181,19 @@ AI traffic light: step 1, and step 2 for track A, are in the "Free to use" row (
 ## Prompting tips
 
 - Set the format and length you want (under 200 words, title and DOI only).
-- State what AI must not do (Do not invent numbers, Do not summarize). In track B, this one line prevents you from reading the results in advance.
+- State what AI must not do (Do not invent numbers, Do not summarize). In track B, always include this line so that the answer does not give away the results.
 :::
 
 ::: {#ai-lab}
-AI lab: press the "Put in the AI lab" button under a prompt block above, or write a prompt yourself and send it. Fill in the blanks in the prompt with your own text before you send it. The class code is announced separately. On one page the conversation continues. To start again, press "New conversation". Text that you put in this box goes to an outside AI service through the course API key. Input sent through the API is not used for training by default. Follow the AI traffic light notes above for what you may put in. The AI in this box does not search the web. So the list of papers for track B may include papers that do not exist. Open each DOI to check it. In your AI use log, write "AI lab" and the model name shown under each reply as the tool.
+AI lab: press the "Put in the AI lab" button under a prompt block above, or write a prompt yourself and send it. On one page the conversation continues. To start again, press "New conversation". Your questions are not used to train the model. Follow the AI traffic light notes above for what you may put in. In your AI use log, write "AI lab" and the model name shown under each reply.
 :::
 
 # 3. Verify and revise {#verify-and-revise}
 
 Where AI often goes wrong
 
-- Writing order: AI often tells you to start with the Introduction, or to write in IMRaD order. This is not a factual error but a different choice. This course starts with the figures, and you compare the reasons given for each approach.
-- Conclusion sentences: AI writes them more strongly than the figure supports. For example, if the drug was given before fibrosis developed, "reverses fibrosis" does not fit the design. Reverse means that fibrosis that had already formed was reduced. AI also widens mouse results with phrases such as "in patients".
+- Writing order: AI often tells you to start with the Introduction, or to write the sections in order. This is not a factual error but a different choice. This course starts with the figures, and you compare the reasons given for each approach.
+- Conclusion sentences: AI overstates what the figure or the data show. For example, if the drug was given before fibrosis developed, "reverses fibrosis" does not fit the design. Reverse means that fibrosis that had already formed was reduced. AI also widens mouse results with phrases such as "in patients".
 - AI mixes numbers or background knowledge that you did not give into the conclusion sentences. This happens even when the prompt forbids it.
 - Paper recommendations: the list mixes in papers that do not exist, DOIs that point to other papers, papers that are not open access and papers without a review record.
 
@@ -203,7 +201,7 @@ Checklist
 
 - [ ] For each candidate track B paper, I opened the DOI myself and checked that the title, authors, journal and year are correct. (check the source)
 - [ ] I found the open-access label and the Peer Review File link on the journal page myself. (check the source)
-- [ ] I put each conclusion sentence that AI wrote next to the description of the figure, and checked that it does not claim more than the figure shows. (read side by side)
+- [ ] I put each conclusion sentence that AI wrote next to the description of the figure, and checked that the strength of the claim matches what the figure shows. (read side by side)
 - [ ] I confirmed my choice of track with my supervisor and the instructor. (cross-check)
 - [ ] Track B: I counted how many of the five papers from AI met all the conditions. This count is material for the verification exercise in [W4](w04_ai_basics.qmd).
 
@@ -212,11 +210,11 @@ Checklist
 A: list of figures / B: choose a paper; both tracks: five-sentence summary
 
 - Both tracks
-  - At the top, state the track you chose and your reasons in 2–3 lines.
+  - State the track you chose and your reasons in 2–3 lines.
   - Five-sentence summary: write the five sentences from the principles (question, why it matters, what was done, what was found, what it means) in English. Below them, state the type of paper (hypothesis-testing, descriptive or methods) in one line. Track A writes about their own study. Track B writes from the figures and Methods of the chosen paper only, and adds (guess) at the end of each sentence guessed from the figures.
   - Grading criteria for the summary: are all five sentences there? Are what was found and what it means no stronger than what the figures show?
-  - If you are not confident in English grammar, try the self-check in the appendix [English basics for papers](../english_basics.qmd#self-check) this week. You do not hand it in.
-  - Submit through the university LMS. Deadlines are announced separately.
+  - If you are not confident in English grammar, try the self-check in the appendix [English basics for papers](../english_basics.qmd#self-check) this week. You do not need to hand it in.
+  - Submit through the university LMS.
   - If you used AI, submit your [AI use log](../ai_rules.qmd#ai-log) with the assignment.
 - Track A: list of figures
   - Length: one A4 page at most.
@@ -231,4 +229,4 @@ A: list of figures / B: choose a paper; both tracks: five-sentence summary
 
 # Notes {#notes}
 
-The order in which a paper is read, the order in which it is written, choosing a track, the five-sentence story line and the type of paper (Zeiger: story line)
+The order in which a paper is read, the order in which it is written, choosing a track, the five-sentence story and the type of paper (Zeiger: story line)

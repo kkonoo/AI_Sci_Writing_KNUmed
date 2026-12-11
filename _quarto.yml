@@ -68,21 +68,21 @@ website:
           - href: chapters/w01_orientation.qmd
             text: "W1 · Orientation"
           - href: chapters/w02_readable_sentences.qmd
-            text: "W2 · Readable English sentences"
+            text: "W2 · Sentences (+ English basics)"
           - href: chapters/w03_paragraphs.qmd
-            text: "W3 · Paragraphs"
+            text: "W3 · Paragraph structure"
           - href: chapters/w04_ai_basics.qmd
             text: "W4 · AI basics"
           - text: "---"
           - text: "Part 2 · Writing the manuscript"
           - href: chapters/w05_figure_storyboard.qmd
-            text: "W5 · Figure storyboard and legends"
+            text: "W5 · Figure structure and legends"
           - href: chapters/w06_methods.qmd
             text: "W6 · Methods"
           - href: chapters/w07_results.qmd
             text: "W7 · Results"
           - href: chapters/w08_midterm_review.qmd
-            text: "W8 · Midterm check"
+            text: "W8 · Midterm: peer review"
           - href: chapters/w09_literature.qmd
             text: "W9 · Finding and citing literature"
           - href: chapters/w10_introduction.qmd
@@ -96,7 +96,7 @@ website:
           - href: chapters/w13_polishing.qmd
             text: "W13 · Polishing"
           - href: chapters/w14_submission_response.qmd
-            text: "W14 · Submission and reviewer response"
+            text: "W14 · Submission and revision"
           - href: chapters/w15_final.qmd
             text: "W15 · Final"
       - text: "Appendix"         # ← 드롭다운. 한국어 라벨은 assets/language-switch.html 에서 바꿈
@@ -123,21 +123,21 @@ website:
           contents:
             - text: "W1. Orientation"
               href: chapters/w01_orientation.qmd
-            - text: "W2. Readable English sentences"
+            - text: "W2. Sentences (+ English basics)"
               href: chapters/w02_readable_sentences.qmd
-            - text: "W3. Paragraphs"
+            - text: "W3. Paragraph structure"
               href: chapters/w03_paragraphs.qmd
             - text: "W4. AI basics"
               href: chapters/w04_ai_basics.qmd
         - section: "Part 2 · Writing the manuscript"
           contents:
-            - text: "W5. Figure storyboard and legends"
+            - text: "W5. Figure structure and legends"
               href: chapters/w05_figure_storyboard.qmd
             - text: "W6. Methods"
               href: chapters/w06_methods.qmd
             - text: "W7. Results"
               href: chapters/w07_results.qmd
-            - text: "W8. Midterm check"
+            - text: "W8. Midterm: peer review"
               href: chapters/w08_midterm_review.qmd
             - text: "W9. Finding and citing literature"
               href: chapters/w09_literature.qmd
@@ -151,7 +151,7 @@ website:
           contents:
             - text: "W13. Polishing"
               href: chapters/w13_polishing.qmd
-            - text: "W14. Submission and reviewer response"
+            - text: "W14. Submission and revision"
               href: chapters/w14_submission_response.qmd
             - text: "W15. Final"
               href: chapters/w15_final.qmd
