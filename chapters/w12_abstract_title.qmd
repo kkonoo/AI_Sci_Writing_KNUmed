@@ -137,7 +137,7 @@ Rules: [journal limit] or fewer, include the species and model studied, do not u
 - Whether the numbers or meaning changed in an Abstract that AI revised is in the "Always verify" row.
 
 ::: {#ai-lab}
-AI lab: press the "Put in the AI lab" button under a prompt block above, or write a prompt yourself and send it. Fill in the blanks in the prompt with your own text before you send it. The class code is announced separately. On one page the conversation continues. The second and third prompts refer to the previous reply, so send them in the same conversation. To start again, press "New conversation". Text that you put in this box goes to an outside AI service through the course API key. Input sent through the API is not used for training by default. Follow the AI traffic light notes above for what you may put in. Put in your own manuscript (track A) only with your supervisor's agreement. Do not put in raw data or figure files. The AI in this box does not search the web. In your AI use log, write "AI lab" and the model name shown under each reply as the tool.
+AI lab: press the "Put in the AI lab" button under a prompt block above, or write a prompt yourself and send it. Fill in the blanks in the prompt with your own text before you send it. The second and third prompts refer to the previous reply, so send them in the same conversation. Follow the AI traffic light notes above for what you may put in. The class code, how far a conversation continues, where your input goes and what to write in your AI use log are in [How to use the AI lab](../ai_rules.qmd#lab-window).
 :::
 
 # 3. Verify and revise {#verify-and-revise}

@@ -10,6 +10,10 @@ date: last-modified
 - [Lab Manager: 글쓰기](https://github.com/kkonoo/lab-manager/blob/main/tips/writing.md)
 - [Lab Manager: 표현](https://github.com/kkonoo/lab-manager/blob/main/tips/phrases.md)
 
+# AI 활용 강좌 {#ai-courses}
+
+- Anthropic. [AI Fluency: Framework & Foundations](https://www.anthropic.com/ai-fluency). Rick Dakan, Joseph Feller 교수와 함께 만든 무료 강좌다. AI와 일하는 역량을 넷으로 나눈다. 맡길 일 정하기(Delegation), 분명하게 전하기(Description), 결과 따지기(Discernment), 책임지고 쓰기(Diligence)다. [W4](chapters/w04_ai_basics.qmd)의 원칙 순서가 이 틀을 따른다.
+
 # 글쓰기 책과 글 {#books}
 
 - Zeiger M. (2000). *Essentials of Writing Biomedical Research Papers* (2nd ed.). McGraw-Hill. ISBN 978-0-07-134544-6. 단어, 문장, 문단을 다룬 뒤 논문의 각 절을 역할, 줄기, 내용, 구성으로 나눠 설명한다. [W1](chapters/w01_orientation.qmd)의 논문 줄기와 논문 종류, [W3](chapters/w03_paragraphs.qmd)의 문단 원칙이 이 책을 바탕으로 한다.

@@ -144,7 +144,7 @@ AI fills gaps with common values (8-week-old males, 7 days, 10 mg/kg) that look 
 :::
 
 ::: {#ai-lab}
-AI lab: press the "Put in the AI lab" button under a prompt block above, or write a prompt yourself and send it. Fill in the blanks in the prompt with your own text before you send it. The class code is announced separately. On one page the conversation continues. To start again, press "New conversation". The practice paragraph has no "Put in" button. Put in the prompt, then copy the practice paragraph into the [paste here] slot. Text that you put in this box goes to an outside AI service through the course API key. Input sent through the API is not used for training by default. Follow the AI traffic light notes above for what you may put in. Put in your own manuscript (track A) only with your supervisor's agreement. Do not put in raw data or figure files. The AI in this box does not search the web. In your AI use log, write "AI lab" and the model name shown under each reply as the tool.
+AI lab: press the "Put in the AI lab" button under a prompt block above, or write a prompt yourself and send it. Fill in the blanks in the prompt with your own text before you send it. The practice paragraph has no "Put in" button. Put in the prompt, then copy the practice paragraph into the [paste here] slot. Follow the AI traffic light notes above for what you may put in. The class code, how far a conversation continues, where your input goes and what to write in your AI use log are in [How to use the AI lab](../ai_rules.qmd#lab-window).
 :::
 
 # 3. Verify and revise {#verify-and-revise}

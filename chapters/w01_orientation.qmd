@@ -187,7 +187,7 @@ AI traffic light: step 1, and step 2 for track A, are in the "Free to use" row (
 :::
 
 ::: {#ai-lab}
-AI lab: press the "Put in the AI lab" button under a prompt block above, or write a prompt yourself and send it. Fill in the blanks in the prompt with your own text before you send it. The class code is announced separately. On one page the conversation continues. To start again, press "New conversation". Text that you put in this box goes to an outside AI service through the course API key. Input sent through the API is not used for training by default. Follow the AI traffic light notes above for what you may put in. The AI in this box does not search the web. So the list of papers for track B may include papers that do not exist. Open each DOI to check it. In your AI use log, write "AI lab" and the model name shown under each reply as the tool.
+AI lab: press the "Put in the AI lab" button under a prompt block above, or write a prompt yourself and send it. Fill in the blanks in the prompt with your own text before you send it. The AI in this box does not search the web. So the list of papers for track B may include papers that do not exist. Open each DOI to check it. Follow the AI traffic light notes above for what you may put in. The class code, how far a conversation continues, where your input goes and what to write in your AI use log are in [How to use the AI lab](../ai_rules.qmd#lab-window).
 :::
 
 # 3. Verify and revise {#verify-and-revise}

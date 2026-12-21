@@ -75,8 +75,11 @@ GitHub
 모델과 앱
 : 모델은 글을 만드는 엔진이다. 예: Claude, GPT, Gemini. 앱은 그 모델을 쓰는 화면이다. 예: claude.ai, ChatGPT, Gemini 앱. 같은 앱 안에서 모델을 골라 쓸 수 있다.
 
+[모델 등급과 생각하는 모드]{#model-tiers}
+: 같은 회사의 모델에도 등급이 있다. 가볍고 빠른 모델이 있고, 느리지만 여러 단계를 더 잘 따지는 모델이 있다. 답하기 전에 더 오래 생각하게 하는 모드를 따로 켤 수 있는 앱도 있다. 이름은 회사마다 다르고 자주 바뀐다. 짧은 점검은 빠른 모델에, 원고 전체의 논리 점검은 상위 모델에 맡긴다.
+
 프롬프트
-: AI에 주는 입력이다. 질문, 지시, 함께 붙인 자료가 모두 프롬프트에 들어간다.
+: AI에 주는 입력이다. 질문, 지시, 함께 붙인 자료가 모두 프롬프트에 들어간다. 쓰는 법은 [W4](chapters/w04_ai_basics.qmd#prompt-frame)에 있다.
 
 토큰
 : 모델이 글을 잘게 나누어 처리하는 단위다. 한 번에 넣을 수 있는 양과 사용량이 토큰으로 정해진다.
@@ -112,6 +115,20 @@ GitHub
 - 좋아요, 싫어요 같은 피드백을 보내면 그 대화가 학습에 쓰일 수 있다고 ChatGPT와 Gemini가 안내한다. 원고를 넣은 대화에서는 피드백 버튼을 누르지 않는다.
 - Gemini는 Keep Activity를 꺼도 대화를 최대 72시간 보관하고, 일부 대화는 사람이 검토한다고 안내한다. 보이면 안 되는 내용은 처음부터 넣지 않는다.
 - 메뉴 이름과 위치는 자주 바뀐다. [W4](chapters/w04_ai_basics.qmd)의 실습에서 자기 계정의 화면으로 다시 확인한다.
+
+## 프로젝트와 지침 {#projects}
+
+프로젝트 (project)
+: 한 가지 일에 쓰는 대화, 파일, 지침을 묶어 두는 공간이다. Claude와 ChatGPT에 프로젝트 기능이 있다. 프로젝트 안에서 연 대화는 그 프로젝트에 넣은 파일과 지침을 답에 쓴다.
+
+지침 (instructions)
+: 대화마다 다시 적지 않아도 늘 적용되는 지시문이다. 계정의 모든 대화에 적용하는 지침이 있고, 프로젝트 하나에만 적용하는 지침이 있다.
+
+이 수업과 관계있는 점은 세 가지다.
+
+- 프로젝트에 두기 좋은 것은 매번 다시 설명하는 내용이다. 예: 투고할 저널의 투고 규정, 내 용어표([W13](chapters/w13_polishing.qmd)), 늘 쓰는 지침. 지침의 예: Do not change any number, gene name, statistical result or claim.
+- 프로젝트에 넣은 파일도 회사 서버로 간다. 넣기 전에 [AI 신호등](ai_rules.qmd#traffic-light)으로 따진다. 원 데이터, 그림 파일, 동료의 원고는 넣지 않는다.
+- 프로젝트는 손보지 않으면 답이 나빠진다. 예전 판 원고나 서로 어긋나는 지침이 남아 있으면 AI는 그것도 답에 쓴다. 원고가 바뀌면 파일을 바꾸고, 쓰지 않는 파일은 뺀다.
 
 # AI를 쓰는 세 가지 방식: Chat, Cowork, Code {#modes}
 
@@ -165,3 +182,8 @@ MCP (Model Context Protocol)
 - Claude 학습 설정: [How do I change my model improvement privacy settings?](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings)
 - ChatGPT 학습 설정: [Data Controls FAQ](https://help.openai.com/en/articles/7730893-data-controls-faq)
 - Gemini 활동 설정: [Gemini Apps activity](https://support.google.com/gemini/answer/13278892), [Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961)
+
+2026-12-21에 확인했다.
+
+- Claude 프로젝트: [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects)
+- ChatGPT 프로젝트: [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
