@@ -1,5 +1,5 @@
 ---
-title: "W8. 중간고사: 동료 리뷰"
+title: "W8. 중간: Peer review"
 subtitle: "Part 2 · 원고 쓰기"
 date: last-modified
 include-after-body: ../../assets/ai-lab.html
@@ -126,7 +126,7 @@ Compound X reduced Col1a1 mRNA by 52% compared with vehicle (Figure 3A).
 (붙여 넣기)
 ```
 
-리뷰를 받은 뒤 내 문장을 고칠 때 AI를 쓴다면 아래처럼 물음. 받은 코멘트는 [받은 리뷰](../ai_rules.qmd#received-reviews) 조건을 지키면 그대로 넣어도 됨. 그래도 내 말로 한 줄로 바꿔 넣기를 권함. 코멘트를 내 말로 바꿔 보면 내가 그 코멘트를 이해했는지 확인할 수 있음.
+리뷰를 받은 뒤 내 문장을 고칠 때 AI를 쓴다면 아래처럼 물음. 받은 코멘트는 AI 신호등의 조건부 (받은 리뷰) 칸 조건을 지키면 그대로 넣어도 됨. 그래도 내 말로 한 줄로 바꿔 넣기를 권함. 코멘트를 내 말로 바꿔 보면 내가 그 코멘트를 이해했는지 확인할 수 있음.
 
 ```text
 동료 리뷰에서 아래 지적을 받았다. 지적 내용은 내가 요약한 것이다.

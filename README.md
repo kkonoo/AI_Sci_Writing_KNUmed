@@ -29,7 +29,7 @@ https://kkonoo.github.io/AI_Sci_Writing_KNUmed/
 | 5 | Figure 구성과 legend | | |
 | 6 | Methods | | |
 | 7 | Results | | |
-| 8 | 중간고사: 동료 리뷰 | | |
+| 8 | 중간: Peer review | | |
 | 9 | 문헌 찾기와 인용 | | |
 | 10 | Introduction | | |
 | 11 | Discussion | | |

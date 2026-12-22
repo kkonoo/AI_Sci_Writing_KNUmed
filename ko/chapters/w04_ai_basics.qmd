@@ -146,7 +146,7 @@ Return a table with three columns: the original phrase, the problem, and a minim
 | 아직 발표하지 않은 가설, 연구실이 준비 중인 과제 아이디어 | 넣지 않기 | 과제·특허 전 아이디어 |
 
 - 같은 반 학생의 작업물은 학술지에서 심사하는 원고와 같게 다룸. 카드, 초안, 참고문헌 표 모두 해당함. 동료 리뷰([W8](w08_midterm_review.qmd), [W13](w13_polishing.qmd))에서 받은 원고는 AI에 넣지 않고 직접 읽고 씀.
-- 내 원고에 대해 받은 리뷰 의견은 다름. 리뷰어 이름을 지우고 학습 제외 설정을 한 도구에서는 넣을 수 있음([받은 리뷰](../ai_rules.qmd#received-reviews)).
+- 내 원고에 대해 받은 리뷰 의견은 다름. 리뷰어 이름을 지우고 학습 제외 설정을 한 도구에서는 넣을 수 있음(AI 신호등의 조건부 (받은 리뷰) 칸).
 - 입력이 학습에 쓰이지 않게 하는 설정은 도구마다 위치와 이름이 다름. [기초 용어](../glossary.qmd#training-settings)에 정리했음.
 
 ### AI 답변은 주장 하나씩 확인한다

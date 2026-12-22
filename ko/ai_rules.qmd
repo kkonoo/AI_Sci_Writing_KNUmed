@@ -10,10 +10,10 @@ date: last-modified
 
 | 신호 | 해당하는 것 |
 |---|---|
-| 자유롭게 | 개념과 문법 설명 받기, 공개 논문 읽기 도움, 트랙 B manuscript([W12](chapters/w12_abstract_title.qmd)까지는 [미리 검색X](#track-b)) |
+| 자유롭게 | 개념과 문법 설명 받기, 공개 논문 읽기 도움, 트랙 B manuscript([W12](chapters/w12_abstract_title.qmd)까지는 미리 검색X) |
 | 꼭 검증 | 참고문헌, 수치, 통계 방법 추천, 최신 연구 내용, AI가 고친 문장의 뜻이 바뀌었는지, [AI가 짠 코드로 그린 그래프](#plot-code) |
 | 조건부 (트랙 A) | 본인 manuscript의 문장. 지도교수 동의 + [대화가 AI 학습에 쓰이지 않게 설정]{.underline} + raw data와 figure file은 최대한 넣지 X |
-| 조건부 (받은 리뷰) | 내 manuscript에 대해 받은 리뷰 의견. [대화가 AI 학습에 쓰이지 않게 설정]{.underline} + 학술지 규정 체크([자세히](#received-reviews)) |
+| 조건부 (받은 리뷰) | 내 manuscript에 대해 받은 리뷰 의견. [대화가 AI 학습에 쓰이지 않게 설정]{.underline} + 학술지 규정 체크 |
 | 넣지 않기 | 환자 정보, 리뷰 중인 manuscript(리뷰어로 받은 남의 manuscript 포함), 과제·특허 전 아이디어, 계정 |
 
 > 경북대학교 연구윤리 가이드: 미공개 연구데이터는 AI에 금지. 이 수업에서는 실습을 위해 조건부 허용(트랙 A)
