@@ -21,19 +21,19 @@ include-after-body: ../../assets/ai-lab.html
 [W2](w02_readable_sentences.qmd): 문장 하나를 읽기 쉽게 고치기\
 이번 주: 문장을 이어서 문단 하나 만들기
 
-독자는 문장을 하나씩 읽지만 이해는 문단 단위로 함. 문장이 다 쉬워도 순서와 연결이 안 맞으면 문단은 안 읽힘.
+독자는 문장을 하나씩 읽지만 이해는 문단 단위로 함. 문장이 다 쉬워도 순서와 연결이 안 맞으면 문단은 안 읽힘
 
-참고한 자료: Zeiger (2000) *Essentials of Writing Biomedical Research Papers* 3장(문단 구조), Gopen & Swan (1990) "The Science of Scientific Writing", Mensh & Kording (2017)의 규칙 몇 가지. 서지 정보는 [참고자료](../resources.qmd#books)에 있음.\
-예문: [W5](w05_figure_storyboard.qmd) 이후 주차와 같은 가상의 예시 연구. 수치는 지어낸 것.
+참고한 자료: Zeiger (2000) *Essentials of Writing Biomedical Research Papers* 3장(문단 구조), Gopen & Swan (1990) "The Science of Scientific Writing", Mensh & Kording (2017)의 규칙 몇 가지. 서지 정보는 [참고자료](../resources.qmd#books)에 있음\
+예문: [W5](w05_figure_storyboard.qmd) 이후 주차와 같은 가상의 예시 연구. 수치는 지어낸 것
 
 ## 1) 문단 하나에는 주장 하나를 쓰고, 첫머리에서 그 주장을 알린다
 
-- 규칙: 문단을 쓰기 전에 그 문단이 말하려는 것을 한 문장으로 씀. 이 문장이 주제문(topic sentence)임. 나머지 문장은 주제문을 뒷받침함.
-- 주제문은 문단 첫머리에 둠. 독자는 첫 문장을 읽고 이 문단에서 무엇을 얻을지 정함. 주장이 마지막에 나오면 독자는 앞 문장들이 왜 거기 있는지 모른 채 읽음.
-- Introduction과 Discussion 문단은 첫 문장이 주제문임([W10](w10_introduction.qmd)의 문단 계획표). Results 단락은 목적 문장으로 시작하고 해석 문장으로 끝남([W7](w07_results.qmd)). 이때도 첫 문장만 읽으면 이 단락이 무엇을 다루는지 알 수 있음.
-- 주장을 한 문장으로 쓸 수 없으면 문단에 주장이 둘 있거나 아직 주장이 없는 것임. 주장이 둘이면 문단을 나눔.
-- Mensh & Kording (2017)은 문단 안에서도 맥락, 내용, 결론 순서를 권함. 첫 문장은 주제를 열고, 가운데 문장은 내용을 담고, 마지막 문장은 독자가 기억할 결론을 남김. 주제문을 첫머리에 두라는 원칙과 같은 방향임. 독자는 첫 문장에서 무엇을 읽을지 알고, 마지막 문장에서 무엇을 가져갈지 알게 됨.
-- 점검: 주제문만 이어서 읽어 봄. 그것만으로 글의 줄기가 보여야 함.
+- 규칙: 문단을 쓰기 전에 그 문단이 말하려는 것을 한 문장으로 씀. 이 문장이 주제문(topic sentence)임. 나머지 문장은 주제문을 뒷받침함
+- 주제문은 문단 첫머리에 둠. 독자는 첫 문장을 읽고 이 문단에서 무엇을 얻을지 정함. 주장이 마지막에 나오면 독자는 앞 문장들이 왜 거기 있는지 모른 채 읽음
+- Introduction과 Discussion 문단은 첫 문장이 주제문임([W10](w10_introduction.qmd)의 문단 계획표). Results 단락은 목적 문장으로 시작하고 해석 문장으로 끝남([W7](w07_results.qmd)). 이때도 첫 문장만 읽으면 이 단락이 무엇을 다루는지 알 수 있음
+- 주장을 한 문장으로 쓸 수 없으면 문단에 주장이 둘 있거나 아직 주장이 없는 것임. 주장이 둘이면 문단을 나눔
+- Mensh & Kording (2017)은 문단 안에서도 맥락, 내용, 결론 순서를 권함. 첫 문장은 주제를 열고, 가운데 문장은 내용을 담고, 마지막 문장은 독자가 기억할 결론을 남김. 주제문을 첫머리에 두라는 원칙과 같은 방향임. 독자는 첫 문장에서 무엇을 읽을지 알고, 마지막 문장에서 무엇을 가져갈지 알게 됨
+- 점검: 주제문만 이어서 읽어 봄. 그것만으로 글의 줄기가 보여야 함
 
 예문 (wet lab, 가상의 예시):
 
@@ -45,12 +45,12 @@ We measured the fibrotic area with Masson's trichrome staining. We also measured
 Compound X reduced fibrosis at both the tissue level and the gene expression level. It lowered the fibrotic area on Masson's trichrome staining. It also lowered the expression of the fibrosis marker genes Col1a1 and Acta2.
 ```
 
-- Before의 셋째 문장 Compound X lowered both에서 both가 무엇인지 알려면 앞의 두 문장을 다시 읽어야 함. After에서는 주장이 먼저 나오므로 뒤의 두 문장이 그 근거로 읽힘.
+- Before의 셋째 문장 Compound X lowered both에서 both가 무엇인지 알려면 앞의 두 문장을 다시 읽어야 함. After에서는 주장이 먼저 나오므로 뒤의 두 문장이 그 근거로 읽힘
 
 ## 2) 문장은 앞 문장에서 받은 말로 시작하고, 새 정보는 문장 끝에 둔다
 
-- Gopen & Swan (1990)에 따르면 독자는 문장 첫머리(topic position)를 보고 이 문장이 무엇에 관한 것인지 판단. 그리고 강조할 정보를 문장 끝(stress position)에서 찾음.
-- 규칙: 문장 첫머리에는 앞 문장에 이미 나온 말을 둠. 이 문장이 새로 알려 주는 것은 문장 끝에 둠. 그러면 앞 문장의 끝이 다음 문장의 첫머리로 이어짐.
+- Gopen & Swan (1990)에 따르면 독자는 문장 첫머리(topic position)를 보고 이 문장이 무엇에 관한 것인지 판단. 그리고 강조할 정보를 문장 끝(stress position)에서 찾음
+- 규칙: 문장 첫머리에는 앞 문장에 이미 나온 말을 둠. 이 문장이 새로 알려 주는 것은 문장 끝에 둠. 그러면 앞 문장의 끝이 다음 문장의 첫머리로 이어짐
 
 예문 (dry lab, 가상의 예시):
 
@@ -62,23 +62,23 @@ We divided fibroblasts into four subtypes. A median of 24% of fibroblasts in pat
 We divided fibroblasts into four subtypes. One of these subtypes, MF2, was more common in patients with fibrosis. In these patients, MF2 made up a median of 24% of fibroblasts, compared with 7% in controls (P = 0.008).
 ```
 
-- Before의 둘째 문장은 새 정보인 수치로 시작. 앞 문장과 이어지는 말(subtype)은 문장 끝에 있음. After에서는 둘째 문장이 앞 문장의 subtypes를 받아 시작하고, 셋째 문장이 앞 문장의 patients with fibrosis를 받아 시작.
+- Before의 둘째 문장은 새 정보인 수치로 시작. 앞 문장과 이어지는 말(subtype)은 문장 끝에 있음. After에서는 둘째 문장이 앞 문장의 subtypes를 받아 시작하고, 셋째 문장이 앞 문장의 patients with fibrosis를 받아 시작
 
-![앞 문장의 끝에 나온 말이 다음 문장의 첫머리로 이어짐. 가상의 예시임.](../../assets/img/w03/old_to_new.svg){fig-alt="영어 문장 세 개가 위에서 아래로 있다. 문장마다 왼쪽 칸에 첫머리, 오른쪽 칸에 새 정보가 있다. 화살표가 첫 문장의 끝 into four subtypes에서 둘째 문장의 첫머리 One of these subtypes로, 둘째 문장의 끝 patients with fibrosis에서 셋째 문장의 첫머리 In these patients로 이어진다."}
+![앞 문장의 끝에 나온 말이 다음 문장의 첫머리로 이어짐. 가상의 예시임](../../assets/img/w03/old_to_new.svg){fig-alt="영어 문장 세 개가 위에서 아래로 있다. 문장마다 왼쪽 칸에 첫머리, 오른쪽 칸에 새 정보가 있다. 화살표가 첫 문장의 끝 into four subtypes에서 둘째 문장의 첫머리 One of these subtypes로, 둘째 문장의 끝 patients with fibrosis에서 셋째 문장의 첫머리 In these patients로 이어진다."}
 
-- 주어와 동사를 가까이 두라는 [W2](w02_readable_sentences.qmd)의 패턴 2도 같은 이유에서 나옴. 독자는 주어를 읽은 뒤 동사가 나올 때까지 이 문장이 무엇을 말하는지 모름.
+- 주어와 동사를 가까이 두라는 [W2](w02_readable_sentences.qmd)의 패턴 2도 같은 이유에서 나옴. 독자는 주어를 읽은 뒤 동사가 나올 때까지 이 문장이 무엇을 말하는지 모름
 
 ## 3) 핵심어는 주제문에 넣고, 같은 말로 되풀이한다
 
-- 규칙: 문단의 핵심어(key term)는 주제문에 넣음. 그 뒤로는 같은 말로 되풀이함.
-- 같은 단어를 반복하지 말라는 작문 규칙은 과학 글에 맞지 않음. 말이 바뀌면 독자는 다른 대상으로 읽음. Mensh & Kording (2017)도 같은 단어를 여러 번 쓰는 데는 문제가 없고, 다른 단어를 쓰면 독자가 뜻이 조금 다른지 의심하게 된다고 씀.
-- 예: 한 문단에 MF2 cells, the profibrotic cluster, these activated stromal cells가 함께 나오면 독자는 세 집단을 떠올림. MF2 하나로 씀. 이 기준은 [W2](w02_readable_sentences.qmd)의 패턴 4와 같음. 원고 전체의 용어 통일은 [W13](w13_polishing.qmd)에서 다시 점검.
+- 규칙: 문단의 핵심어(key term)는 주제문에 넣음. 그 뒤로는 같은 말로 되풀이함
+- 같은 단어를 반복하지 말라는 작문 규칙은 과학 글에 맞지 않음. 말이 바뀌면 독자는 다른 대상으로 읽음. Mensh & Kording (2017)도 같은 단어를 여러 번 쓰는 데는 문제가 없고, 다른 단어를 쓰면 독자가 뜻이 조금 다른지 의심하게 된다고 씀
+- 예: 한 문단에 MF2 cells, the profibrotic cluster, these activated stromal cells가 함께 나오면 독자는 세 집단을 떠올림. MF2 하나로 씀. 이 기준은 [W2](w02_readable_sentences.qmd)의 패턴 4와 같음. 원고 전체의 용어 통일은 [W13](w13_polishing.qmd)에서 다시 점검
 
 ## 4) 문장 사이의 관계는 맞는 연결어로 드러낸다
 
-- 규칙: 두 문장의 관계가 대조, 원인과 결과, 덧붙임, 예시, 순서 가운데 무엇인지 먼저 정함. 그다음 그 관계에 맞는 연결어를 씀. 자주 쓰는 연결어는 [표현 모음](../phrases.qmd#connectives)에 있음.
-- 관계가 없는 곳에 연결어를 넣지 않음. 문장마다 Moreover나 Furthermore를 붙이면 독자는 모든 문장을 같은 무게의 덧붙임으로 읽음. 한국어 초안의 "또한 ~. 또한 ~."를 옮겨도 같은 일이 생김([W13](w13_polishing.qmd)의 번역투 표).
-- 앞 원칙대로 앞 문장에서 받은 말로 문장을 시작하면 연결어가 없어도 관계가 드러나는 때가 많음. 연결어는 그것으로 부족할 때 씀.
+- 규칙: 두 문장의 관계가 대조, 원인과 결과, 덧붙임, 예시, 순서 가운데 무엇인지 먼저 정함. 그다음 그 관계에 맞는 연결어를 씀. 자주 쓰는 연결어는 [표현 모음](../phrases.qmd#connectives)에 있음
+- 관계가 없는 곳에 연결어를 넣지 않음. 문장마다 Moreover나 Furthermore를 붙이면 독자는 모든 문장을 같은 무게의 덧붙임으로 읽음. 한국어 초안의 "또한 ~. 또한 ~."를 옮겨도 같은 일이 생김([W13](w13_polishing.qmd)의 번역투 표)
+- 앞 원칙대로 앞 문장에서 받은 말로 문장을 시작하면 연결어가 없어도 관계가 드러나는 때가 많음. 연결어는 그것으로 부족할 때 씀
 
 예문 (wet lab, 가상의 예시):
 
@@ -90,14 +90,14 @@ Compound X lowered the fibrotic area. Moreover, body weight did not differ betwe
 Compound X lowered the fibrotic area. It also lowered Smad3 phosphorylation. In contrast, body weight did not differ between the groups.
 ```
 
-- After에서는 compound X가 바꾼 것 두 가지를 먼저 묶었음. 바꾸지 않은 것은 In contrast로 구분했음.
+- After에서는 compound X가 바꾼 것 두 가지를 먼저 묶었음. 바꾸지 않은 것은 In contrast로 구분했음
 
 ## 5) 순서와 문장 형식을 한 번 정하면 끝까지 지킨다
 
-- 규칙: 비교하는 대상의 순서를 한 번 정하면 바꾸지 않음. 예: sham, UUO + vehicle, UUO + compound X 순서로 군을 소개했으면 수치도 그 순서로 씀.
-- 실험한 시간 순서대로 쓰지 않음. 독자에게 필요한 것은 어떤 경로로 결과에 이르렀는지가 아니라 주장과 그 근거임(Mensh & Kording 2017, 규칙 3).
-- 한 주제는 한곳에서 다룸. 같은 주장을 받치는 두 근거처럼 비슷한 생각은 바로 이어서 씀. 주제가 갈지자로 오가면 독자는 주제가 바뀔 때마다 다시 따라잡아야 함(규칙 4).
-- 하위 주제가 여럿이면 주제문에서 몇 개인지 알림. 그리고 하위 주제마다 같은 문장 형식으로 씀. 이것을 병렬 구조(parallel form)라고 함. 독자는 형식이 같으면 같은 종류의 내용으로 읽음.
+- 규칙: 비교하는 대상의 순서를 한 번 정하면 바꾸지 않음. 예: sham, UUO + vehicle, UUO + compound X 순서로 군을 소개했으면 수치도 그 순서로 씀
+- 실험한 시간 순서대로 쓰지 않음. 독자에게 필요한 것은 어떤 경로로 결과에 이르렀는지가 아니라 주장과 그 근거임(Mensh & Kording 2017, 규칙 3)
+- 한 주제는 한곳에서 다룸. 같은 주장을 받치는 두 근거처럼 비슷한 생각은 바로 이어서 씀. 주제가 갈지자로 오가면 독자는 주제가 바뀔 때마다 다시 따라잡아야 함(규칙 4)
+- 하위 주제가 여럿이면 주제문에서 몇 개인지 알림. 그리고 하위 주제마다 같은 문장 형식으로 씀. 이것을 병렬 구조(parallel form)라고 함. 독자는 형식이 같으면 같은 종류의 내용으로 읽음
 
 예문 (dry lab, 가상의 예시):
 
@@ -111,7 +111,7 @@ We confirmed the identity of MF2 in two ways. First, MF2 cells expressed known m
 
 ## 6) This와 It이 가리키는 것을 분명히 쓴다
 
-- 규칙: 문장 첫머리의 This, It, These가 앞 문장의 무엇을 가리키는지 독자가 바로 알 수 있어야 함. 앞 문장에 명사가 여럿이면 This 뒤에 명사를 붙임.
+- 규칙: 문장 첫머리의 This, It, These가 앞 문장의 무엇을 가리키는지 독자가 바로 알 수 있어야 함. 앞 문장에 명사가 여럿이면 This 뒤에 명사를 붙임
 
 예문 (wet lab, 가상의 예시):
 
@@ -123,17 +123,17 @@ Compound X lowered the fibrotic area and Smad3 phosphorylation in UUO kidneys. T
 Compound X lowered the fibrotic area and Smad3 phosphorylation in UUO kidneys. The lower Smad3 phosphorylation suggests that compound X acts through TGF-β/Smad3 signaling.
 ```
 
-- Before의 This는 섬유화 감소인지, Smad3 인산화 감소인지, 둘 다인지 알 수 없음. it도 compound X인지 the fibrotic area인지 헷갈림. After에서는 근거와 주어를 명사로 썼음. 주장의 세기(suggests)는 바꾸지 않았음.
+- Before의 This는 섬유화 감소인지, Smad3 인산화 감소인지, 둘 다인지 알 수 없음. it도 compound X인지 the fibrotic area인지 헷갈림. After에서는 근거와 주어를 명사로 썼음. 주장의 세기(suggests)는 바꾸지 않았음
 
 # 2. AI로 해 보기 {#try-with-ai}
 
 실습: AI에게 문단의 짜임을 묻고, 직접 고치기 (30분)
 
-1. 혼자 읽기 (5분): 첫 번째 프롬프트 안의 연습 문단(가상의 예시)을 읽음. 문단의 주장을 한 문장으로 적음. 주제문이 몇 번째 문장인지, 같은 대상이 몇 가지 이름으로 나오는지, This가 무엇을 가리키는지 표시.
-2. AI에게 짜임 묻기 (5분): 첫 번째 프롬프트를 보냄. AI에게 문단을 고치게 하지 않고 짜임만 표로 받음.
-3. 비교 (5분): 내 표시와 AI의 표를 나란히 놓고 다른 곳을 찾음. 다른 곳마다 누가 맞는지 위의 원칙으로 판단.
-4. 직접 고치기 (10분): 원칙에 따라 문단을 직접 고침. 그다음 두 번째 프롬프트로 고친 문단을 점검받음.
-5. 기록 (5분): [AI 사용 기록](../ai_rules.qmd#ai-log)에 적음.
+1. 혼자 읽기 (5분): 첫 번째 프롬프트 안의 연습 문단(가상의 예시)을 읽음. 문단의 주장을 한 문장으로 적음. 주제문이 몇 번째 문장인지, 같은 대상이 몇 가지 이름으로 나오는지, This가 무엇을 가리키는지 표시
+2. AI에게 짜임 묻기 (5분): 첫 번째 프롬프트를 보냄. AI에게 문단을 고치게 하지 않고 짜임만 표로 받음
+3. 비교 (5분): 내 표시와 AI의 표를 나란히 놓고 다른 곳을 찾음. 다른 곳마다 누가 맞는지 위의 원칙으로 판단
+4. 직접 고치기 (10분): 원칙에 따라 문단을 직접 고침. 그다음 두 번째 프롬프트로 고친 문단을 점검받음
+5. 기록 (5분): [AI 사용 기록](../ai_rules.qmd#ai-log)에 적음
 
 ```text
 아래 영어 문단의 짜임만 분석해 줘. 문단을 고쳐 쓰지 마.
@@ -158,34 +158,34 @@ We reanalyzed public single-cell RNA sequencing data from kidney biopsies of 8 p
 [내가 고친 문단]
 ```
 
-AI 신호등: 연습 문단은 가상의 예시이므로 자유롭게 칸임. 트랙 A가 자기 원고의 문단으로 해 보려면 조건부 (트랙 A) 칸 조건을 지킴.
+AI 신호등: 연습 문단은 가상의 예시이므로 자유롭게 칸임. 트랙 A가 자기 원고의 문단으로 해 보려면 조건부 (트랙 A) 칸 조건을 지킴
 
 ::: {.callout-tip}
 ## 프롬프트 요령
 
-- 고쳐 쓰지 말라고 적음. AI가 문단을 다시 써 주면 무엇이 문제였는지 배울 수 없고, 원래 없던 사실이 섞이기 쉬움.
-- 점검할 항목을 번호로 정해 줌. 그래야 AI의 답을 원칙과 하나씩 맞춰 볼 수 있음.
+- 고쳐 쓰지 말라고 적음. AI가 문단을 다시 써 주면 무엇이 문제였는지 배울 수 없고, 원래 없던 사실이 섞이기 쉬움
+- 점검할 항목을 번호로 정해 줌. 그래야 AI의 답을 원칙과 하나씩 맞춰 볼 수 있음
 :::
 
 ::: {#ai-lab}
-AI 실습 창: 위 프롬프트 블록의 실습 창에 넣기 버튼을 누르거나 프롬프트를 직접 써서 보냄. 프롬프트의 빈자리는 보내기 전에 내 내용으로 채움. 한 페이지 안에서는 대화가 이어짐. 그래서 4단계의 점검 프롬프트를 보내면 AI는 2단계에서 보낸 원래 문단과 비교. 넣어도 되는 내용은 위의 AI 신호등 안내를 따름. 수업 코드, 대화가 이어지는 범위, 입력이 가는 곳, AI 사용 기록에 적는 법은 [AI 실습 창 쓰는 법](../ai_rules.qmd#lab-window)에 있음.
+AI 실습 창: 위 프롬프트 블록의 실습 창에 넣기 버튼을 누르거나 프롬프트를 직접 써서 보냄. 프롬프트의 빈자리는 보내기 전에 내 내용으로 채움. 한 페이지 안에서는 대화가 이어짐. 그래서 4단계의 점검 프롬프트를 보내면 AI는 2단계에서 보낸 원래 문단과 비교. 넣어도 되는 내용은 위의 AI 신호등 안내를 따름. 수업 코드, 대화가 이어지는 범위, 입력이 가는 곳, AI 사용 기록에 적는 법은 [AI 실습 창 쓰는 법](../ai_rules.qmd#lab-window)에 있음
 :::
 
 # 3. 검증하고 다듬기 {#verify-and-revise}
 
 AI의 답에서 확인할 것
 
-- 주제문: AI가 고른 주제문이 내가 고른 것과 다르면 원칙 1로 판단. 첫 문장이 방법 설명이라는 이유만으로 주제문이라고 답할 수 있음.
-- 표의 "앞 문장에 나왔는가" 칸: 비슷한 말을 같은 말로 판단하기 쉬움. 예: subtypes가 앞에 나왔다고 the profibrotic cluster도 앞에 나온 말로 보는 경우.
-- 고쳐 쓰지 말라고 해도 고친 문단을 덧붙일 수 있음. 그 문단에서 This was not seen in controls를 MF2 cells were absent from controls처럼 원래 없던 사실로 바꾸기도 함.
+- 주제문: AI가 고른 주제문이 내가 고른 것과 다르면 원칙 1로 판단. 첫 문장이 방법 설명이라는 이유만으로 주제문이라고 답할 수 있음
+- 표의 "앞 문장에 나왔는가" 칸: 비슷한 말을 같은 말로 판단하기 쉬움. 예: subtypes가 앞에 나왔다고 the profibrotic cluster도 앞에 나온 말로 보는 경우
+- 고쳐 쓰지 말라고 해도 고친 문단을 덧붙일 수 있음. 그 문단에서 This was not seen in controls를 MF2 cells were absent from controls처럼 원래 없던 사실로 바꾸기도 함
 
 확인 목록
 
-- [ ] AI가 고른 주제문과 내가 고른 주제문을 비교했고, 다르면 원칙 1로 판단했음.
+- [ ] AI가 고른 주제문과 내가 고른 주제문을 비교했고, 다르면 원칙 1로 판단했음
 - [ ] AI 표의 "앞 문장에 나왔는가" 칸을 문단과 나란히 놓고 한 줄씩 확인했음. (나란히 읽기)
 - [ ] 내가 고친 문단의 수치(8명, 6명, 24%, 7%, P = 0.008)가 원래 문단과 같음. (나란히 읽기)
-- [ ] 원래 문단에 없던 사실이 없음. 뜻이 불분명한 문장은 사실을 지어 채우지 않고, 근거가 없으면 지웠음.
-- [ ] 주장의 세기가 원래와 같음. is expanded를 drives나 causes로 바꾸지 않았음.
+- [ ] 원래 문단에 없던 사실이 없음. 뜻이 불분명한 문장은 사실을 지어 채우지 않고, 근거가 없으면 지웠음
+- [ ] 주장의 세기가 원래와 같음. is expanded를 drives나 causes로 바꾸지 않았음
 
 ::: {.callout-note collapse="true"}
 ## 고친 예 (먼저 직접 고친 뒤에 연다)
@@ -199,29 +199,29 @@ controls (P = 0.008). MF2 cells were also present in spatial transcriptomics dat
 from kidney sections. Thus, MF2 is more common in kidneys with fibrosis.
 ```
 
-- Results 단락이므로 [W7](w07_results.qmd)의 순서(목적, 한 일, 결과, 해석)를 따랐음. 첫 문장의 목적만 읽어도 단락이 무엇을 다루는지 알 수 있음.
-- 세 가지 이름(the profibrotic cluster, these activated stromal cells, MF2)을 MF2 하나로 바꿨음. 셋째 문장부터는 앞 문장의 subtypes와 MF2를 받아 시작.
-- Moreover 두 개를 지웠음. 둘째 Moreover 자리의 관계는 덧붙임이라서 also로 썼음.
-- This was not seen in controls는 무엇을 가리키는지 알 수 없고 근거 수치도 없어서 지웠음. 근거가 있다면 무엇이 보이지 않았는지 명사로 씀.
+- Results 단락이므로 [W7](w07_results.qmd)의 순서(목적, 한 일, 결과, 해석)를 따랐음. 첫 문장의 목적만 읽어도 단락이 무엇을 다루는지 알 수 있음
+- 세 가지 이름(the profibrotic cluster, these activated stromal cells, MF2)을 MF2 하나로 바꿨음. 셋째 문장부터는 앞 문장의 subtypes와 MF2를 받아 시작
+- Moreover 두 개를 지웠음. 둘째 Moreover 자리의 관계는 덧붙임이라서 also로 썼음
+- This was not seen in controls는 무엇을 가리키는지 알 수 없고 근거 수치도 없어서 지웠음. 근거가 있다면 무엇이 보이지 않았는지 명사로 씀
 :::
 
 # 과제 {#assignment}
 
 한 문단 요약
 
-- 분량: 영어 문단 하나(150~200단어)와 점검표.
+- 분량: 영어 문단 하나(150~200단어)와 점검표
 - 형식
-  - 문단: [W1](w01_orientation.qmd) 과제의 다섯 문장 요약(질문, 왜 중요한가, 한 일, 찾은 것, 의미)을 한 문단으로 다시 씀. 첫 문장에는 이 연구의 주장을 씀.
-  - 점검표: 주제문에 밑줄을 그음. 핵심어 목록을 만들고 대상마다 한 이름만 적음. 문장마다 앞 문장에서 받은 말을 괄호로 표시.
-  - 처음 쓴 판과 고친 판을 함께 냄.
-- 트랙별 차이: 트랙 A는 자기 연구로 씀. 트랙 B는 고른 논문의 그림과 Methods만 보고 씀. 찾은 것과 의미는 그림에서 짐작한 것으로 쓰고, 짐작이라고 밝힘.
-- 이 문단은 학기 동안 원고의 줄기를 확인하는 기준으로 씀.
+  - 문단: [W1](w01_orientation.qmd) 과제의 다섯 문장 요약(질문, 왜 중요한가, 한 일, 찾은 것, 의미)을 한 문단으로 다시 씀. 첫 문장에는 이 연구의 주장을 씀
+  - 점검표: 주제문에 밑줄을 그음. 핵심어 목록을 만들고 대상마다 한 이름만 적음. 문장마다 앞 문장에서 받은 말을 괄호로 표시
+  - 처음 쓴 판과 고친 판을 함께 냄
+- 트랙별 차이: 트랙 A는 자기 연구로 씀. 트랙 B는 고른 논문의 그림과 Methods만 보고 씀. 찾은 것과 의미는 그림에서 짐작한 것으로 쓰고, 짐작이라고 밝힘
+- 이 문단은 학기 동안 원고의 줄기를 확인하는 기준으로 씀
 - 평가 기준
-  - 첫 문장만 읽어도 문단의 주장을 알 수 있음.
-  - 문장마다 앞 문장에서 받은 말로 시작하거나, 관계를 맞는 연결어로 드러냄.
-  - 같은 대상을 한 이름으로 부름. This와 It이 가리키는 것이 분명함.
-- 제출: 학교 LMS. 마감은 따로 공지.
-- AI를 썼으면 [AI 사용 기록](../ai_rules.qmd#ai-log)을 함께 냄.
+  - 첫 문장만 읽어도 문단의 주장을 알 수 있음
+  - 문장마다 앞 문장에서 받은 말로 시작하거나, 관계를 맞는 연결어로 드러냄
+  - 같은 대상을 한 이름으로 부름. This와 It이 가리키는 것이 분명함
+- 제출: 학교 LMS. 마감은 따로 공지
+- AI를 썼으면 [AI 사용 기록](../ai_rules.qmd#ai-log)을 함께 냄
 
 # 메모 {#notes}
 
