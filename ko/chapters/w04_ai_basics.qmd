@@ -20,13 +20,18 @@ include-after-body: ../../assets/ai-lab.html
 
 # 1. 원칙 {#principles}
 
-이번 주는 세 부분으로 나눔. 원칙 1~3은 AI 도구가 어떻게 움직이는지 다룸. 원칙 4~5는 AI에게 일을 맡기는 법을 다룸. 원칙 6은 이 수업의 AI 규칙을 사례에 적용함. 용어는 [기초 용어](../glossary.qmd)에 모아 둠.
+이번 주는 세 부분.\
+원칙 1~3: AI 도구가 어떻게 움직이는지\
+원칙 4~5: AI에게 일을 맡기는 법\
+원칙 6: 이 수업의 AI 규칙을 사례에 적용하기
 
-이 순서는 Anthropic의 AI Fluency 과정이 말하는 네 가지 역량과 같음. 맡길 일 정하기(Delegation), 분명하게 전하기(Description), 결과 따지기(Discernment), 책임지고 쓰기(Diligence)임. 과정 링크는 [참고자료](../resources.qmd#ai-courses)에 있음.
+용어는 [기초 용어](../glossary.qmd)에 모아 둠.
+
+이 순서는 Anthropic의 AI Fluency 과정이 말하는 네 가지 역량과 같음: 맡길 일 정하기(Delegation), 분명하게 전하기(Description), 결과 따지기(Discernment), 책임지고 쓰기(Diligence). 과정 링크는 [참고자료](../resources.qmd#ai-courses)에 있음.
 
 ## 1) AI는 그럴듯한 다음 말을 고른다
 
-![언어 모델은 다음에 올 말을 확률로 고른다. 확률은 예시 값이다.](../../assets/img/basics/next_word.svg){fig-alt="지금까지의 글 'Compound X reduced the fibrotic area in' 뒤에 올 후보 네 개와 확률 막대가 있다. UUO kidneys, mice, the obstructed kidney, patients 순이고, patients는 그럴듯하지만 이 연구에는 틀린 말로 표시되어 있다."}
+![언어 모델은 다음에 올 말을 확률로 고름. 확률은 예시 값임.](../../assets/img/basics/next_word.svg){fig-alt="지금까지의 글 'Compound X reduced the fibrotic area in' 뒤에 올 후보 네 개와 확률 막대가 있다. UUO kidneys, mice, the obstructed kidney, patients 순이고, patients는 그럴듯하지만 이 연구에는 틀린 말로 표시되어 있다."}
 
 - 대규모 언어 모델(LLM)은 많은 글을 학습해서, 앞의 글 다음에 올 말을 이어 씀. 답할 때 사실을 찾아보지 않음.
 - 그래서 틀린 내용도 자연스러운 문장으로 나옴. 없는 참고문헌이 대표적임([W9](w09_literature.qmd)).
@@ -41,7 +46,7 @@ include-after-body: ../../assets/ai-lab.html
 
 ## 2) 도구마다 AI에 들어가는 범위가 다르다
 
-![도구마다 AI에 들어가는 범위가 다르다.](../../assets/img/basics/tool_scope.svg){fig-alt="Chat은 붙여 넣은 글과 올린 파일, Cowork와 Code는 열어 준 폴더의 파일 전부, 커넥터와 플러그인은 연결한 서비스 안의 파일이 AI 회사 서버로 간다."}
+![도구마다 AI에 들어가는 범위가 다름.](../../assets/img/basics/tool_scope.svg){fig-alt="Chat은 붙여 넣은 글과 올린 파일, Cowork와 Code는 열어 준 폴더의 파일 전부, 커넥터와 플러그인은 연결한 서비스 안의 파일이 AI 회사 서버로 간다."}
 
 | 방식 | 예 | AI에 들어가는 것 |
 |---|---|---|
@@ -54,7 +59,7 @@ include-after-body: ../../assets/ai-lab.html
 
 ## 3) 내 입력은 회사 서버로 간다
 
-![AI에 입력한 내용은 회사 서버로 가서 답이 된다. 설정과 서비스에 따라 학습, 피드백, 사람 검토에 쓰일 수 있다.](../../assets/img/basics/input_path.svg){fig-alt="왼쪽 내 컴퓨터에서 가운데 AI 회사 서버로 입력이 가고 답이 돌아온다. 서버에서 오른쪽의 모델 학습, 피드백, 사람 검토와 보관으로 점선이 이어진다."}
+![AI에 입력한 내용은 회사 서버로 가서 답이 됨. 설정과 서비스에 따라 학습, 피드백, 사람 검토에 쓰일 수 있음.](../../assets/img/basics/input_path.svg){fig-alt="왼쪽 내 컴퓨터에서 가운데 AI 회사 서버로 입력이 가고 답이 돌아온다. 서버에서 오른쪽의 모델 학습, 피드백, 사람 검토와 보관으로 점선이 이어진다."}
 
 - AI 채팅은 클라우드 서비스임. 입력한 내용은 내 컴퓨터를 떠나 회사 서버에서 처리됨.
 - 개인 계정에서는 입력이 모델 학습에 쓰일 수 있음. 입력이 학습에 쓰이지 않게 먼저 설정함([서비스별 설정 위치](../glossary.qmd#training-settings)).
@@ -118,7 +123,7 @@ Return a table with three columns: the original phrase, the problem, and a minim
 
 ### 넣기 전에 신호등 칸부터 정한다
 
-![AI 신호등. 아래로 갈수록 넣기 전에 따질 것이 많아지고, 맨 아래 칸은 넣지 않는다.](../../assets/img/w04/traffic_light.svg){fig-alt="세로 신호등 모양. 위에서부터 자유롭게, 꼭 검증, 조건부 (트랙 A), 조건부 (받은 리뷰), 넣지 않기 다섯 칸과 각 칸에 해당하는 예가 있다."}
+![AI 신호등. 아래로 갈수록 넣기 전에 따질 것이 많아지고, 맨 아래 칸은 넣지 않음.](../../assets/img/w04/traffic_light.svg){fig-alt="세로 신호등 모양. 위에서부터 자유롭게, 꼭 검증, 조건부 (트랙 A), 조건부 (받은 리뷰), 넣지 않기 다섯 칸과 각 칸에 해당하는 예가 있다."}
 
 - 칸은 넣으려는 내용과 그 내용의 주인이 정함. 기준은 [신호등 표](../ai_rules.qmd#traffic-light)를 따름. 애매하면 넣기 전에 담당교수에게 물음.
 - 수업 중 연습(10분): 아래 사례를 칸에 나눈 뒤 이유를 말하게 함. 강사용 답을 함께 적어 둠.
@@ -265,13 +270,13 @@ AI가 자주 틀리는 지점
 
 확인 목록
 
-- [ ] 참고문헌마다 DOI를 직접 열었다. (원문 확인)
-- [ ] 열린 논문의 제목, 저자, 연도가 AI 답과 같다. (원문 확인)
-- [ ] AI가 그 논문을 근거로 말한 내용이 실제로 그 논문에 있다. 어느 그림, 표, 문장인지 적었다. (원문 확인)
-- [ ] 수치와 accession number를 원 논문이나 데이터베이스(예: GEO)에서 찾았다. (원문 확인)
-- [ ] 개념 설명과 방법 추천은 교재나 리뷰 논문 한 편과 맞춰 봤다. (교차 확인)
-- [ ] 확인하지 못한 주장은 확인 못 함으로 남기고 원고에 쓰지 않는다.
-- [ ] AI 사용 기록에 맡긴 일, 받아들인 것, 버린 것과 이유를 적었다.
+- [ ] 참고문헌마다 DOI를 직접 열었음. (원문 확인)
+- [ ] 열린 논문의 제목, 저자, 연도가 AI 답과 같음. (원문 확인)
+- [ ] AI가 그 논문을 근거로 말한 내용이 실제로 그 논문에 있음. 어느 그림, 표, 문장인지 적었음. (원문 확인)
+- [ ] 수치와 accession number를 원 논문이나 데이터베이스(예: GEO)에서 찾았음. (원문 확인)
+- [ ] 개념 설명과 방법 추천은 교재나 리뷰 논문 한 편과 맞춰 봤음. (교차 확인)
+- [ ] 확인하지 못한 주장은 확인 못 함으로 남기고 원고에 쓰지 않음.
+- [ ] AI 사용 기록에 맡긴 일, 받아들인 것, 버린 것과 이유를 적었음.
 
 # 과제 {#assignment}
 
