@@ -55,6 +55,8 @@ Line 42: "Compound X markedly reduced fibrosis" gives no number. Please add the 
 
 - A Results sentence states what was measured. Mechanisms and meaning belong in the Discussion.
 
+![The situation behind the example (fictional)](../assets/img/w08/ex_result_vs_interpretation.en.svg){fig-alt="Two groups compared, compound X and vehicle → qPCR (Figure 3A): Col1a1 mRNA 52% lower than with vehicle → For the Results: what was measured: Col1a1 mRNA fell by 52%; Not for the Results: mechanism: it blocks TGF-β signaling"}
+
 ```{.text .before}
 Compound X reduced Col1a1 mRNA by 52% (Figure 3A), indicating that it blocks TGF-β signaling.
 ```

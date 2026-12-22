@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="63mm" viewBox="0 0 240 63" role="img" aria-labelledby="fig-title" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<title id="fig-title">사람 신장 생검: 섬유화 환자의 생검에서 MF2 아형의 비율이 더 큼</title>
+<rect width="240" height="63" fill="#FFFFFF"/>
+<defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="1.59" markerHeight="1.59" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6B7280"/></marker></defs>
+<g id="한-일">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">한 일</tspan></text>
+</g>
+<g id="본-것">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="62.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">본 것</tspan></text>
+</g>
+<g id="말할-수-있는-것">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="172.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">말할 수 있는 것</tspan></text>
+</g>
+<g id="사람-신장-생검">
+<rect x="4.00" y="13.00" width="48.00" height="30.00" rx="0.80" fill="#DADADC"/>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="28.00" y="21.54" font-size="3.881" fill="#262B33" font-weight="700">사람 신장 생검</tspan><tspan x="28.00" y="27.52" font-size="3.704" fill="#262B33">공개 단일세포 RNA</tspan><tspan x="28.00" y="32.34" font-size="3.704" fill="#262B33">시퀀싱 데이터를 다시</tspan><tspan x="28.00" y="37.15" font-size="3.704" fill="#262B33">분석</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="16.50" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="섬유아세포-아형의-비율">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="26.30" font-size="3.704" fill="#262B33" font-weight="700">섬유아세포 아형의 비율</tspan><tspan x="65.00" y="32.22" font-size="3.704" fill="#6B7280">샘플별로 비교</tspan></text>
+</g>
+<g id="알아낸-것">
+<rect x="172.00" y="14.50" width="64.00" height="27.00" rx="0.80" fill="#2F343B"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="173.80" y="23.89" font-size="3.704" fill="#FFFFFF" font-weight="700">알아낸 것</tspan><tspan x="173.80" y="29.82" font-size="3.704" fill="#FFFFFF">섬유화 환자의 생검에서 MF2</tspan><tspan x="173.80" y="34.63" font-size="3.704" fill="#FFFFFF">아형의 비율이 더 큼</tspan></text>
+</g>
+<g id="가상의-예시-Before는-한-일-After는-알아낸-것을-씀">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="51.14" font-size="3.352" fill="#6B7280">가상의 예시. Before는 한 일, After는 알아낸 것을 씀</tspan></text>
+</g>
+<g id="작은-그림은-모양만-보여-주는-모식도임-옅은-색은-대조군-짙은-색은-섬유">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="57.14" font-size="3.352" fill="#6B7280">작은 그림은 모양만 보여 주는 모식도임. 옅은 색은 대조군, 짙은 색은 섬유화 환자(세포 그림에서는 MF2)</tspan></text>
+</g>
+<polyline points="52.00,28.00 62.00,28.00" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,28.00 172.00,28.00" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<line x1="130.50" y1="36.50" x2="159.00" y2="36.50" stroke="#C9CCD1" stroke-width="0.3"/><line x1="134.59" y1="32.76" x2="141.79" y2="32.76" stroke="#A6A9AD" stroke-width="0.5"/><circle cx="135.69" cy="32.89" r="0.8" fill="#A6A9AD"/><circle cx="136.69" cy="34.53" r="0.8" fill="#A6A9AD"/><circle cx="137.69" cy="35.42" r="0.8" fill="#A6A9AD"/><circle cx="138.69" cy="31.54" r="0.8" fill="#A6A9AD"/><circle cx="139.69" cy="34.30" r="0.8" fill="#A6A9AD"/><circle cx="140.69" cy="33.94" r="0.8" fill="#A6A9AD"/><line x1="147.71" y1="24.26" x2="154.91" y2="24.26" stroke="#2F343B" stroke-width="0.5"/><circle cx="148.68" cy="25.19" r="0.8" fill="#2F343B"/><circle cx="149.43" cy="22.01" r="0.8" fill="#2F343B"/><circle cx="150.18" cy="21.53" r="0.8" fill="#2F343B"/><circle cx="150.93" cy="23.59" r="0.8" fill="#2F343B"/><circle cx="151.68" cy="25.68" r="0.8" fill="#2F343B"/><circle cx="152.43" cy="22.83" r="0.8" fill="#2F343B"/><circle cx="153.18" cy="24.27" r="0.8" fill="#2F343B"/><circle cx="153.93" cy="23.20" r="0.8" fill="#2F343B"/></svg>

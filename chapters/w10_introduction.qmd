@@ -80,6 +80,8 @@ Studies in cultured cells and in mouse models show that TGF-β/Smad3 signaling d
 - Write "No study has" only when your [W9](w09_literature.qmd) search log shows it. Otherwise, write "few studies have" with reference numbers, or write "to our knowledge" and keep the search log.
 - Make the gap a size that this study can answer. Four kinds of gap are common. No data exist at this resolution. Earlier designs have confounders. Existing methods cannot distinguish X. Results disagree.
 
+![The situation behind the example (fictional)](../assets/img/w10/ex_gap.en.svg){fig-alt="Compound X, the literature so far → Known [6]: it lowers Smad3 phosphorylation in cultured fibroblasts; Not reported: whether it reduces kidney fibrosis in vivo → Gap: a gap of the size this study can answer; Too wide: no study has investigated anti-fibrotic drugs in the kidney"}
+
 ```{.text .before}
 However, no study has investigated anti-fibrotic drugs in the kidney.
 ```

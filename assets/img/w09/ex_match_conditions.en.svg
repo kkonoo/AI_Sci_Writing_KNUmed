@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="86mm" viewBox="0 0 240 86" role="img" aria-labelledby="fig-title" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<title id="fig-title">The paper to cite [7]: it lowered it in cultured hepatic stellate cells</title>
+<rect width="240" height="86" fill="#FFFFFF"/>
+<defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="1.59" markerHeight="1.59" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6B7280"/></marker></defs>
+<g id="The-paper">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">The paper</tspan></text>
+</g>
+<g id="Its-result">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="62.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">Its result</tspan></text>
+</g>
+<g id="Your-sentence">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="172.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">Your sentence</tspan></text>
+</g>
+<g id="The-paper-to-cite-7-">
+<rect x="4.00" y="27.50" width="48.00" height="30.00" rx="0.80" fill="#DADADC"/>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="28.00" y="35.93" font-size="3.881" fill="#262B33" font-weight="700">The paper to cite</tspan><tspan x="28.00" y="40.97" font-size="3.881" fill="#262B33" font-weight="700">[7]</tspan><tspan x="28.00" y="46.95" font-size="3.704" fill="#262B33">cultured hepatic</tspan><tspan x="28.00" y="51.77" font-size="3.704" fill="#262B33">stellate cells</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="31.00" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="What-7-showed">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="38.39" font-size="3.704" fill="#262B33" font-weight="700">What [7] showed</tspan><tspan x="65.00" y="44.32" font-size="3.704" fill="#6B7280">compound X lowered Smad3 phosphorylation</tspan><tspan x="65.00" y="49.13" font-size="3.704" fill="#6B7280">in cultured hepatic stellate cells</tspan></text>
+</g>
+<g id="A-claim-7-supports">
+<rect x="172.00" y="13.00" width="64.00" height="27.00" rx="0.80" fill="#2F343B"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="173.80" y="22.39" font-size="3.704" fill="#FFFFFF" font-weight="700">A claim [7] supports</tspan><tspan x="173.80" y="28.32" font-size="3.704" fill="#FFFFFF">it lowered it in cultured</tspan><tspan x="173.80" y="33.13" font-size="3.704" fill="#FFFFFF">hepatic stellate cells</tspan></text>
+</g>
+<g id="A-claim-7-does-not-support">
+<rect x="181.00" y="45.00" width="55.00" height="27.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="182.80" y="51.98" font-size="3.704" fill="#262B33" font-weight="700">A claim [7] does not</tspan><tspan x="182.80" y="56.80" font-size="3.704" fill="#262B33" font-weight="700">support</tspan><tspan x="182.80" y="62.72" font-size="3.704" fill="#6B7280">it inhibits it in</tspan><tspan x="182.80" y="67.54" font-size="3.704" fill="#6B7280">kidney fibroblasts</tspan></text>
+</g>
+<g id="Fictional-example-Cite-a-paper-for-a-cla">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="80.14" font-size="3.352" fill="#6B7280">Fictional example. Cite a paper for a claim only when the cells and tissue match.</tspan></text>
+</g>
+<polyline points="52.00,42.50 62.00,42.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,42.50 167.00,42.50 167.00,26.50 172.00,26.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<g transform="translate(172.00,55.00) scale(0.2917)" fill="none" stroke="#E5484D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M4.929 4.929 19.07 19.071" /></g></svg>

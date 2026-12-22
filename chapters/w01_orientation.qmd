@@ -50,6 +50,8 @@ By the end of this week, you will be able to do the following.
 - A conclusion sentence states what you found, not what you did. [W5](w05_figure_storyboard.qmd) covers how to write one.
 - The examples are fictional. They come from a study that gave a fictional drug, compound X, to mice with unilateral ureteral obstruction (UUO).
 
+![The situation behind the example (fictional)](../assets/img/w01/ex_conclusion_wet.en.svg){fig-alt="Mice with UUO, given compound X → Masson's trichrome staining: fibrotic area quantified → What was found: compound X reduced the fibrotic area in UUO kidneys"}
+
 ```{.text .before}
 Figure 2 shows Masson's trichrome staining and quantification of the fibrotic area.
 ```
@@ -59,6 +61,8 @@ Compound X reduced the fibrotic area in UUO kidneys.
 ```
 
 - The dry-lab example is also fictional. It comes from a study that reanalyzed public single-cell RNA sequencing data from human kidney biopsies.
+
+![The situation behind the example (fictional)](../assets/img/w01/ex_conclusion_dry.en.svg){fig-alt="Human kidney biopsies, public single-cell RNA sequencing data, reanalyzed → Proportions of fibroblast subtypes: compared across samples → What was found: MF2 made up a larger share of fibroblasts in patients with fibrosis"}
 
 ```{.text .before}
 Figure 3 presents the proportions of fibroblast subtypes across samples.

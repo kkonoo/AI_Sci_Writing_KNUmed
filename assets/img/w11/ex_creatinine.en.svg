@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="63mm" viewBox="0 0 240 63" role="img" aria-labelledby="fig-title" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<title id="fig-title">The UUO model: it can stay normal even when the obstructed kidney is injured</title>
+<rect width="240" height="63" fill="#FFFFFF"/>
+<defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="1.59" markerHeight="1.59" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6B7280"/></marker></defs>
+<g id="Model">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">Model</tspan></text>
+</g>
+<g id="Measurement">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="62.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">Measurement</tspan></text>
+</g>
+<g id="Why-it-differs-from-8-">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="172.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">Why it differs from [8]</tspan></text>
+</g>
+<g id="The-UUO-model">
+<rect x="4.00" y="13.00" width="48.00" height="30.00" rx="0.80" fill="#DADADC"/>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="28.00" y="19.13" font-size="3.881" fill="#262B33" font-weight="700">The UUO model</tspan><tspan x="28.00" y="25.11" font-size="3.704" fill="#262B33">one kidney is</tspan><tspan x="28.00" y="29.93" font-size="3.704" fill="#262B33">obstructed, the</tspan><tspan x="28.00" y="34.75" font-size="3.704" fill="#262B33">contralateral</tspan><tspan x="28.00" y="39.56" font-size="3.704" fill="#262B33">kidney is intact</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="16.50" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="Serum-creatinine">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="23.89" font-size="3.704" fill="#262B33" font-weight="700">Serum creatinine</tspan><tspan x="65.00" y="29.82" font-size="3.704" fill="#6B7280">reflects both kidneys; no</tspan><tspan x="65.00" y="34.63" font-size="3.704" fill="#6B7280">change in this study</tspan></text>
+</g>
+<g id="Why-the-results-differ">
+<rect x="172.00" y="14.50" width="64.00" height="27.00" rx="0.80" fill="#2F343B"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="173.80" y="21.48" font-size="3.704" fill="#FFFFFF" font-weight="700">Why the results differ</tspan><tspan x="173.80" y="27.41" font-size="3.704" fill="#FFFFFF">it can stay normal even</tspan><tspan x="173.80" y="32.22" font-size="3.704" fill="#FFFFFF">when the obstructed kidney</tspan><tspan x="173.80" y="37.04" font-size="3.704" fill="#FFFFFF">is injured</tspan></text>
+</g>
+<g id="Fictional-example-When-your-result-diffe">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="51.14" font-size="3.352" fill="#6B7280">Fictional example. When your result differs from earlier work, give the most likely reason.</tspan></text>
+</g>
+<g id="The-small-pictures-are-schematic-Light-i">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="57.14" font-size="3.352" fill="#6B7280">The small pictures are schematic. Light is vehicle, dark is compound X.</tspan></text>
+</g>
+<polyline points="52.00,28.00 62.00,28.00" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,28.00 172.00,28.00" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<line x1="130.50" y1="36.50" x2="159.00" y2="36.50" stroke="#C9CCD1" stroke-width="0.3"/><line x1="134.59" y1="27.15" x2="141.79" y2="27.15" stroke="#A6A9AD" stroke-width="0.5"/><circle cx="135.69" cy="25.76" r="0.8" fill="#A6A9AD"/><circle cx="136.69" cy="28.22" r="0.8" fill="#A6A9AD"/><circle cx="137.69" cy="28.21" r="0.8" fill="#A6A9AD"/><circle cx="138.69" cy="29.17" r="0.8" fill="#A6A9AD"/><circle cx="139.69" cy="25.33" r="0.8" fill="#A6A9AD"/><circle cx="140.69" cy="25.59" r="0.8" fill="#A6A9AD"/><line x1="147.71" y1="27.15" x2="154.91" y2="27.15" stroke="#2F343B" stroke-width="0.5"/><circle cx="148.81" cy="25.11" r="0.8" fill="#2F343B"/><circle cx="149.81" cy="25.56" r="0.8" fill="#2F343B"/><circle cx="150.81" cy="28.50" r="0.8" fill="#2F343B"/><circle cx="151.81" cy="25.01" r="0.8" fill="#2F343B"/><circle cx="152.81" cy="27.33" r="0.8" fill="#2F343B"/><circle cx="153.81" cy="25.50" r="0.8" fill="#2F343B"/></svg>

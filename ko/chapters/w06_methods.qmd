@@ -32,6 +32,8 @@ include-after-body: ../../assets/ai-lab.html
 
 예문:
 
+![wet lab 예시 연구의 설계 (가상의 예시). 그림 네 개가 측정 네 가지에 하나씩 대응함](../../assets/img/w05/design_wet.svg){fig-alt="왼쪽부터 동물과 군(수컷 C57BL/6J 8주령, sham, UUO + vehicle, UUO + compound X 각 n = 6), 처치(day 0 수술, day 0–6 compound X 10 mg/kg 또는 vehicle 경구 투여), 수확(day 7 신장 채취), 측정(Fig. 1 체중과 혈청 크레아티닌, Fig. 2 Masson's trichrome, Fig. 3 qPCR, Fig. 4 웨스턴 블롯)."}
+
 ```{.text .before}
 Mice underwent UUO and were treated with compound X. Kidneys were harvested and analyzed.
 ```

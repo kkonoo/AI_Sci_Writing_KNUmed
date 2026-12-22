@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="63mm" viewBox="0 0 240 63" role="img" aria-labelledby="fig-title" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<title id="fig-title">Human kidney biopsies: MF2 made up a larger share of fibroblasts in patients with fibrosis</title>
+<rect width="240" height="63" fill="#FFFFFF"/>
+<defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="1.59" markerHeight="1.59" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6B7280"/></marker></defs>
+<g id="What-was-done">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What was done</tspan></text>
+</g>
+<g id="What-was-seen">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="62.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What was seen</tspan></text>
+</g>
+<g id="What-you-can-say">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="172.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What you can say</tspan></text>
+</g>
+<g id="Human-kidney-biopsies">
+<rect x="4.00" y="13.00" width="48.00" height="30.00" rx="0.80" fill="#DADADC"/>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="28.00" y="19.02" font-size="3.881" fill="#262B33" font-weight="700">Human kidney</tspan><tspan x="28.00" y="24.06" font-size="3.881" fill="#262B33" font-weight="700">biopsies</tspan><tspan x="28.00" y="30.04" font-size="3.704" fill="#262B33">public single-cell</tspan><tspan x="28.00" y="34.86" font-size="3.704" fill="#262B33">RNA sequencing</tspan><tspan x="28.00" y="39.68" font-size="3.704" fill="#262B33">data, reanalyzed</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="16.50" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="Proportions-of-fibroblast-subtypes">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="23.89" font-size="3.704" fill="#262B33" font-weight="700">Proportions of fibroblast</tspan><tspan x="65.00" y="28.70" font-size="3.704" fill="#262B33" font-weight="700">subtypes</tspan><tspan x="65.00" y="34.63" font-size="3.704" fill="#6B7280">compared across samples</tspan></text>
+</g>
+<g id="What-was-found">
+<rect x="172.00" y="14.50" width="64.00" height="27.00" rx="0.80" fill="#2F343B"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="173.80" y="21.48" font-size="3.704" fill="#FFFFFF" font-weight="700">What was found</tspan><tspan x="173.80" y="27.41" font-size="3.704" fill="#FFFFFF">MF2 made up a larger share</tspan><tspan x="173.80" y="32.22" font-size="3.704" fill="#FFFFFF">of fibroblasts in patients</tspan><tspan x="173.80" y="37.04" font-size="3.704" fill="#FFFFFF">with fibrosis</tspan></text>
+</g>
+<g id="Fictional-example-Before-states-what-was">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="51.14" font-size="3.352" fill="#6B7280">Fictional example. Before states what was done. After states what was found.</tspan></text>
+</g>
+<g id="The-small-pictures-are-schematic-Light-i">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="57.14" font-size="3.352" fill="#6B7280">The small pictures are schematic. Light is controls, dark is patients with fibrosis (MF2 in the cell pictures).</tspan></text>
+</g>
+<polyline points="52.00,28.00 62.00,28.00" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,28.00 172.00,28.00" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<line x1="130.50" y1="36.50" x2="159.00" y2="36.50" stroke="#C9CCD1" stroke-width="0.3"/><line x1="134.59" y1="32.76" x2="141.79" y2="32.76" stroke="#A6A9AD" stroke-width="0.5"/><circle cx="135.69" cy="32.89" r="0.8" fill="#A6A9AD"/><circle cx="136.69" cy="34.53" r="0.8" fill="#A6A9AD"/><circle cx="137.69" cy="35.42" r="0.8" fill="#A6A9AD"/><circle cx="138.69" cy="31.54" r="0.8" fill="#A6A9AD"/><circle cx="139.69" cy="34.30" r="0.8" fill="#A6A9AD"/><circle cx="140.69" cy="33.94" r="0.8" fill="#A6A9AD"/><line x1="147.71" y1="24.26" x2="154.91" y2="24.26" stroke="#2F343B" stroke-width="0.5"/><circle cx="148.68" cy="25.19" r="0.8" fill="#2F343B"/><circle cx="149.43" cy="22.01" r="0.8" fill="#2F343B"/><circle cx="150.18" cy="21.53" r="0.8" fill="#2F343B"/><circle cx="150.93" cy="23.59" r="0.8" fill="#2F343B"/><circle cx="151.68" cy="25.68" r="0.8" fill="#2F343B"/><circle cx="152.43" cy="22.83" r="0.8" fill="#2F343B"/><circle cx="153.18" cy="24.27" r="0.8" fill="#2F343B"/><circle cx="153.93" cy="23.20" r="0.8" fill="#2F343B"/></svg>

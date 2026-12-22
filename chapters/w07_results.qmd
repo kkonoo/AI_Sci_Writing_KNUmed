@@ -54,6 +54,8 @@ Thus, compound X reduced interstitial fibrosis in the obstructed kidney.
 
 Examples:
 
+![The situation behind the example (fictional)](../assets/img/w07/ex_model_scope.en.svg){fig-alt="Mice with UUO, given compound X, n = 6 per group → Fibrotic area (Fig. 2b): lowered from 18.2% to 9.6% (P = 0.0004) → Interpretation: compound X limits fibrosis in the UUO model; Too wide: it is a promising therapy for chronic kidney disease"}
+
 ```{.text .before}
 Compound X reduced fibrosis, indicating that it is a promising therapy for chronic kidney disease.
 ```
@@ -71,6 +73,8 @@ Compound X lowered the fibrotic area from 18.2% to 9.6% (n = 6 mice per group; P
 
 Examples:
 
+![The situation behind the example (fictional)](../assets/img/w07/ex_no_difference.en.svg){fig-alt="Two groups compared, UUO + vehicle and UUO + compound X → Body weight (Fig. 1b): no difference (P = 0.41); Serum creatinine (Fig. 1c): no difference (P = 0.57) → What you can write: the two groups did not differ; What you cannot write: kidney function improved significantly"}
+
 ```{.text .before}
 Compound X significantly improved kidney function.
 ```
@@ -78,6 +82,8 @@ Compound X significantly improved kidney function.
 ```{.text .after}
 Body weight and serum creatinine did not differ between UUO + vehicle and UUO + compound X mice (P = 0.41 and P = 0.57; Fig. 1b, c).
 ```
+
+![Counting cells as n makes the P value very small. Tested at the patient level, the same data show no clear difference. Fictional example values.](../assets/img/w05/graph_cells_as_n.en.svg){fig-alt="Both graphs show violins of the Acta2 distribution across cells in controls and patients with fibrosis. On the left, the test uses 3,207 cells and gives P < 1e-28. On the right, each patient's mean is a point, and the test of 6 versus 8 patients gives P = 0.23."}
 
 ```{.text .before}
 MF2 cells were significantly increased in fibrotic kidneys (P < 10^-50).
@@ -96,6 +102,8 @@ The proportion of MF2 cells among fibroblasts was higher in biopsies with fibros
 - For observational data (comparisons between patients, proportions of single-cell subtypes), write was higher in or was associated with. Do not write drives or causes.
 
 Examples:
+
+![The situation behind the example (fictional)](../assets/img/w07/ex_accompanied.en.svg){fig-alt="Mice with UUO, given compound X → Fibrosis: reduced; Smad3 (Fig. 4b): lower ratio of phosphorylated to total Smad3 → What was shown: the two changes occurred together; What was not shown: fibrosis fell because Smad3 signaling was inhibited"}
 
 ```{.text .before}
 Compound X attenuated fibrosis by inhibiting TGF-β/Smad3 signaling (Fig. 4).

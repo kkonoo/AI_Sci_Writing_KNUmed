@@ -44,6 +44,8 @@ Compound X reduced kidney fibrosis after UUO in mice. The fibrotic area fell fro
 - Take the papers to compare with from your [W9](w09_literature.qmd) table. If your results differ, give the most likely reason. Common reasons are the model, dose, timing of treatment, observation period, cohort and measurement technique.
 - Write what the data showed and what you inferred in separate sentences.
 
+![The situation behind the example (fictional)](../assets/img/w11/ex_creatinine.en.svg){fig-alt="The UUO model, one kidney is obstructed, the contralateral kidney is intact → Serum creatinine: reflects both kidneys; no change in this study → Why the results differ: it can stay normal even when the obstructed kidney is injured"}
+
 ```{.text .before}
 Our findings are consistent with previous studies [7–12].
 ```
@@ -71,6 +73,8 @@ Mice lacking Smad3 also develop less fibrosis after UUO [7], and our results wit
 - For each main result, look for other explanations. Common ones are a systemic effect of the treatment, a confounder, bias in measurement, and cause and effect in the reverse order.
 - Put each explanation into one of three groups. If your data rule it out, give those data with the figure number. If you cannot rule it out, leave it open as a possibility, and also write it as a limitation (principle 5). Do not write explanations that do not apply to this design.
 
+![The situation behind the example (fictional)](../assets/img/w11/ex_alternatives.en.svg){fig-alt="Result, compound X reduced fibrosis → Alternative 1: the mice were ill: body weight did not differ (Fig. 1b); Alternative 2: less tubular injury: early tubular injury was not measured → Ruled out: give the data with the figure number; Left open: keep it as a possibility and list it as a limitation"}
+
 ```{.text .before}
 Compound X reduced fibrosis by directly inhibiting fibroblast activation.
 ```
@@ -85,6 +89,8 @@ Compound X could have reduced fibrosis indirectly by making the mice ill. Howeve
 ## 5) Write only the limitations that apply to this study, with their effect on the conclusion
 
 - For each limitation, write three things: what the limitation is, which part of the conclusion it weakens, and how you reduced it or how it could be reduced.
+
+![The situation behind the example (fictional)](../assets/img/w11/ex_timing.en.svg){fig-alt="Compound X dosing, started on the day of surgery → What this design shows: it limits the development of fibrosis → Next step: starting 3 days after UUO would test reversal; What it does not show: it reverses established fibrosis"}
 
 ```{.text .before}
 This study has several limitations. First, the sample size was small. Second, only one model was used. Further studies are needed.

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="86mm" viewBox="0 0 240 86" role="img" aria-labelledby="fig-title" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<title id="fig-title">compound X 투여: UUO 3일 뒤부터 주면 되돌리는지 시험할 수 있음</title>
+<rect width="240" height="86" fill="#FFFFFF"/>
+<defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="1.59" markerHeight="1.59" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6B7280"/></marker></defs>
+<g id="설계">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">설계</tspan></text>
+</g>
+<g id="결론">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="62.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">결론</tspan></text>
+</g>
+<g id="한계와-다음-단계">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="172.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">한계와 다음 단계</tspan></text>
+</g>
+<g id="compound-X-투여">
+<rect x="4.00" y="27.50" width="48.00" height="30.00" rx="0.80" fill="#DADADC"/>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="28.00" y="40.86" font-size="3.881" fill="#262B33" font-weight="700">compound X 투여</tspan><tspan x="28.00" y="46.84" font-size="3.704" fill="#262B33">수술 당일부터 시작</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="31.00" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="이-설계가-보여-주는-것">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="40.80" font-size="3.704" fill="#262B33" font-weight="700">이 설계가 보여 주는 것</tspan><tspan x="65.00" y="46.72" font-size="3.704" fill="#6B7280">섬유화가 생기는 것을 제한함</tspan></text>
+</g>
+<g id="다음-단계">
+<rect x="172.00" y="13.00" width="64.00" height="27.00" rx="0.80" fill="#2F343B"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="173.80" y="22.39" font-size="3.704" fill="#FFFFFF" font-weight="700">다음 단계</tspan><tspan x="173.80" y="28.32" font-size="3.704" fill="#FFFFFF">UUO 3일 뒤부터 주면 되돌리는지</tspan><tspan x="173.80" y="33.13" font-size="3.704" fill="#FFFFFF">시험할 수 있음</tspan></text>
+</g>
+<g id="보여-주지-않는-것">
+<rect x="181.00" y="45.00" width="55.00" height="27.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="182.80" y="56.80" font-size="3.704" fill="#262B33" font-weight="700">보여 주지 않는 것</tspan><tspan x="182.80" y="62.72" font-size="3.704" fill="#6B7280">이미 생긴 섬유화를 되돌림</tspan></text>
+</g>
+<g id="가상의-예시-한계는-이-설계에서-실제로-생기는-것만-씀">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="80.14" font-size="3.352" fill="#6B7280">가상의 예시. 한계는 이 설계에서 실제로 생기는 것만 씀</tspan></text>
+</g>
+<polyline points="52.00,42.50 62.00,42.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,42.50 167.00,42.50 167.00,26.50 172.00,26.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<g transform="translate(172.00,55.00) scale(0.2917)" fill="none" stroke="#E5484D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M4.929 4.929 19.07 19.071" /></g></svg>

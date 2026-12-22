@@ -37,6 +37,8 @@ include-after-body: ../../assets/ai-lab.html
 
 예문 (wet lab, 가상의 예시):
 
+![예문의 상황 (가상의 예시)](../../assets/img/w03/ex_claim_first.svg){fig-alt="UUO 마우스, compound X 투여 → Masson's trichrome 염색: 섬유화 면적 감소 (조직 수준); qPCR: Col1a1, Acta2 발현 감소 (유전자 발현 수준) → 주장 하나: compound X가 두 수준에서 섬유화를 줄임"}
+
 ```{.text .before}
 We measured the fibrotic area with Masson's trichrome staining. We also measured Col1a1 and Acta2 expression by qPCR. Compound X lowered both. Therefore, compound X reduced fibrosis at both the tissue level and the gene expression level.
 ```
@@ -53,6 +55,8 @@ Compound X reduced fibrosis at both the tissue level and the gene expression lev
 - 규칙: 문장 첫머리에는 앞 문장에 이미 나온 말을 둠. 이 문장이 새로 알려 주는 것은 문장 끝에 둠. 그러면 앞 문장의 끝이 다음 문장의 첫머리로 이어짐
 
 예문 (dry lab, 가상의 예시):
+
+![예문의 상황 (가상의 예시)](../../assets/img/w03/ex_new_info_last.svg){fig-alt="섬유아세포, 네 아형으로 나눔 → 그중 한 아형, MF2: 섬유아세포 중 비율(중앙값): 섬유화 환자 24%, 대조군 7% (P = 0.008) → 새 정보: MF2는 섬유화 환자에서 더 흔함"}
 
 ```{.text .before}
 We divided fibroblasts into four subtypes. A median of 24% of fibroblasts in patients with fibrosis, compared with 7% in controls, belonged to one subtype, MF2 (P = 0.008).
@@ -82,6 +86,8 @@ We divided fibroblasts into four subtypes. One of these subtypes, MF2, was more 
 
 예문 (wet lab, 가상의 예시):
 
+![예문의 상황 (가상의 예시)](../../assets/img/w03/ex_connectives.svg){fig-alt="UUO 마우스, compound X 투여 → 섬유화 면적: 낮아짐; Smad3 인산화: 낮아짐; 체중: 군 사이에 차이 없음 → 바뀐 것 둘: 덧붙임: also; 바뀌지 않은 것: 대조: In contrast"}
+
 ```{.text .before}
 Compound X lowered the fibrotic area. Moreover, body weight did not differ between the groups. Moreover, compound X lowered Smad3 phosphorylation.
 ```
@@ -101,6 +107,8 @@ Compound X lowered the fibrotic area. It also lowered Smad3 phosphorylation. In 
 
 예문 (dry lab, 가상의 예시):
 
+![예문의 상황 (가상의 예시)](../../assets/img/w03/ex_parallel.svg){fig-alt="MF2의 정체, 두 가지로 확인 → 표지 유전자: MF2 세포가 알려진 근섬유아세포 표지 유전자를 발현; 공간 전사체: 신장 절편 데이터에 MF2 세포가 있음 → 같은 형식 두 문장: First, MF2 cells … Second, MF2 cells …"}
+
 ```{.text .before}
 We confirmed the identity of MF2 in two ways. Its marker genes were checked. Also, spatial transcriptomics data of kidney sections showed MF2.
 ```
@@ -114,6 +122,8 @@ We confirmed the identity of MF2 in two ways. First, MF2 cells expressed known m
 - 규칙: 문장 첫머리의 This, It, These가 앞 문장의 무엇을 가리키는지 독자가 바로 알 수 있어야 함. 앞 문장에 명사가 여럿이면 This 뒤에 명사를 붙임
 
 예문 (wet lab, 가상의 예시):
+
+![예문의 상황 (가상의 예시)](../../assets/img/w03/ex_this.svg){fig-alt="UUO 마우스, compound X 투여 → 섬유화 면적: 낮아짐; Smad3 인산화: 낮아짐 → 추정: compound X는 TGF-β/Smad3 신호를 거쳐 작용함"}
 
 ```{.text .before}
 Compound X lowered the fibrotic area and Smad3 phosphorylation in UUO kidneys. This suggests that it acts through TGF-β/Smad3 signaling.

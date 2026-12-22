@@ -33,6 +33,8 @@ This week's principles draw on two sources. One is chapter 3 (paragraph structur
 
 Example (wet lab, fictional):
 
+![The situation behind the example (fictional)](../assets/img/w03/ex_claim_first.en.svg){fig-alt="Mice with UUO, given compound X → Masson's trichrome staining: lower fibrotic area (tissue level); qPCR: lower Col1a1 and Acta2 expression (gene expression level) → One claim: compound X reduced fibrosis at both levels"}
+
 ```{.text .before}
 We measured the fibrotic area with Masson's trichrome staining. We also measured Col1a1 and Acta2 expression by qPCR. Compound X lowered both. Therefore, compound X reduced fibrosis at both the tissue level and the gene expression level.
 ```
@@ -49,6 +51,8 @@ Compound X reduced fibrosis at both the tissue level and the gene expression lev
 - Rule: put words that already appeared in the sentence before at the start of a sentence. Put what this sentence newly tells the reader at the end. The end of one sentence then leads into the start of the next.
 
 Example (dry lab, fictional):
+
+![The situation behind the example (fictional)](../assets/img/w03/ex_new_info_last.en.svg){fig-alt="Fibroblasts, divided into four subtypes → One subtype, MF2: median 24% of fibroblasts in patients, 7% in controls (P = 0.008) → New information: MF2 was more common in patients with fibrosis"}
 
 ```{.text .before}
 We divided fibroblasts into four subtypes. A median of 24% of fibroblasts in patients with fibrosis, compared with 7% in controls, belonged to one subtype, MF2 (P = 0.008).
@@ -78,6 +82,8 @@ We divided fibroblasts into four subtypes. One of these subtypes, MF2, was more 
 
 Example (wet lab, fictional):
 
+![The situation behind the example (fictional)](../assets/img/w03/ex_connectives.en.svg){fig-alt="Mice with UUO, given compound X → Fibrotic area: lower; Smad3 phosphorylation: lower; Body weight: no difference between the groups → Two things changed: addition: also; One thing did not change: contrast: In contrast"}
+
 ```{.text .before}
 Compound X lowered the fibrotic area. Moreover, body weight did not differ between the groups. Moreover, compound X lowered Smad3 phosphorylation.
 ```
@@ -97,6 +103,8 @@ Compound X lowered the fibrotic area. It also lowered Smad3 phosphorylation. In 
 
 Example (dry lab, fictional):
 
+![The situation behind the example (fictional)](../assets/img/w03/ex_parallel.en.svg){fig-alt="The identity of MF2, confirmed in two ways → Marker genes: MF2 cells expressed known myofibroblast marker genes; Spatial transcriptomics: MF2 cells were present in data from kidney sections → Two sentences, one form: First, MF2 cells … Second, MF2 cells …"}
+
 ```{.text .before}
 We confirmed the identity of MF2 in two ways. Its marker genes were checked. Also, spatial transcriptomics data of kidney sections showed MF2.
 ```
@@ -110,6 +118,8 @@ We confirmed the identity of MF2 in two ways. First, MF2 cells expressed known m
 - Rule: readers should know at once what This, It or These at the start of a sentence refers to in the sentence before. If the sentence before has several nouns, put a noun after This.
 
 Example (wet lab, fictional):
+
+![The situation behind the example (fictional)](../assets/img/w03/ex_this.en.svg){fig-alt="Mice with UUO, given compound X → Fibrotic area: lower; Smad3 phosphorylation: lower → Suggestion: compound X acts through TGF-β/Smad3 signaling"}
 
 ```{.text .before}
 Compound X lowered the fibrotic area and Smad3 phosphorylation in UUO kidneys. This suggests that it acts through TGF-β/Smad3 signaling.

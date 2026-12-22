@@ -36,6 +36,8 @@ include-after-body: ../assets/ai-lab.html
 
 Examples:
 
+![The situation behind the example (fictional)](../assets/img/w01/ex_conclusion_wet.en.svg){fig-alt="Mice with UUO, given compound X → Masson's trichrome staining: fibrotic area quantified → What was found: compound X reduced the fibrotic area in UUO kidneys"}
+
 ```{.text .before}
 Masson's trichrome staining of kidney sections after UUO.
 ```
@@ -51,6 +53,8 @@ UMAP of fibroblasts from human kidney biopsies.
 ```{.text .after}
 The myofibroblast subtype MF2 is more abundant in kidneys with fibrosis.
 ```
+
+![The situation behind the example (fictional)](../assets/img/w05/ex_mechanism.en.svg){fig-alt="Mice with UUO, given compound X → Smad3 phosphorylation: lower in the obstructed kidney → What the figure shows: compound X lowers Smad3 phosphorylation; Not shown by the figure: it prevents fibrosis by blocking TGF-β/Smad3 signaling"}
 
 ```{.text .before}
 Compound X prevents fibrosis by blocking TGF-β/Smad3 signaling.

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="84mm" viewBox="0 0 240 84" role="img" aria-labelledby="fig-title" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<title id="fig-title">Mice with UUO: compound X reduced fibrosis at both levels</title>
+<rect width="240" height="84" fill="#FFFFFF"/>
+<defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="1.59" markerHeight="1.59" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6B7280"/></marker></defs>
+<g id="What-was-done">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What was done</tspan></text>
+</g>
+<g id="What-was-seen">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="62.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What was seen</tspan></text>
+</g>
+<g id="The-claim-of-the-paragraph">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="172.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">The claim of the paragraph</tspan></text>
+</g>
+<g id="Mice-with-UUO">
+<rect x="4.00" y="23.50" width="48.00" height="30.00" rx="0.80" fill="#DADADC"/>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="28.00" y="36.86" font-size="3.881" fill="#262B33" font-weight="700">Mice with UUO</tspan><tspan x="28.00" y="42.84" font-size="3.704" fill="#262B33">given compound X</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="13.00" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="Masson-s-trichrome-staining">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="20.39" font-size="3.704" fill="#262B33" font-weight="700">Masson's trichrome staining</tspan><tspan x="65.00" y="26.32" font-size="3.704" fill="#6B7280">lower fibrotic area (tissue</tspan><tspan x="65.00" y="31.13" font-size="3.704" fill="#6B7280">level)</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="41.00" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="qPCR">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="45.98" font-size="3.704" fill="#262B33" font-weight="700">qPCR</tspan><tspan x="65.00" y="51.91" font-size="3.704" fill="#6B7280">lower Col1a1 and Acta2</tspan><tspan x="65.00" y="56.72" font-size="3.704" fill="#6B7280">expression (gene expression</tspan><tspan x="65.00" y="61.54" font-size="3.704" fill="#6B7280">level)</tspan></text>
+</g>
+<g id="One-claim">
+<rect x="172.00" y="25.00" width="64.00" height="27.00" rx="0.80" fill="#2F343B"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="173.80" y="34.39" font-size="3.704" fill="#FFFFFF" font-weight="700">One claim</tspan><tspan x="173.80" y="40.32" font-size="3.704" fill="#FFFFFF">compound X reduced fibrosis</tspan><tspan x="173.80" y="45.13" font-size="3.704" fill="#FFFFFF">at both levels</tspan></text>
+</g>
+<g id="Fictional-example-Before-starts-with-the">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="72.14" font-size="3.352" fill="#6B7280">Fictional example. Before starts with the measurements. After starts with the claim.</tspan></text>
+</g>
+<g id="The-small-pictures-are-schematic-Light-i">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="78.14" font-size="3.352" fill="#6B7280">The small pictures are schematic. Light is vehicle, dark is compound X.</tspan></text>
+</g>
+<polyline points="52.00,33.50 57.00,33.50 57.00,24.50 62.00,24.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="52.00,43.50 57.00,43.50 57.00,52.50 62.00,52.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,24.50 167.00,24.50 167.00,34.00 172.00,34.00" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,52.50 167.00,52.50 167.00,43.00 172.00,43.00" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<rect x="130.50" y="16.00" width="13.25" height="17.00" rx="0.8" fill="#ECEDEE" stroke="#A6A9AD" stroke-width="0.5"/><circle cx="133.65" cy="27.05" r="1.5" fill="#FFFFFF" stroke="#C9CCD1" stroke-width="0.3"/><circle cx="138.47" cy="30.05" r="1.5" fill="#FFFFFF" stroke="#C9CCD1" stroke-width="0.3"/><circle cx="135.10" cy="21.42" r="1.5" fill="#FFFFFF" stroke="#C9CCD1" stroke-width="0.3"/><circle cx="139.20" cy="26.50" r="1.5" fill="#FFFFFF" stroke="#C9CCD1" stroke-width="0.3"/><circle cx="135.38" cy="26.82" r="1.5" fill="#FFFFFF" stroke="#C9CCD1" stroke-width="0.3"/><path d="M135.47,27.61 q1.12,-0.55 3.10,-0.14" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M134.28,27.96 q1.63,-0.70 2.75,0.16" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M133.44,25.97 q1.12,-0.33 2.28,-0.30" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M140.56,22.75 q1.99,-0.12 2.81,0.37" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M138.01,18.95 q1.59,0.27 2.38,-0.41" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M139.65,24.18 q1.19,-0.09 2.42,0.30" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M136.38,18.83 q1.82,-0.82 2.48,-0.47" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M138.48,18.98 q1.53,-0.81 2.68,0.19" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M136.68,23.42 q1.48,-0.13 2.80,-0.41" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M136.15,20.57 q1.87,0.88 2.27,-0.36" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M138.16,24.93 q1.02,0.41 3.14,-0.08" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><rect x="145.75" y="16.00" width="13.25" height="17.00" rx="0.8" fill="#ECEDEE" stroke="#2F343B" stroke-width="0.5"/><circle cx="151.03" cy="25.37" r="1.5" fill="#FFFFFF" stroke="#C9CCD1" stroke-width="0.3"/><circle cx="156.26" cy="21.52" r="1.5" fill="#FFFFFF" stroke="#C9CCD1" stroke-width="0.3"/><circle cx="150.63" cy="20.58" r="1.5" fill="#FFFFFF" stroke="#C9CCD1" stroke-width="0.3"/><circle cx="153.51" cy="24.11" r="1.5" fill="#FFFFFF" stroke="#C9CCD1" stroke-width="0.3"/><circle cx="150.22" cy="23.09" r="1.5" fill="#FFFFFF" stroke="#C9CCD1" stroke-width="0.3"/><path d="M147.55,21.56 q1.98,0.17 2.48,0.44" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M150.38,20.77 q1.04,-0.71 2.40,-0.27" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M154.89,20.94 q1.25,0.21 3.12,-0.21" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><path d="M153.91,22.29 q1.56,0.19 3.14,0.26" fill="none" stroke="#2F343B" stroke-width="0.7" stroke-linecap="round"/><line x1="130.50" y1="61.00" x2="159.00" y2="61.00" stroke="#C9CCD1" stroke-width="0.3"/><line x1="134.59" y1="47.74" x2="141.79" y2="47.74" stroke="#A6A9AD" stroke-width="0.5"/><circle cx="135.69" cy="50.43" r="0.8" fill="#A6A9AD"/><circle cx="136.69" cy="44.92" r="0.8" fill="#A6A9AD"/><circle cx="137.69" cy="49.10" r="0.8" fill="#A6A9AD"/><circle cx="138.69" cy="45.76" r="0.8" fill="#A6A9AD"/><circle cx="139.69" cy="50.55" r="0.8" fill="#A6A9AD"/><circle cx="140.69" cy="44.95" r="0.8" fill="#A6A9AD"/><line x1="147.71" y1="54.88" x2="154.91" y2="54.88" stroke="#2F343B" stroke-width="0.5"/><circle cx="148.81" cy="57.07" r="0.8" fill="#2F343B"/><circle cx="149.81" cy="55.93" r="0.8" fill="#2F343B"/><circle cx="150.81" cy="56.95" r="0.8" fill="#2F343B"/><circle cx="151.81" cy="57.77" r="0.8" fill="#2F343B"/><circle cx="152.81" cy="53.38" r="0.8" fill="#2F343B"/><circle cx="153.81" cy="53.94" r="0.8" fill="#2F343B"/></svg>

@@ -58,6 +58,8 @@ TGF-β1 increased collagen production by kidney fibroblasts in culture [3] and i
 
 Example (fictional example; suppose that [7] is an experiment in cultured hepatic stellate cells):
 
+![The situation behind the example (fictional)](../assets/img/w09/ex_match_conditions.en.svg){fig-alt="The paper to cite [7], cultured hepatic stellate cells → What [7] showed: compound X lowered Smad3 phosphorylation in cultured hepatic stellate cells → A claim [7] supports: it lowered it in cultured hepatic stellate cells; A claim [7] does not support: it inhibits it in kidney fibroblasts"}
+
 ```{.text .before}
 Compound X inhibits Smad3 phosphorylation in kidney fibroblasts [7].
 ```

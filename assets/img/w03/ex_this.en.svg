@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="84mm" viewBox="0 0 240 84" role="img" aria-labelledby="fig-title" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<title id="fig-title">Mice with UUO: compound X acts through TGF-β/Smad3 signaling</title>
+<rect width="240" height="84" fill="#FFFFFF"/>
+<defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="1.59" markerHeight="1.59" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6B7280"/></marker></defs>
+<g id="What-was-done">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What was done</tspan></text>
+</g>
+<g id="What-was-seen">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="62.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What was seen</tspan></text>
+</g>
+<g id="What-the-evidence-suggests">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="172.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What the evidence suggests</tspan></text>
+</g>
+<g id="Mice-with-UUO">
+<rect x="4.00" y="23.50" width="48.00" height="30.00" rx="0.80" fill="#DADADC"/>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="28.00" y="36.86" font-size="3.881" fill="#262B33" font-weight="700">Mice with UUO</tspan><tspan x="28.00" y="42.84" font-size="3.704" fill="#262B33">given compound X</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="13.00" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="Fibrotic-area">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="22.80" font-size="3.704" fill="#262B33" font-weight="700">Fibrotic area</tspan><tspan x="65.00" y="28.72" font-size="3.704" fill="#6B7280">lower</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="41.00" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="Smad3-phosphorylation">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="50.80" font-size="3.704" fill="#262B33" font-weight="700">Smad3 phosphorylation</tspan><tspan x="65.00" y="56.72" font-size="3.704" fill="#6B7280">lower</tspan></text>
+</g>
+<g id="Suggestion">
+<rect x="172.00" y="25.00" width="64.00" height="27.00" rx="0.80" fill="#2F343B"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="173.80" y="34.39" font-size="3.704" fill="#FFFFFF" font-weight="700">Suggestion</tspan><tspan x="173.80" y="40.32" font-size="3.704" fill="#FFFFFF">compound X acts through</tspan><tspan x="173.80" y="45.13" font-size="3.704" fill="#FFFFFF">TGF-β/Smad3 signaling</tspan></text>
+</g>
+<g id="Fictional-example-The-suggestion-rests-o">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="72.14" font-size="3.352" fill="#6B7280">Fictional example. The suggestion rests on the lower Smad3 phosphorylation. In Before, This could be either result.</tspan></text>
+</g>
+<g id="The-small-pictures-are-schematic-Light-i">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="78.14" font-size="3.352" fill="#6B7280">The small pictures are schematic. Light is vehicle, dark is compound X.</tspan></text>
+</g>
+<polyline points="52.00,33.50 57.00,33.50 57.00,24.50 62.00,24.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="52.00,43.50 57.00,43.50 57.00,52.50 62.00,52.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,52.50 167.00,52.50 167.00,38.50 172.00,38.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<line x1="130.50" y1="33.00" x2="159.00" y2="33.00" stroke="#C9CCD1" stroke-width="0.3"/><line x1="134.59" y1="19.74" x2="141.79" y2="19.74" stroke="#A6A9AD" stroke-width="0.5"/><circle cx="135.69" cy="18.72" r="0.8" fill="#A6A9AD"/><circle cx="136.69" cy="17.72" r="0.8" fill="#A6A9AD"/><circle cx="137.69" cy="20.61" r="0.8" fill="#A6A9AD"/><circle cx="138.69" cy="17.27" r="0.8" fill="#A6A9AD"/><circle cx="139.69" cy="19.95" r="0.8" fill="#A6A9AD"/><circle cx="140.69" cy="18.96" r="0.8" fill="#A6A9AD"/><line x1="147.71" y1="26.88" x2="154.91" y2="26.88" stroke="#2F343B" stroke-width="0.5"/><circle cx="148.81" cy="24.33" r="0.8" fill="#2F343B"/><circle cx="149.81" cy="26.92" r="0.8" fill="#2F343B"/><circle cx="150.81" cy="24.21" r="0.8" fill="#2F343B"/><circle cx="151.81" cy="26.50" r="0.8" fill="#2F343B"/><circle cx="152.81" cy="24.39" r="0.8" fill="#2F343B"/><circle cx="153.81" cy="24.51" r="0.8" fill="#2F343B"/><rect x="130.50" y="44.00" width="28.50" height="17.00" rx="0.8" fill="#ECEDEE"/><rect x="133.92" y="47.40" width="8.55" height="3.06" rx="0.6" fill="#2F343B"/><rect x="147.03" y="47.40" width="8.55" height="3.06" rx="0.6" fill="#A6A9AD"/><rect x="133.92" y="54.54" width="8.55" height="3.06" rx="0.6" fill="#2F343B"/><rect x="147.03" y="54.54" width="8.55" height="3.06" rx="0.6" fill="#2F343B"/></svg>

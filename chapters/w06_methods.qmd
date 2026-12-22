@@ -32,6 +32,8 @@ include-after-body: ../assets/ai-lab.html
 
 Examples:
 
+![Design of the wet-lab example study (fictional example). Each of the four figures matches one of the four measurements.](../assets/img/w05/design_wet.en.svg){fig-alt="From left: animals and groups (male C57BL/6J, 8 weeks old; sham, UUO + vehicle and UUO + compound X, n = 6 each), treatment (surgery on day 0; compound X 10 mg/kg or vehicle given orally on days 0–6), harvest (kidneys harvested on day 7) and measurements (Fig. 1 body weight and serum creatinine, Fig. 2 Masson's trichrome, Fig. 3 qPCR, Fig. 4 western blot)."}
+
 ```{.text .before}
 Mice underwent UUO and were treated with compound X. Kidneys were harvested and analyzed.
 ```

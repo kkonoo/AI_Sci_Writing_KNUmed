@@ -54,6 +54,8 @@ Thus, compound X reduced interstitial fibrosis in the obstructed kidney.
 
 예문:
 
+![예문의 상황 (가상의 예시)](../../assets/img/w07/ex_model_scope.svg){fig-alt="UUO 마우스, compound X 투여, 군당 n = 6 → 섬유화 면적 (Fig. 2b): 18.2%에서 9.6%로 낮아짐 (P = 0.0004) → 해석: compound X가 UUO 모델에서 섬유화를 제한함; 넓힌 것: 만성 신장 질환의 유망한 치료제임"}
+
 ```{.text .before}
 Compound X reduced fibrosis, indicating that it is a promising therapy for chronic kidney disease.
 ```
@@ -71,6 +73,8 @@ Compound X lowered the fibrotic area from 18.2% to 9.6% (n = 6 mice per group; P
 
 예문:
 
+![예문의 상황 (가상의 예시)](../../assets/img/w07/ex_no_difference.svg){fig-alt="두 군 비교, UUO + vehicle, UUO + compound X → 체중 (Fig. 1b): 차이 없음 (P = 0.41); 혈청 크레아티닌 (Fig. 1c): 차이 없음 (P = 0.57) → 쓸 수 있는 문장: 두 군 사이에 차이가 없었음 (did not differ); 쓸 수 없는 문장: 신장 기능이 유의하게 좋아졌음"}
+
 ```{.text .before}
 Compound X significantly improved kidney function.
 ```
@@ -78,6 +82,8 @@ Compound X significantly improved kidney function.
 ```{.text .after}
 Body weight and serum creatinine did not differ between UUO + vehicle and UUO + compound X mice (P = 0.41 and P = 0.57; Fig. 1b, c).
 ```
+
+![세포를 n으로 세면 P 값이 아주 작아짐. 같은 데이터를 환자 단위로 검정하면 차이가 뚜렷하지 않음. 가상의 예시 수치](../../assets/img/w05/graph_cells_as_n.svg){fig-alt="두 그래프 모두 대조군과 섬유화 환자의 세포별 Acta2 분포를 바이올린으로 그렸다. 왼쪽은 세포 3,207개로 검정해 P < 1e-28이다. 오른쪽은 환자별 평균을 점으로 찍고 6명 대 8명으로 검정해 P = 0.23이다."}
 
 ```{.text .before}
 MF2 cells were significantly increased in fibrotic kidneys (P < 10^-50).
@@ -96,6 +102,8 @@ The proportion of MF2 cells among fibroblasts was higher in biopsies with fibros
 - 관찰 데이터(환자 비교, 단일세포 아형 비율)는 was higher in, was associated with로 씀. drives, causes를 쓰지 않음
 
 예문:
+
+![예문의 상황 (가상의 예시)](../../assets/img/w07/ex_accompanied.svg){fig-alt="UUO 마우스, compound X 투여 → 섬유화: 줄어듦; Smad3 (Fig. 4b): 인산화 Smad3 / 전체 Smad3 비율이 낮아짐 → 보인 것: 두 변화가 함께 나타남; 보이지 않은 것: Smad3 신호를 억제해서 섬유화가 줄었음"}
 
 ```{.text .before}
 Compound X attenuated fibrosis by inhibiting TGF-β/Smad3 signaling (Fig. 4).

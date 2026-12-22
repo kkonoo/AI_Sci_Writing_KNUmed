@@ -58,6 +58,8 @@ TGF-β1 increased collagen production by kidney fibroblasts in culture [3] and i
 
 예문 (가상의 예시. [7]은 간 성상세포 배양 실험이라고 하자):
 
+![예문의 상황 (가상의 예시)](../../assets/img/w09/ex_match_conditions.svg){fig-alt="인용할 논문 [7], 간 성상세포 배양 실험 → [7]이 보인 것: 배양한 간 성상세포에서 compound X가 Smad3 인산화를 낮춤 → 인용할 수 있는 주장: 간 성상세포 배양에서 낮췄음; 인용할 수 없는 주장: 신장 섬유아세포에서 억제함"}
+
 ```{.text .before}
 Compound X inhibits Smad3 phosphorylation in kidney fibroblasts [7].
 ```

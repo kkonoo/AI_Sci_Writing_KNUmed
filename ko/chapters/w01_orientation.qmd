@@ -50,6 +50,8 @@ include-after-body: ../../assets/ai-lab.html
 - 결론 문장은 무엇을 했는지가 아니라 무엇을 알았는지를 씀. 자세한 방법은 [W5](w05_figure_storyboard.qmd)에서 다룸
 - 예문은 가상의 예시임. 마우스 일측 요관 폐쇄(unilateral ureteral obstruction, UUO) 모델에 가상의 약물 compound X를 투여한 연구
 
+![예문의 상황 (가상의 예시)](../../assets/img/w01/ex_conclusion_wet.svg){fig-alt="UUO 마우스, compound X 투여 → Masson's trichrome 염색: 섬유화 면적을 정량 → 알아낸 것: compound X가 UUO 신장의 섬유화 면적을 줄임"}
+
 ```{.text .before}
 Figure 2 shows Masson's trichrome staining and quantification of the fibrotic area.
 ```
@@ -59,6 +61,8 @@ Compound X reduced the fibrotic area in UUO kidneys.
 ```
 
 - dry lab 예문도 가상의 예시임. 공개 데이터로 사람 신장 생검의 단일세포 RNA 시퀀싱(single-cell RNA sequencing) 데이터를 다시 분석한 연구
+
+![예문의 상황 (가상의 예시)](../../assets/img/w01/ex_conclusion_dry.svg){fig-alt="사람 신장 생검, 공개 단일세포 RNA 시퀀싱 데이터를 다시 분석 → 섬유아세포 아형의 비율: 샘플별로 비교 → 알아낸 것: 섬유화 환자의 생검에서 MF2 아형의 비율이 더 큼"}
 
 ```{.text .before}
 Figure 3 presents the proportions of fibroblast subtypes across samples.

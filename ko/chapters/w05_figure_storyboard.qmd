@@ -36,6 +36,8 @@ include-after-body: ../../assets/ai-lab.html
 
 예문:
 
+![예문의 상황 (가상의 예시)](../../assets/img/w01/ex_conclusion_wet.svg){fig-alt="UUO 마우스, compound X 투여 → Masson's trichrome 염색: 섬유화 면적을 정량 → 알아낸 것: compound X가 UUO 신장의 섬유화 면적을 줄임"}
+
 ```{.text .before}
 Masson's trichrome staining of kidney sections after UUO.
 ```
@@ -51,6 +53,8 @@ UMAP of fibroblasts from human kidney biopsies.
 ```{.text .after}
 The myofibroblast subtype MF2 is more abundant in kidneys with fibrosis.
 ```
+
+![예문의 상황 (가상의 예시)](../../assets/img/w05/ex_mechanism.svg){fig-alt="UUO 마우스, compound X 투여 → Smad3 인산화: 폐쇄된 신장에서 낮아짐 → 그림이 보여 주는 것: compound X가 Smad3 인산화를 낮춤; 그림이 보여 주지 않는 것: TGF-β/Smad3 신호를 막아서 섬유화를 예방함"}
 
 ```{.text .before}
 Compound X prevents fibrosis by blocking TGF-β/Smad3 signaling.

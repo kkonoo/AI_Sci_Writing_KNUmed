@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="92mm" viewBox="0 0 240 92" role="img" aria-labelledby="fig-title" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<title id="fig-title">두 군 비교: 두 군 사이에 차이가 없었음 (did not differ)</title>
+<rect width="240" height="92" fill="#FFFFFF"/>
+<defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="1.59" markerHeight="1.59" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6B7280"/></marker></defs>
+<g id="한-일">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">한 일</tspan></text>
+</g>
+<g id="본-것">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="62.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">본 것</tspan></text>
+</g>
+<g id="말할-수-있는-것">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="172.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">말할 수 있는 것</tspan></text>
+</g>
+<g id="두-군-비교">
+<rect x="4.00" y="27.50" width="48.00" height="30.00" rx="0.80" fill="#DADADC"/>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="28.00" y="38.45" font-size="3.881" fill="#262B33" font-weight="700">두 군 비교</tspan><tspan x="28.00" y="44.43" font-size="3.704" fill="#262B33">UUO + vehicle, UUO</tspan><tspan x="28.00" y="49.25" font-size="3.704" fill="#262B33">+ compound X</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="17.00" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="체중-Fig-1b-">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="26.80" font-size="3.704" fill="#262B33" font-weight="700">체중 (Fig. 1b)</tspan><tspan x="65.00" y="32.72" font-size="3.704" fill="#6B7280">차이 없음 (P = 0.41)</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="45.00" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="혈청-크레아티닌-Fig-1c-">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="54.80" font-size="3.704" fill="#262B33" font-weight="700">혈청 크레아티닌 (Fig. 1c)</tspan><tspan x="65.00" y="60.72" font-size="3.704" fill="#6B7280">차이 없음 (P = 0.57)</tspan></text>
+</g>
+<g id="쓸-수-있는-문장">
+<rect x="172.00" y="13.00" width="64.00" height="27.00" rx="0.80" fill="#2F343B"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="173.80" y="22.39" font-size="3.704" fill="#FFFFFF" font-weight="700">쓸 수 있는 문장</tspan><tspan x="173.80" y="28.32" font-size="3.704" fill="#FFFFFF">두 군 사이에 차이가 없었음</tspan><tspan x="173.80" y="33.13" font-size="3.704" fill="#FFFFFF">(did not differ)</tspan></text>
+</g>
+<g id="쓸-수-없는-문장">
+<rect x="181.00" y="45.00" width="55.00" height="27.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="182.80" y="54.39" font-size="3.704" fill="#262B33" font-weight="700">쓸 수 없는 문장</tspan><tspan x="182.80" y="60.32" font-size="3.704" fill="#6B7280">신장 기능이 유의하게</tspan><tspan x="182.80" y="65.13" font-size="3.704" fill="#6B7280">좋아졌음</tspan></text>
+</g>
+<g id="가상의-예시-차이를-찾지-못했다는-것이-효과가-없다는-증거는-아님">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="80.14" font-size="3.352" fill="#6B7280">가상의 예시. 차이를 찾지 못했다는 것이 효과가 없다는 증거는 아님</tspan></text>
+</g>
+<g id="작은-그림은-모양만-보여-주는-모식도임-옅은-색은-vehicle-짙은-색">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="86.14" font-size="3.352" fill="#6B7280">작은 그림은 모양만 보여 주는 모식도임. 옅은 색은 vehicle, 짙은 색은 compound X</tspan></text>
+</g>
+<polyline points="52.00,37.50 57.00,37.50 57.00,28.50 62.00,28.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="52.00,47.50 57.00,47.50 57.00,56.50 62.00,56.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,28.50 167.00,28.50 167.00,22.00 172.00,22.00" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,56.50 167.00,56.50 167.00,31.00 172.00,31.00" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<line x1="130.50" y1="37.00" x2="159.00" y2="37.00" stroke="#C9CCD1" stroke-width="0.3"/><line x1="134.59" y1="27.65" x2="141.79" y2="27.65" stroke="#A6A9AD" stroke-width="0.5"/><circle cx="135.69" cy="26.85" r="0.8" fill="#A6A9AD"/><circle cx="136.69" cy="27.54" r="0.8" fill="#A6A9AD"/><circle cx="137.69" cy="27.17" r="0.8" fill="#A6A9AD"/><circle cx="138.69" cy="27.34" r="0.8" fill="#A6A9AD"/><circle cx="139.69" cy="27.13" r="0.8" fill="#A6A9AD"/><circle cx="140.69" cy="28.56" r="0.8" fill="#A6A9AD"/><line x1="147.71" y1="27.65" x2="154.91" y2="27.65" stroke="#2F343B" stroke-width="0.5"/><circle cx="148.81" cy="26.26" r="0.8" fill="#2F343B"/><circle cx="149.81" cy="28.43" r="0.8" fill="#2F343B"/><circle cx="150.81" cy="24.82" r="0.8" fill="#2F343B"/><circle cx="151.81" cy="26.51" r="0.8" fill="#2F343B"/><circle cx="152.81" cy="26.70" r="0.8" fill="#2F343B"/><circle cx="153.81" cy="25.58" r="0.8" fill="#2F343B"/><line x1="130.50" y1="65.00" x2="159.00" y2="65.00" stroke="#C9CCD1" stroke-width="0.3"/><line x1="134.59" y1="55.65" x2="141.79" y2="55.65" stroke="#A6A9AD" stroke-width="0.5"/><circle cx="135.69" cy="55.78" r="0.8" fill="#A6A9AD"/><circle cx="136.69" cy="57.42" r="0.8" fill="#A6A9AD"/><circle cx="137.69" cy="58.31" r="0.8" fill="#A6A9AD"/><circle cx="138.69" cy="54.43" r="0.8" fill="#A6A9AD"/><circle cx="139.69" cy="57.19" r="0.8" fill="#A6A9AD"/><circle cx="140.69" cy="56.83" r="0.8" fill="#A6A9AD"/><line x1="147.71" y1="55.65" x2="154.91" y2="55.65" stroke="#2F343B" stroke-width="0.5"/><circle cx="148.81" cy="56.58" r="0.8" fill="#2F343B"/><circle cx="149.81" cy="53.40" r="0.8" fill="#2F343B"/><circle cx="150.81" cy="52.92" r="0.8" fill="#2F343B"/><circle cx="151.81" cy="54.98" r="0.8" fill="#2F343B"/><circle cx="152.81" cy="57.07" r="0.8" fill="#2F343B"/><circle cx="153.81" cy="54.22" r="0.8" fill="#2F343B"/><g transform="translate(172.00,55.00) scale(0.2917)" fill="none" stroke="#E5484D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M4.929 4.929 19.07 19.071" /></g></svg>

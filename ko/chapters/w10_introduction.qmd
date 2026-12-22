@@ -84,6 +84,8 @@ Studies in cultured cells and in mouse models show that TGF-β/Smad3 signaling d
 - "No study has"는 [W9](w09_literature.qmd) 검색 기록이 그것을 보여 줄 때만 씀. 그렇지 않으면 "few studies have"에 문헌 번호를 달거나, "to our knowledge"를 쓰고 검색 기록을 남김
 - gap은 이 연구가 답할 수 있는 크기로 씀. 흔한 gap은 네 가지임. 이 해상도의 데이터가 없음. 설계에 교란 요인이 있음. 기존 방법으로는 X를 구분할 수 없음. 결과가 서로 다름
 
+![예문의 상황 (가상의 예시)](../../assets/img/w10/ex_gap.svg){fig-alt="compound X, 지금까지의 문헌 → 알려진 것 [6]: 배양한 섬유아세포에서 Smad3 인산화를 낮춤; 보고되지 않은 것: in vivo에서 신장 섬유화를 줄이는지 → Gap: 이 연구가 답할 수 있는 크기의 빈틈; 너무 넓은 gap: 신장에서 항섬유화 약물을 연구한 논문이 없음"}
+
 ```{.text .before}
 However, no study has investigated anti-fibrotic drugs in the kidney.
 ```

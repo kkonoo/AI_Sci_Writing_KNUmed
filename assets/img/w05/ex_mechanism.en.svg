@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="92mm" viewBox="0 0 240 92" role="img" aria-labelledby="fig-title" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<title id="fig-title">Mice with UUO: compound X lowers Smad3 phosphorylation</title>
+<rect width="240" height="92" fill="#FFFFFF"/>
+<defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="1.59" markerHeight="1.59" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6B7280"/></marker></defs>
+<g id="What-was-done">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What was done</tspan></text>
+</g>
+<g id="What-was-seen">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="62.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What was seen</tspan></text>
+</g>
+<g id="What-you-can-say">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="172.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">What you can say</tspan></text>
+</g>
+<g id="Mice-with-UUO">
+<rect x="4.00" y="27.50" width="48.00" height="30.00" rx="0.80" fill="#DADADC"/>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="28.00" y="40.86" font-size="3.881" fill="#262B33" font-weight="700">Mice with UUO</tspan><tspan x="28.00" y="46.84" font-size="3.704" fill="#262B33">given compound X</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="31.00" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="Smad3-phosphorylation">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="38.39" font-size="3.704" fill="#262B33" font-weight="700">Smad3 phosphorylation</tspan><tspan x="65.00" y="44.32" font-size="3.704" fill="#6B7280">lower in the obstructed</tspan><tspan x="65.00" y="49.13" font-size="3.704" fill="#6B7280">kidney</tspan></text>
+</g>
+<g id="What-the-figure-shows">
+<rect x="172.00" y="13.00" width="64.00" height="27.00" rx="0.80" fill="#2F343B"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="173.80" y="22.39" font-size="3.704" fill="#FFFFFF" font-weight="700">What the figure shows</tspan><tspan x="173.80" y="28.32" font-size="3.704" fill="#FFFFFF">compound X lowers Smad3</tspan><tspan x="173.80" y="33.13" font-size="3.704" fill="#FFFFFF">phosphorylation</tspan></text>
+</g>
+<g id="Not-shown-by-the-figure">
+<rect x="181.00" y="45.00" width="55.00" height="27.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="182.80" y="51.98" font-size="3.704" fill="#262B33" font-weight="700">Not shown by the figure</tspan><tspan x="182.80" y="57.91" font-size="3.704" fill="#6B7280">it prevents fibrosis by</tspan><tspan x="182.80" y="62.72" font-size="3.704" fill="#6B7280">blocking TGF-β/Smad3</tspan><tspan x="182.80" y="67.54" font-size="3.704" fill="#6B7280">signaling</tspan></text>
+</g>
+<g id="Fictional-example-A-conclusion-sentence-">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="80.14" font-size="3.352" fill="#6B7280">Fictional example. A conclusion sentence says only as much as the data show.</tspan></text>
+</g>
+<g id="The-small-pictures-are-schematic-Light-i">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="86.14" font-size="3.352" fill="#6B7280">The small pictures are schematic. Light is vehicle, dark is compound X.</tspan></text>
+</g>
+<polyline points="52.00,42.50 62.00,42.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,42.50 167.00,42.50 167.00,26.50 172.00,26.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<rect x="130.50" y="34.00" width="28.50" height="17.00" rx="0.8" fill="#ECEDEE"/><rect x="133.92" y="37.40" width="8.55" height="3.06" rx="0.6" fill="#2F343B"/><rect x="147.03" y="37.40" width="8.55" height="3.06" rx="0.6" fill="#A6A9AD"/><rect x="133.92" y="44.54" width="8.55" height="3.06" rx="0.6" fill="#2F343B"/><rect x="147.03" y="44.54" width="8.55" height="3.06" rx="0.6" fill="#2F343B"/><g transform="translate(172.00,55.00) scale(0.2917)" fill="none" stroke="#E5484D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M4.929 4.929 19.07 19.071" /></g></svg>

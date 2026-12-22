@@ -49,6 +49,8 @@ Compound X reduced kidney fibrosis after UUO in mice. The fibrotic area fell fro
 - 비교할 문헌은 [W9](w09_literature.qmd) 표에서 가져옴. 다르면 가장 그럴듯한 이유를 씀. 흔한 이유는 모델, 용량, 투여 시점, 관찰 기간, 코호트, 측정 기술임
 - 데이터가 보여 준 것과 추론한 것을 다른 문장에 씀
 
+![예문의 상황 (가상의 예시)](../../assets/img/w11/ex_creatinine.svg){fig-alt="UUO 모델, 한쪽 신장만 폐쇄. 반대쪽 신장은 온전함 → 혈청 크레아티닌: 두 신장을 함께 반영. 이 연구에서는 변화 없음 → 다른 이유: 폐쇄된 신장이 손상되어도 정상으로 남을 수 있음"}
+
 ```{.text .before}
 Our findings are consistent with previous studies [7–12].
 ```
@@ -76,6 +78,8 @@ Mice lacking Smad3 also develop less fibrosis after UUO [7], and our results wit
 - 주요 결과마다 다른 설명이 있는지 찾음. 흔한 것은 처리의 전신 효과, 교란 요인(confounder), 측정의 치우침(bias), 원인과 결과가 거꾸로인 경우임
 - 다른 설명마다 셋 중 하나로 정함. 내 데이터로 배제했으면 그 데이터를 그림 번호와 함께 씀. 배제하지 못했으면 가능성으로 열어 두고, 원칙 5의 한계로도 씀. 이 설계와 관계없는 설명은 쓰지 않음
 
+![예문의 상황 (가상의 예시)](../../assets/img/w11/ex_alternatives.svg){fig-alt="결과, compound X가 섬유화를 줄임 → 다른 설명 1: 마우스가 아파서: 체중 차이 없음 (Fig. 1b); 다른 설명 2: 세뇨관 손상이 줄어서: 초기 세뇨관 손상을 측정하지 않음 → 배제함: 근거 데이터를 그림 번호와 함께 씀; 열어 둠: 가능성으로 남기고 한계에도 씀"}
+
 ```{.text .before}
 Compound X reduced fibrosis by directly inhibiting fibroblast activation.
 ```
@@ -90,6 +94,8 @@ Compound X could have reduced fibrosis indirectly by making the mice ill. Howeve
 ## 5) 한계는 이 연구에 해당하는 것만, 결론에 미치는 영향과 함께 쓴다
 
 - 한계마다 세 가지를 씀. 무엇이 한계인지, 결론의 어느 부분이 약해지는지, 어떻게 줄였거나 줄일 수 있는지
+
+![예문의 상황 (가상의 예시)](../../assets/img/w11/ex_timing.svg){fig-alt="compound X 투여, 수술 당일부터 시작 → 이 설계가 보여 주는 것: 섬유화가 생기는 것을 제한함 → 다음 단계: UUO 3일 뒤부터 주면 되돌리는지 시험할 수 있음; 보여 주지 않는 것: 이미 생긴 섬유화를 되돌림"}
 
 ```{.text .before}
 This study has several limitations. First, the sample size was small. Second, only one model was used. Further studies are needed.

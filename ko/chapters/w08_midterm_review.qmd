@@ -56,6 +56,8 @@ Line 42: "Compound X markedly reduced fibrosis" gives no number. Please add the 
 
 - Results 문장은 측정한 것을 말함. 기전이나 의미는 Discussion에서 다룸
 
+![예문의 상황 (가상의 예시)](../../assets/img/w08/ex_result_vs_interpretation.svg){fig-alt="두 군 비교, compound X, vehicle → qPCR (Figure 3A): Col1a1 mRNA가 vehicle보다 52% 낮음 → Results에 쓸 것: 측정한 것: Col1a1 mRNA가 52% 줄었음; Results에 쓰지 않을 것: 기전: TGF-β 신호를 막음"}
+
 ```{.text .before}
 Compound X reduced Col1a1 mRNA by 52% (Figure 3A), indicating that it blocks TGF-β signaling.
 ```

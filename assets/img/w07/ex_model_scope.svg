@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="92mm" viewBox="0 0 240 92" role="img" aria-labelledby="fig-title" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+<title id="fig-title">UUO 마우스: compound X가 UUO 모델에서 섬유화를 제한함</title>
+<rect width="240" height="92" fill="#FFFFFF"/>
+<defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="1.59" markerHeight="1.59" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6B7280"/></marker></defs>
+<g id="한-일">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">한 일</tspan></text>
+</g>
+<g id="본-것">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="62.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">본 것</tspan></text>
+</g>
+<g id="말할-수-있는-것">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="172.00" y="8.76" font-size="3.704" fill="#262B33" font-weight="700">말할 수 있는 것</tspan></text>
+</g>
+<g id="UUO-마우스">
+<rect x="4.00" y="27.50" width="48.00" height="30.00" rx="0.80" fill="#DADADC"/>
+<text text-anchor="middle" letter-spacing="-0.015em"><tspan x="28.00" y="38.45" font-size="3.881" fill="#262B33" font-weight="700">UUO 마우스</tspan><tspan x="28.00" y="44.43" font-size="3.704" fill="#262B33">compound X 투여, 군당</tspan><tspan x="28.00" y="49.25" font-size="3.704" fill="#262B33">n = 6</tspan></text>
+</g>
+<g id="box">
+<rect x="62.00" y="31.00" width="100.00" height="23.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+</g>
+<g id="섬유화-면적-Fig-2b-">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="65.00" y="38.39" font-size="3.704" fill="#262B33" font-weight="700">섬유화 면적 (Fig. 2b)</tspan><tspan x="65.00" y="44.32" font-size="3.704" fill="#6B7280">18.2%에서 9.6%로 낮아짐 (P =</tspan><tspan x="65.00" y="49.13" font-size="3.704" fill="#6B7280">0.0004)</tspan></text>
+</g>
+<g id="해석">
+<rect x="172.00" y="13.00" width="64.00" height="27.00" rx="0.80" fill="#2F343B"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="173.80" y="22.39" font-size="3.704" fill="#FFFFFF" font-weight="700">해석</tspan><tspan x="173.80" y="28.32" font-size="3.704" fill="#FFFFFF">compound X가 UUO 모델에서</tspan><tspan x="173.80" y="33.13" font-size="3.704" fill="#FFFFFF">섬유화를 제한함</tspan></text>
+</g>
+<g id="넓힌-것">
+<rect x="181.00" y="45.00" width="55.00" height="27.00" rx="0.80" fill="#FFFFFF" stroke="#E2E5EA" stroke-width="0.265"/>
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="182.80" y="54.39" font-size="3.704" fill="#262B33" font-weight="700">넓힌 것</tspan><tspan x="182.80" y="60.32" font-size="3.704" fill="#6B7280">만성 신장 질환의 유망한</tspan><tspan x="182.80" y="65.13" font-size="3.704" fill="#6B7280">치료제임</tspan></text>
+</g>
+<g id="가상의-예시-이-모델의-결과를-사람-질환이나-치료-효과로-넓히지-않음">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="80.14" font-size="3.352" fill="#6B7280">가상의 예시. 이 모델의 결과를 사람 질환이나 치료 효과로 넓히지 않음</tspan></text>
+</g>
+<g id="작은-그림은-모양만-보여-주는-모식도임-옅은-색은-vehicle-짙은-색">
+<text text-anchor="start" letter-spacing="-0.015em"><tspan x="4.00" y="86.14" font-size="3.352" fill="#6B7280">작은 그림은 모양만 보여 주는 모식도임. 옅은 색은 vehicle, 짙은 색은 compound X</tspan></text>
+</g>
+<polyline points="52.00,42.50 62.00,42.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<polyline points="162.00,42.50 167.00,42.50 167.00,26.50 172.00,26.50" fill="none" stroke="#6B7280" stroke-width="0.265" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<line x1="130.50" y1="51.00" x2="159.00" y2="51.00" stroke="#C9CCD1" stroke-width="0.3"/><line x1="134.59" y1="37.74" x2="141.79" y2="37.74" stroke="#A6A9AD" stroke-width="0.5"/><circle cx="135.69" cy="35.47" r="0.8" fill="#A6A9AD"/><circle cx="136.69" cy="38.91" r="0.8" fill="#A6A9AD"/><circle cx="137.69" cy="38.62" r="0.8" fill="#A6A9AD"/><circle cx="138.69" cy="40.29" r="0.8" fill="#A6A9AD"/><circle cx="139.69" cy="36.42" r="0.8" fill="#A6A9AD"/><circle cx="140.69" cy="36.33" r="0.8" fill="#A6A9AD"/><line x1="147.71" y1="44.88" x2="154.91" y2="44.88" stroke="#2F343B" stroke-width="0.5"/><circle cx="148.81" cy="46.23" r="0.8" fill="#2F343B"/><circle cx="149.81" cy="45.80" r="0.8" fill="#2F343B"/><circle cx="150.81" cy="43.74" r="0.8" fill="#2F343B"/><circle cx="151.81" cy="45.94" r="0.8" fill="#2F343B"/><circle cx="152.81" cy="44.28" r="0.8" fill="#2F343B"/><circle cx="153.81" cy="46.48" r="0.8" fill="#2F343B"/><g transform="translate(172.00,55.00) scale(0.2917)" fill="none" stroke="#E5484D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M4.929 4.929 19.07 19.071" /></g></svg>
