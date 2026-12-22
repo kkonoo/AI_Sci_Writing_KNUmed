@@ -75,8 +75,11 @@ Generative AI, large language model (LLM)
 Model and app
 : The model is the engine that produces text. Examples: Claude, GPT, Gemini. The app is the screen through which you use the model. Examples: claude.ai, ChatGPT, the Gemini app. In one app you can often choose between models.
 
+[Model tiers and thinking modes]{#model-tiers}
+: One company offers models of different tiers. Some models are light and fast. Others are slower but better at reasoning through many steps. Some apps also let you turn on a mode in which the model thinks longer before it answers. The names differ by company and change often. Give a short check to a fast model, and a check of the logic of a whole manuscript to a higher-tier model.
+
 Prompt
-: The input you give to AI. Questions, instructions and attached material are all part of the prompt.
+: The input you give to AI. Questions, instructions and attached material are all part of the prompt. [W4](chapters/w04_ai_basics.qmd#prompt-frame) explains how to write one.
 
 Token
 : The small unit into which a model splits text. How much you can put in at once and how much you use are measured in tokens.
@@ -112,6 +115,20 @@ On personal accounts, your conversations can be used to train models. Track A st
 - ChatGPT and Gemini state that if you send feedback, such as a thumbs up or down, that conversation may be used for training. Do not press feedback buttons in conversations that contain your manuscript.
 - Gemini states that even with Keep Activity off, conversations are kept for up to 72 hours, and that some conversations are reviewed by people. Do not put in anything that others must not see.
 - Menu names and locations change often. Check them again on your own account in the practice session of [W4](chapters/w04_ai_basics.qmd).
+
+## Projects and instructions {#projects}
+
+Project
+: A space that keeps the conversations, files and instructions for one piece of work together. Claude and ChatGPT both have projects. A conversation opened inside a project uses the files and instructions of that project in its answers.
+
+Instructions
+: Standing directions that apply without being written again in each conversation. Some instructions apply to every conversation in your account, and others apply to one project only.
+
+Three points matter for this course.
+
+- A project is a good place for what you would otherwise explain every time. Examples: the submission guidelines of the journal you will submit to, your term table ([W13](chapters/w13_polishing.qmd)) and the instructions you always use. An example instruction: Do not change any number, gene name, statistical result or claim.
+- Files that you put in a project also go to the company's servers. Sort them with the [AI traffic light](ai_rules.qmd#traffic-light) first. Do not put in raw data, figure files or a classmate's manuscript.
+- A project gives worse answers if you do not maintain it. If an old version of the manuscript or conflicting instructions remain, AI uses them in its answers too. When the manuscript changes, replace the file, and remove files you no longer use.
 
 # Three ways to use AI: Chat, Cowork, Code {#modes}
 
@@ -165,3 +182,8 @@ Checked on 2026-11-11.
 - Claude training setting: [How do I change my model improvement privacy settings?](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings)
 - ChatGPT training setting: [Data Controls FAQ](https://help.openai.com/en/articles/7730893-data-controls-faq)
 - Gemini activity setting: [Gemini Apps activity](https://support.google.com/gemini/answer/13278892), [Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961)
+
+Checked on 2026-12-21.
+
+- Claude projects: [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects)
+- ChatGPT projects: [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)

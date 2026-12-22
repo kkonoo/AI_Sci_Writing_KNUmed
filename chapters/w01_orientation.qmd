@@ -185,7 +185,7 @@ AI traffic light: step 1, and step 2 for track A, are in the "Free to use" row (
 :::
 
 ::: {#ai-lab}
-AI lab: press the "Put in the AI lab" button under a prompt block above, or write a prompt yourself and send it. On one page the conversation continues. To start again, press "New conversation". Your questions are not used to train the model. Follow the AI traffic light notes above for what you may put in. In your AI use log, write "AI lab" and the model name shown under each reply.
+AI lab: press the "Put in the AI lab" button under a prompt block above, or write a prompt yourself and send it. Follow the AI traffic light notes above for what you may put in. The class code, how far a conversation continues, where your input goes and what to write in your AI use log are in [How to use the AI lab](../ai_rules.qmd#lab-window).
 :::
 
 # 3. Verify and revise {#verify-and-revise}

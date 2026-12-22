@@ -71,6 +71,63 @@ AI may write the code (R, Python) that draws your graphs. You check that the gra
 - Check that the code that sets the axis range has not removed points. For example, `scale_y_continuous(limits = ...)` in R ggplot2 removes points outside the range and recalculates the means from the remaining points. To zoom in without removing points, use `coord_cartesian()`.
 - Record the use in your AI use log. State in the Methods that AI helped write the code, as the journal's policy requires. Example: We used [tool name and version] to help write the R code that plotted Figure 2b. The authors reviewed and tested all code before use.
 
+# Giving work to AI {#working-with-ai}
+
+This section collects principles 4 and 5 of [W4](chapters/w04_ai_basics.qmd#delegation) in one place. It also lists the prompting tips from each week.
+
+## Checks before you write a prompt {#prompt-check}
+
+1. Is this a task to hand over, to do together with AI, or to do yourself? If you must do it yourself, do not open AI.
+2. Which row of the [traffic light](#traffic-light) does the content belong to?
+3. Does the prompt have all five parts: purpose, context, task, limits and output format?
+4. Did you give AI one task only? Did you split the manuscript into sections or paragraphs?
+5. Did you decide what you will compare the answer with ([the three checks](#three-checks))?
+
+## Prompting tips by week {#prompt-tips}
+
+| Tip | Example line in the prompt | Weeks |
+|---|---|---|
+| Set the format and the length | Answer in plain English in under 200 words. | [W1](chapters/w01_orientation.qmd) |
+| State what must not change | Do not change any number, gene name, statistical result or claim. | [W2](chapters/w02_readable_sentences.qmd), [W7](chapters/w07_results.qmd), [W13](chapters/w13_polishing.qmd) |
+| Ask AI to point out problems and not to rewrite | Do not rewrite the paragraph. | [W3](chapters/w03_paragraphs.qmd), [W6](chapters/w06_methods.qmd), [W13](chapters/w13_polishing.qmd) |
+| Number the items to check | Four numbered questions | [W3](chapters/w03_paragraphs.qmd), [W8](chapters/w08_midterm_review.qmd) |
+| Have AI use only the material you give | Use only the data below. | [W2](chapters/w02_readable_sentences.qmd), [W12](chapters/w12_abstract_title.qmd), [W14](chapters/w14_submission_response.qmd) |
+| Tell AI not to invent what you did not give | I have not attached any data or images. Do not invent results or statistics. | [W1](chapters/w01_orientation.qmd), [W5](chapters/w05_figure_storyboard.qmd), [W6](chapters/w06_methods.qmd) |
+| Have AI mark what it is not sure of | If you are not sure that a paper exists, say so instead of guessing. | [W8](chapters/w08_midterm_review.qmd), [W9](chapters/w09_literature.qmd), [W10](chapters/w10_introduction.qmd) |
+| Have AI choose evidence only from your list | Use only the numbers in the reference table. | [W10](chapters/w10_introduction.qmd), [W11](chapters/w11_discussion.qmd) |
+| Ask for the changes and the reasons separately | After the edited paragraph, list every change you made and the reason for it. | [W7](chapters/w07_results.qmd), [W12](chapters/w12_abstract_title.qmd) |
+| List the expressions you do not want | Do not use words such as novel, first or plays a crucial role. | [W10](chapters/w10_introduction.qmd), [W14](chapters/w14_submission_response.qmd) |
+
+- Even with these lines, AI can change a number or add content that was not there. A prompt only reduces errors. You still check the answer.
+- Asking AI again whether it is sure is not a check ([W4](chapters/w04_ai_basics.qmd)).
+
+## When the answer is poor {#poor-answers}
+
+Do not keep pushing in the same conversation. Find the cause in the table below, fix the prompt, and ask again in a new conversation.
+
+| Symptom | Common cause | Fix |
+|---|---|---|
+| AI rewrites the whole paragraph | The prompt has no limits | Tell AI not to rewrite, and ask for a table of the problem spots only |
+| The answer contains numbers or interpretations you did not give | You gave no material, or you left a blank | Give the material and have AI use only that. Fill in the blanks before you send |
+| The answer would fit any paper | The prompt has no purpose or context | Say what text this is and which part, and who the readers and the journal are |
+| You cannot find what changed | The prompt has no output format | Ask for a list of the changes and the reasons |
+| AI forgets an earlier instruction | The conversation has become long | Have AI summarize what has been decided. Check the summary and start a new conversation with it |
+| Content from old conversations appears | Memory is on, or old files remain in the project | Check the memory setting and the files in the project ([Glossary](glossary.qmd#projects)) |
+| The same question gets a different answer each time | A model picks the next words by probability | Nothing is broken. Fix the format and the criteria in the prompt, and check facts against the source |
+
+# How to use the AI lab {#lab-window}
+
+Each week page has an AI lab at the end of section 2, Try it with AI. This section collects what applies to every week. Notes that apply to one week only are written at the AI lab of that week.
+
+- Class code: You need the class code to send a prompt. The code is announced separately.
+- Sending: Press the "Put in the AI lab" button under a prompt block, and the prompt goes into the input box. Fill in the blanks with your own text, then send it. You can also write a prompt yourself.
+- How far a conversation continues: On one page the conversation continues. So a later prompt can refer to an earlier reply. To start again, press "New conversation". If you reload the page or go to another week, the conversation is gone.
+- What you may put in: Follow the AI traffic light notes of that week. Put in your own manuscript (track A) only if you meet the conditions of the ["Conditional (track A)" row](#traffic-light). You need your supervisor's agreement, and you do not put in raw data or figure files. Do not put a classmate's manuscript in this box either.
+- Where your input goes: Text that you put in this box goes to an outside AI service through the course API key. Input sent through the API is not used for training by default.
+- Web search: The AI in this box does not search the web. References and numbers in a reply come only from what the model learned in training. Check them against the original sources.
+- When the text is too long: If the box says the text is too long, send it in a new conversation or one section at a time.
+- Log: In your [AI use log](#ai-log), write "AI lab" and the model name shown under each reply as the tool.
+
 # AI use log {#ai-log}
 
 The first two rows are examples. Submit the log through the university LMS.
